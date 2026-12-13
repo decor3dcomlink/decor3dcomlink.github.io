@@ -646,7 +646,7 @@ window.AMBIENTE = {
  "produtos": [
   {
    "id": "Q01",
-   "nome": "Cama box baú queen linho bege",
+   "nome": "Base box baú queen linho bege",
    "titulo": "Base Box Baú Queen 158x198 B&G Courino Linho Bege com Pistão a Gás",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
