@@ -28,7 +28,7 @@ Pontos encavalados (só nas fotos fixas) se ajustam à mão em `AJUSTES` dentro 
 
 ## Publicado
 
-https://rafaeltoin.github.io/casa-em-3d/ (GitHub Pages, repositório rafaeltoin/casa-em-3d,
+https://decor3dcomlink.github.io/ (GitHub Pages, repositório rafaeltoin/casa-em-3d,
 que contém só esta pasta `site/`). Para publicar uma atualização, depois de rodar os scripts:
 
 ```
