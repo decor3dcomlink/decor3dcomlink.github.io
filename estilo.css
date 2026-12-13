@@ -7,6 +7,8 @@
   --salvia: #7D8A78;
   --salvia-escura: #56634F;
   --terracota: #B9643F;
+  --grafite: #2B2926;
+  --ouro: #E9B44C;
   --shopee: #EE4D2D;
   --ml: #FFE600;
   --raio: 14px;
@@ -26,10 +28,7 @@ button { font: inherit; cursor: pointer; }
   padding: 14px 20px; border-bottom: 1px solid var(--linha);
 }
 .marca { display: flex; align-items: center; gap: 8px; color: var(--texto); text-decoration: none; font: 600 18px var(--serif); }
-.marca-icone { width: 22px; height: 22px; border-radius: 6px; background: var(--salvia); align-self: center;
-  -webkit-mask: none; position: relative; }
-.marca-icone::after { content: ""; position: absolute; inset: 5px 5px 4px; background: var(--fundo);
-  clip-path: polygon(50% 0, 100% 40%, 100% 100%, 0 100%, 0 40%); }
+.marca-icone { width: 32px; height: 32px; align-self: center; background: url(img/marca.png) center / contain no-repeat; }
 .topo-nota { color: var(--suave); font-size: 13px; }
 
 /* layout: celular empilhado; computador lado a lado */
@@ -52,8 +51,8 @@ button { font: inherit; cursor: pointer; }
   padding: 7px 12px; border-radius: 999px; font-size: 14px;
 }
 .alternar-icone {
-  width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 3px solid var(--terracota);
-  transition: opacity .15s;
+  width: 14px; height: 14px; border-radius: 50%; background: var(--ouro); border: 2.5px solid #fff;
+  box-shadow: 0 0 0 1.5px var(--grafite); transition: opacity .15s;
 }
 .alternar-pontos[aria-pressed="false"] { color: var(--suave); }
 .noite-icone { font-size: 15px; line-height: 1; }
@@ -120,15 +119,18 @@ button { font: inherit; cursor: pointer; }
   border: 0; border-radius: 50%; background: transparent; pointer-events: auto;
 }
 .ponto::before {
-  content: ""; position: absolute; inset: 7px; border-radius: 50%;
-  background: #fff; border: 3px solid var(--terracota); box-shadow: 0 1px 6px rgba(0, 0, 0, .35);
+  content: ""; position: absolute; inset: 6px; border-radius: 50%;
+  background: var(--ouro); border: 3px solid #fff;
+  box-shadow: 0 0 0 1.5px var(--grafite), 0 1px 6px rgba(0, 0, 0, .35);
   transition: transform .15s;
 }
 .ponto::after {
-  content: ""; position: absolute; inset: 4px; border-radius: 50%; border: 2px solid #fff;
+  content: ""; position: absolute; inset: 4px; border-radius: 50%; border: 2px solid var(--ouro);
+  box-shadow: 0 0 0 1px rgba(43, 41, 38, .45);
   animation: pulso 2.4s ease-out infinite; opacity: 0;
 }
-.ponto:hover::before, .ponto:focus-visible::before, .ponto.destaque::before { transform: scale(1.35); }
+.ponto:hover::before, .ponto:focus-visible::before, .ponto.destaque::before { transform: scale(1.35);
+  box-shadow: 0 0 0 1.5px var(--grafite), 0 0 0 4.5px rgba(255, 255, 255, .75), 0 1px 6px rgba(0, 0, 0, .35); }
 .ponto.destaque::after { animation-duration: .9s; }
 .ponto .rotulo {
   position: absolute; left: 50%; bottom: calc(100% + 2px); transform: translateX(-50%);
@@ -140,8 +142,8 @@ button { font: inherit; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { .ponto::after { animation: none; } }
 
 .dica { text-align: center; color: var(--suave); font-size: 13.5px; margin: 10px 0 6px; }
-.dica-ponto { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: #fff;
-  border: 3px solid var(--terracota); vertical-align: -1px; }
+.dica-ponto { display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--ouro);
+  border: 2.5px solid #fff; box-shadow: 0 0 0 1.5px var(--grafite); vertical-align: -1px; margin: 0 3px; }
 
 /* lista */
 .lista { padding: 8px 20px 40px; background: var(--papel); }
