@@ -256,3 +256,17 @@ if (porId[inicial]) abrir(inicial, { semHistorico: true });
 document.getElementById("ver-produtos")?.addEventListener("click", () => {
   document.getElementById("lista")?.scrollIntoView({ behavior: "smooth", block: "start" });
 });
+
+// ---------- Analytics: clique no botão da loja (link de afiliado) ----------
+$("ficha-link").addEventListener("click", () => {
+  if (!atual || typeof window.gtag !== "function") return;
+  window.gtag("event", "clique_produto", {
+    produto_id: atual.id,
+    produto_nome: atual.nome,
+    ambiente: A.titulo,
+    loja: /shopee/i.test(atual.loja) ? "Shopee" : "Mercado Livre",
+    value: atual.preco,
+    currency: "BRL",
+    transport_type: "beacon",
+  });
+});
