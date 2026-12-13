@@ -26,20 +26,15 @@ window.PLANTA = {
    "total": 9347.18
   },
   {
-   "id": "sala",
-   "nome": "Sala e cozinha",
-   "x": 2.85,
-   "y": 21.9,
-   "w": 37.01,
-   "h": 73.94
-  },
-  {
    "id": "varanda",
    "nome": "Varanda",
    "x": 2.85,
    "y": 3.88,
    "w": 37.01,
-   "h": 15.62
+   "h": 15.62,
+   "link": "varanda.html",
+   "itens": 10,
+   "total": 1289.15
   },
   {
    "id": "banheiro",
@@ -51,6 +46,38 @@ window.PLANTA = {
    "link": "banheiro.html",
    "itens": 17,
    "total": 3624.81
+  },
+  {
+   "id": "cozinha",
+   "nome": "Cozinha",
+   "x": 2.85,
+   "y": 21.9,
+   "w": 14.23,
+   "h": 73.94,
+   "link": "cozinha.html",
+   "itens": 19,
+   "total": 9665.7
+  },
+  {
+   "id": "sala",
+   "nome": "Sala",
+   "x": 17.08,
+   "y": 21.9,
+   "w": 22.78,
+   "h": 73.94,
+   "link": "sala.html",
+   "itens": 20,
+   "total": 10635.55
+  },
+  {
+   "id": "sala",
+   "nome": "Home office",
+   "x": 39.86,
+   "y": 74.21,
+   "w": 34.93,
+   "h": 21.63,
+   "link": "sala.html",
+   "nota": "Na página da sala"
   }
  ]
 };

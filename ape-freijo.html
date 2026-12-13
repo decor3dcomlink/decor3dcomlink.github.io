@@ -24,16 +24,16 @@
     <p>Apartamento de 2 quartos e 45 m², decorado cômodo por cômodo no estilo japandi. <strong>Toque num cômodo da planta</strong> para entrar e ver cada produto com preço e link.</p>
   </section>
   <div class="planta" id="planta">
-    <img src="img/planta-ape-freijo.jpg?v=202612102200" alt="Planta do Apê Freijó vista de cima, com os quartos decorados" width="1686" height="1082">
+    <img src="img/planta-ape-freijo.jpg?v=202612131440" alt="Planta do Apê Freijó vista de cima, com todos os cômodos decorados" width="1686" height="1082">
   </div>
-  <p class="planta-legenda"><span class="planta-chave pronto"></span> decorado, toque para entrar <span class="planta-chave breve"></span> em breve</p>
+  <p class="planta-legenda"><span class="planta-chave pronto"></span> decorado, toque para entrar</p>
   <div class="projetos" id="comodos"></div>
   <footer class="aviso">
     <p><strong>Links de afiliado.</strong> Este site participa dos programas de afiliados da Shopee e do Mercado Livre: se você comprar por estes links, recebemos uma comissão, sem custo a mais para você.</p>
-    <p>Preços sem cupom e sujeitos a mudança. Confira sempre o valor, a cor e as medidas na loja antes de comprar.</p>
+    <p>Preços sujeitos a mudança; alguns valem só no Pix ou com cupom do anúncio. Confira sempre o valor, a cor e as medidas na loja antes de comprar.</p>
   </footer>
 </main>
-<script src="dados/planta-ape-freijo.js?v=202612102200"></script>
+<script src="dados/planta-ape-freijo.js?v=202612131440"></script>
 <script>
 (function () {
   var brl = function (v) { return v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" }); };
@@ -44,9 +44,10 @@
     el.style.cssText = "left:" + a.x + "%;top:" + a.y + "%;width:" + a.w + "%;height:" + a.h + "%";
     if (a.link) { el.href = a.link; el.setAttribute("aria-label", a.nome + ": entrar"); }
     el.innerHTML = '<span class="comodo-rotulo"><strong>' + a.nome + '</strong>' +
-      (a.link ? '<small>' + a.itens + ' produtos · ' + brl(a.total) + '</small><em>Entrar &rarr;</em>' : '<small>Em breve</small>') + '</span>';
+      (a.nota ? '<small>' + a.nota + '</small><em>Entrar &rarr;</em>' :
+       a.link ? '<small>' + a.itens + ' produtos · ' + brl(a.total) + '</small><em>Entrar &rarr;</em>' : '<small>Em breve</small>') + '</span>';
     planta.appendChild(el);
-    if (a.link) {
+    if (a.link && !a.nota) {
       var c = document.createElement("a");
       c.className = "projeto"; c.href = a.link;
       c.innerHTML = '<img class="projeto-capa" src="img/capa-' + a.id + '.jpg" alt="' + a.nome + '" width="1200" height="630" loading="lazy">' +
