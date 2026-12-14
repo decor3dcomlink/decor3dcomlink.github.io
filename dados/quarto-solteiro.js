@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "quarto-solteiro",
  "titulo": "Quarto de solteiro · Apê Freijó",
  "descricao": "Segundo quarto do Apê Freijó (2,25 × 3,09 m): cama de solteiro que vira sofá, escrivaninha embaixo da janela, guarda-roupa ripado e toques de verde-sálvia. Toque nos pontos para ver cada produto.",
- "atualizado": "13/12/2026",
+ "atualizado": "14/12/2026",
  "tv": "T20",
  "rotuloTotal": "Quarto completo",
  "vistas": [
@@ -869,4 +869,4 @@ window.AMBIENTE = {
   }
  ]
 };
-window.AMBIENTE.versao = "202612132337";
+window.AMBIENTE.versao = "202612141526";

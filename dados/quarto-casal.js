@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "quarto-casal",
  "titulo": "Quarto de casal · Apê Freijó",
  "descricao": "Quarto de casal do Apê Freijó, um apartamento de 2 quartos (45 m²): madeira clara, off-white e tons de caramelo, com cama queen, guarda-roupa com espelho e ar-condicionado. Toque nos pontos para ver cada produto.",
- "atualizado": "13/12/2026",
+ "atualizado": "14/12/2026",
  "tv": "Q19",
  "rotuloTotal": "Quarto completo",
  "vistas": [
@@ -991,4 +991,4 @@ window.AMBIENTE = {
   }
  ]
 };
-window.AMBIENTE.versao = "202612132254";
+window.AMBIENTE.versao = "202612141526";
