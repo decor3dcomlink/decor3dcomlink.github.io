@@ -23,7 +23,7 @@ window.PLANTA = {
    "h": 50.0,
    "link": "quarto-casal.html",
    "itens": 23,
-   "total": 9347.18
+   "total": 9225.67
   },
   {
    "id": "varanda",
