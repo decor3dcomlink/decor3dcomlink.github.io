@@ -1,7 +1,9 @@
 const A = window.AMBIENTE;
 const $ = (id) => document.getElementById(id);
 const brl = (v) => v == null ? "" : v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
-const porId = Object.fromEntries(A.produtos.map((p) => [p.id, { ...p, precoTexto: brl(p.preco) }]));
+// vizinhos: produtos de outro cômodo que aparecem nesta cena (área aberta); clicáveis, fora da lista e do total
+const porId = Object.fromEntries([...A.produtos, ...(A.vizinhos || []).map((p) => ({ ...p, outro: true }))]
+  .map((p) => [p.id, { ...p, precoTexto: brl(p.preco) }]));
 const cenaEl = $("cena");
 const pontos = $("pontos");
 let tour = null;   // visualizador 360° (se o aparelho aguentar)
@@ -77,7 +79,7 @@ new ResizeObserver(encaixarPontos).observe(cenaEl);
 // ---------- lista por categoria ----------
 const ordem = ["Móveis", "Roupa de cama", "Eletrônicos", "Iluminação", "Decoração", "Têxteis", "Parede"];
 const grupos = {};
-for (const p of Object.values(porId)) (grupos[p.categoria] ||= []).push(p);
+for (const p of A.produtos) (grupos[p.categoria] ||= []).push(porId[p.id]);
 const cats = Object.keys(grupos).sort((a, b) => (ordem.indexOf(a) + 99) % 99 - (ordem.indexOf(b) + 99) % 99);
 for (const c of cats) {
   const sec = document.createElement("div");
@@ -107,7 +109,7 @@ function abrir(id, { semHistorico = false } = {}) {
   if (!p) return;
   atual = p;
   $("ficha-midia").innerHTML = `<img src="${p.foto}" alt="${p.nome}">`;
-  $("ficha-cat").textContent = p.categoria;
+  $("ficha-cat").textContent = p.outro ? `${p.de} · ${p.categoria}` : p.categoria;
   $("ficha-nome").textContent = p.nome;
   $("ficha-titulo").textContent = p.titulo || "";
   $("ficha-nota").innerHTML = p.nota
@@ -115,12 +117,21 @@ function abrir(id, { semHistorico = false } = {}) {
     : "";
   $("ficha-original").textContent = p.precoOriginal ? brl(p.precoOriginal) : "";
   $("ficha-valor").textContent = brl(p.preco);
-  if (qtd(p) > 1) $("ficha-nota").innerHTML += `${p.nota ? " · " : ""}<strong>${qtd(p)} unidades</strong> no ambiente (preço de cada)`;
+  if (qtd(p) > 1) $("ficha-nota").innerHTML += `${p.nota ? " · " : ""}<strong>${qtd(p)} unidades</strong> ${p.outro ? p.de.replace(/^Da /, "na ") : "no ambiente"} (preço de cada)`;
   const link = $("ficha-link");
   const shopee = /shopee/i.test(p.loja);
   link.href = p.link;
   link.className = "botao-loja " + (shopee ? "shopee" : "ml");
   link.textContent = shopee ? "Ver na Shopee" : "Ver no Mercado Livre";
+  let irOutro = $("ficha-outro");
+  if (!irOutro) {
+    irOutro = document.createElement("a");
+    irOutro.id = "ficha-outro";
+    irOutro.className = "botao-outro";
+    link.parentNode.appendChild(irOutro);
+  }
+  irOutro.hidden = !p.outro;
+  if (p.outro) { irOutro.href = `${p.pagina}#${p.id}`; irOutro.innerHTML = `${p.chamada} &rarr;`; }
   const b3d = $("ficha-3d");
   b3d.hidden = !p.modelo3d;
   b3d.textContent = "Girar em 3D";

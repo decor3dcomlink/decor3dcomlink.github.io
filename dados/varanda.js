@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "varanda",
  "titulo": "Varanda · Apê Freijó",
  "descricao": "Varanda do Apê Freijó (3,6 × 1 m): deck de madeira, mesinha bistrô para dois, plantas e varal de luzes. Toque nos pontos para ver cada produto.",
- "atualizado": "13/12/2026",
+ "atualizado": "14/12/2026",
  "tv": "V01",
  "rotuloTotal": "Varanda completa",
  "vistas": [
@@ -19,24 +19,24 @@ window.AMBIENTE = {
      0.7
     ],
     "V03": [
-     0.5922,
-     0.8695
+     0.6227,
+     0.8355
     ],
     "V04": [
-     0.4254,
-     0.1468
+     0.425,
+     0.1476
     ],
     "V06": [
-     0.4364,
-     0.6789
+     0.4386,
+     0.6767
     ],
     "V07": [
      0.53,
      0.53
     ],
     "V09": [
-     0.4688,
-     0.4232
+     0.4691,
+     0.4243
     ]
    }
   },
@@ -52,7 +52,7 @@ window.AMBIENTE = {
      0.484
     ],
     "V04": [
-     0.5069,
+     0.5068,
      0.213
     ],
     "V05": [
@@ -60,20 +60,20 @@ window.AMBIENTE = {
      0.28
     ],
     "V06": [
-     0.5527,
-     0.6246
+     0.6773,
+     0.6944
     ],
     "V07": [
-     0.4918,
-     0.6754
+     0.4993,
+     0.6671
     ],
     "V08": [
      0.46,
      0.385
     ],
     "V09": [
-     0.5385,
-     0.4465
+     0.5379,
+     0.4489
     ],
     "V10": [
      0.555,
@@ -102,55 +102,100 @@ window.AMBIENTE = {
     },
     "olhar": 3.0077,
     "produtos": {
+     "K01": [
+      -0.422,
+      -0.9064,
+      -0.0183
+     ],
+     "L01": [
+      0.4472,
+      -0.6842,
+      -0.5761
+     ],
+     "L02": [
+      0.246,
+      -0.811,
+      -0.5307
+     ],
+     "L05": [
+      -0.1537,
+      -0.5321,
+      -0.8326
+     ],
+     "L06": [
+      -0.4714,
+      -0.7554,
+      -0.4551
+     ],
+     "L09": [
+      0.1469,
+      -0.9422,
+      -0.3012
+     ],
+     "L12": [
+      0.5541,
+      -0.8323,
+      0.0157
+     ],
+     "L13": [
+      -0.6992,
+      -0.61,
+      -0.3727
+     ],
+     "L21": [
+      -0.2009,
+      -0.8091,
+      0.5523
+     ],
      "V01": [
-      -0.8582,
-      0.1621,
-      -0.4871
+      -0.8599,
+      0.1602,
+      -0.4846
      ],
      "V02": [
-      -0.8973,
-      0.1891,
-      -0.399
+      -0.8992,
+      0.2053,
+      -0.3865
      ],
      "V03": [
-      -0.0914,
-      0.1256,
-      -0.9879
+      -0.1157,
+      0.1201,
+      -0.986
      ],
      "V04": [
-      -0.5287,
-      0.1818,
-      0.8291
+      -0.5286,
+      0.1819,
+      0.8292
      ],
      "V05": [
-      0.9425,
-      0.1437,
-      0.3016
+      0.9271,
+      0.2054,
+      0.3135
      ],
      "V06": [
-      -0.6904,
-      0.0539,
-      -0.7215
+      -0.6783,
+      0.053,
+      -0.7328
      ],
      "V07": [
-      -0.8453,
-      0.1885,
-      -0.5
+      -0.8466,
+      0.1886,
+      -0.4976
      ],
      "V08": [
-      0.3473,
-      0.3486,
-      -0.8706
+      0.3585,
+      0.3469,
+      -0.8667
      ],
      "V09": [
-      -0.9397,
-      0.1377,
-      -0.3129
+      -0.9396,
+      0.1404,
+      -0.3122
      ],
      "V10": [
-      0.9637,
-      0.2587,
-      -0.0665
+      0.961,
+      0.2688,
+      -0.0642
      ]
     },
     "faces": {
@@ -179,55 +224,90 @@ window.AMBIENTE = {
     },
     "olhar": -2.903,
     "produtos": {
+     "K17": [
+      -0.8553,
+      -0.5139,
+      -0.0668
+     ],
+     "L01": [
+      0.4611,
+      -0.6914,
+      -0.5562
+     ],
+     "L02": [
+      0.4421,
+      -0.8189,
+      -0.3659
+     ],
+     "L05": [
+      0.3108,
+      -0.5701,
+      -0.7605
+     ],
+     "L09": [
+      0.3042,
+      -0.9179,
+      -0.2547
+     ],
+     "L12": [
+      0.6582,
+      -0.7528,
+      0.0083
+     ],
+     "L13": [
+      0.0442,
+      -0.907,
+      -0.4189
+     ],
      "V01": [
-      -0.7338,
-      -0.193,
-      -0.6514
+      -0.7342,
+      -0.1927,
+      -0.6511
      ],
      "V02": [
-      -0.8683,
-      0.0675,
-      -0.4915
+      -0.8696,
+      0.0621,
+      -0.4898
      ],
      "V03": [
-      0.1389,
-      -0.1766,
-      -0.9744
+      0.2078,
+      -0.1665,
+      -0.9639
      ],
      "V04": [
-      -0.6166,
-      -0.3977,
-      0.6795
+      -0.6157,
+      -0.3996,
+      0.6791
      ],
      "V05": [
-      0.9587,
-      -0.2215,
-      0.1786
+      0.9597,
+      -0.216,
+      0.1795
      ],
      "V06": [
-      -0.3582,
-      -0.17,
-      -0.918
+      -0.3668,
+      -0.1811,
+      -0.9125
      ],
      "V07": [
-      -0.6322,
-      -0.2518,
-      -0.7328
-     ],
-     "V08": [
-      0.6676,
-      0.0132,
+      -0.6103,
+      -0.271,
       -0.7444
      ],
+     "V08": [
+      0.6686,
+      0.0132,
+      -0.7435
+     ],
      "V09": [
-      -0.8272,
-      -0.2945,
-      -0.4786
+      -0.8285,
+      -0.29,
+      -0.479
      ],
      "V10": [
-      0.9711,
-      -0.2361,
-      -0.0362
+      0.9759,
+      -0.2154,
+      -0.035
      ]
     },
     "faces": {
@@ -393,6 +473,224 @@ window.AMBIENTE = {
    "foto": "img/produtos/V10.webp",
    "modelo3d": null
   }
+ ],
+ "vizinhos": [
+  {
+   "id": "L01",
+   "nome": "Sofá Beny 1,80 m linho cru",
+   "titulo": "Sofá Beny 1,80 Linho Cru Pés Em Madeira Cor Bege",
+   "categoria": "Móveis",
+   "loja": "Mercado Livre",
+   "preco": 1078.0,
+   "precoOriginal": null,
+   "nota": 4.7,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/1W51wV9",
+   "foto": "img/produtos/L01.webp",
+   "modelo3d": null,
+   "de": "Da sala",
+   "pagina": "sala.html",
+   "chamada": "Ver a sala completa"
+  },
+  {
+   "id": "L02",
+   "nome": "Kit 3 capas de almofada linho e couro",
+   "titulo": "Kit 3 Capas de Almofada Linho e Couro Caramelo 45x45cm 30x50cm",
+   "categoria": "Decoração",
+   "loja": "Mercado Livre",
+   "preco": 122.72,
+   "precoOriginal": null,
+   "nota": 4.9,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/1Xnepi3",
+   "foto": "img/produtos/L02.webp",
+   "modelo3d": null,
+   "de": "Da sala",
+   "pagina": "sala.html",
+   "chamada": "Ver a sala completa"
+  },
+  {
+   "id": "L05",
+   "nome": "Tapete grosso 1,40 × 2,00 m",
+   "titulo": "Tapete Grosso 1,40x2,00m com Toque Macio e Confortável",
+   "categoria": "Decoração",
+   "loja": "Shopee",
+   "preco": 93.39,
+   "precoOriginal": null,
+   "nota": 4.9,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://s.shopee.com.br/20xjDdUQfH",
+   "foto": "img/produtos/L05.webp",
+   "modelo3d": null,
+   "de": "Da sala",
+   "pagina": "sala.html",
+   "chamada": "Ver a sala completa"
+  },
+  {
+   "id": "L06",
+   "nome": "Rack suspenso freijó e off-white",
+   "titulo": "Rack Suspenso Pequeno Quarto Painel Parede Sala Tv Estante Cor Freijó Com Off White",
+   "categoria": "Móveis",
+   "loja": "Mercado Livre",
+   "preco": 329.0,
+   "precoOriginal": null,
+   "nota": 4.7,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/2k9biUB",
+   "foto": "img/produtos/L06.webp",
+   "modelo3d": null,
+   "de": "Da sala",
+   "pagina": "sala.html",
+   "chamada": "Ver a sala completa"
+  },
+  {
+   "id": "L07",
+   "nome": "Smart TV 4K 43\" LG",
+   "titulo": "Smart TV 4K 43\" LG NANO UHD AI NU850 2026 - 43NU850BPSA",
+   "categoria": "Eletrônicos",
+   "loja": "Mercado Livre",
+   "preco": 1970.0,
+   "precoOriginal": null,
+   "nota": 4.9,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/1U5GR6g",
+   "foto": "img/produtos/L07.webp",
+   "modelo3d": null,
+   "de": "Da sala",
+   "pagina": "sala.html",
+   "chamada": "Ver a sala completa"
+  },
+  {
+   "id": "L09",
+   "nome": "Kit 4 cadeiras de jantar Manuela",
+   "titulo": "Kit 4 Cadeira De Jantar Manuela Madeira Estofada Di Franco",
+   "categoria": "Móveis",
+   "loja": "Mercado Livre",
+   "preco": 1436.0,
+   "precoOriginal": null,
+   "nota": 4.8,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/1AVuiXk",
+   "foto": "img/produtos/L09.webp",
+   "modelo3d": null,
+   "de": "Da sala",
+   "pagina": "sala.html",
+   "chamada": "Ver a sala completa"
+  },
+  {
+   "id": "L12",
+   "nome": "Quadro folhagem bege (escolha 110 × 70)",
+   "titulo": "Quadro Decorativo Grande Folhagem Bege 110x80cm para Sala Quarto Escritório",
+   "categoria": "Decoração",
+   "loja": "Shopee",
+   "preco": 69.9,
+   "precoOriginal": null,
+   "nota": 4.7,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://s.shopee.com.br/BW52GbPNy",
+   "foto": "img/produtos/L12.webp",
+   "modelo3d": null,
+   "de": "Da sala",
+   "pagina": "sala.html",
+   "chamada": "Ver a sala completa"
+  },
+  {
+   "id": "L13",
+   "nome": "Cortina voil de linho com blackout",
+   "titulo": "Cortina Voil Gaze De Linho C/forro Blackout 3,00x2,50",
+   "categoria": "Têxteis",
+   "loja": "Mercado Livre",
+   "preco": 197.3,
+   "precoOriginal": null,
+   "nota": 4.9,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/1k792Eh",
+   "foto": "img/produtos/L13.webp",
+   "modelo3d": null,
+   "de": "Da sala",
+   "pagina": "sala.html",
+   "chamada": "Ver a sala completa"
+  },
+  {
+   "id": "L15",
+   "nome": "Escrivaninha Star 120 × 45",
+   "titulo": "Escrivania Mesa Para Estudo Star 120cm X 74cm X 45cm - Klm",
+   "categoria": "Móveis",
+   "loja": "Mercado Livre",
+   "preco": 176.8,
+   "precoOriginal": 458.8,
+   "nota": 4.6,
+   "avaliacoes": 1207,
+   "qtd": 1,
+   "link": "https://meli.la/2tVtWfe",
+   "foto": "img/produtos/L15.webp",
+   "modelo3d": null,
+   "de": "Da sala",
+   "pagina": "sala.html",
+   "chamada": "Ver a sala completa"
+  },
+  {
+   "id": "L21",
+   "nome": "Plafon 40 × 40 freijó (lâmpadas não inclusas)",
+   "titulo": "Luminária Sobrepor Teto Acrílico 40x40 Com Madeira Mdf 110v/220v (bivolt) Freijo",
+   "categoria": "Iluminação",
+   "loja": "Mercado Livre",
+   "preco": 239.0,
+   "precoOriginal": null,
+   "nota": 4.8,
+   "avaliacoes": 48,
+   "qtd": 1,
+   "link": "https://meli.la/1hz8CWC",
+   "foto": "img/produtos/L21.webp",
+   "modelo3d": null,
+   "de": "Da sala",
+   "pagina": "sala.html",
+   "chamada": "Ver a sala completa"
+  },
+  {
+   "id": "K01",
+   "nome": "Geladeira Consul frost free 377 L",
+   "titulo": "Geladeira Consul Frost Free 377 Litros Duplex Inox CRM44MK",
+   "categoria": "Eletrodomésticos",
+   "loja": "Mercado Livre",
+   "preco": 3155.0,
+   "precoOriginal": null,
+   "nota": 4.9,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/1wLKwKw",
+   "foto": "img/produtos/K01.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K17",
+   "nome": "Cesto de roupa de bambu 72 L",
+   "titulo": "Cesto de Roupa Bambu Retangular de 72L com Tampa e Forro de Linho",
+   "categoria": "Utilidades",
+   "loja": "Mercado Livre",
+   "preco": 55.99,
+   "precoOriginal": null,
+   "nota": 4.9,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/2frq2Jy",
+   "foto": "img/produtos/K17.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  }
  ]
 };
-window.AMBIENTE.versao = "202612131554";
+window.AMBIENTE.versao = "202612141009";

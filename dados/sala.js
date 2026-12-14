@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "sala",
  "titulo": "Sala · Apê Freijó",
  "descricao": "Sala do Apê Freijó com estar, jantar para 4 e um home office no corredor: sofá de linho, madeira freijó, tons de areia e caramelo. Toque nos pontos para ver cada produto.",
- "atualizado": "13/12/2026",
+ "atualizado": "14/12/2026",
  "tv": "L20",
  "rotuloTotal": "Sala completa",
  "vistas": [
@@ -14,37 +14,81 @@ window.AMBIENTE = {
    "largura": 1080,
    "altura": 1920,
    "pontos": {
+    "K06": [
+     0.0592,
+     0.54
+    ],
+    "K17": [
+     0.1277,
+     0.4633
+    ],
+    "K21": [
+     0.1076,
+     0.2819
+    ],
+    "K23": [
+     0.1482,
+     0.6089
+    ],
+    "K25": [
+     0.1187,
+     0.7338
+    ],
     "L01": [
-     0.7865,
-     0.5218
+     0.85,
+     0.6628
     ],
     "L02": [
-     0.8403,
-     0.472
+     0.8977,
+     0.6021
     ],
     "L04": [
-     0.7685,
-     0.8156
+     0.6998,
+     0.8576
     ],
     "L05": [
-     0.5755,
-     0.6342
+     0.6386,
+     0.7303
     ],
     "L06": [
-     0.3167,
-     0.5387
+     0.4605,
+     0.6091
     ],
     "L07": [
-     0.2982,
-     0.3682
+     0.4108,
+     0.4946
     ],
     "L11": [
-     0.4274,
-     0.4725
+     0.5312,
+     0.5845
     ],
     "L13": [
-     0.5506,
-     0.205
+     0.6364,
+     0.3605
+    ],
+    "L21": [
+     0.717,
+     0.2235
+    ],
+    "L23": [
+     0.394,
+     0.5973
+    ],
+    "L24": [
+     0.4665,
+     0.5312
+    ],
+    "L25": [
+     0.4359,
+     0.5762
+    ],
+    "V03": [
+     0.6965,
+     0.6044
+    ],
+    "V10": [
+     0.8806,
+     0.4506
     ]
    }
   },
@@ -64,24 +108,28 @@ window.AMBIENTE = {
      0.68
     ],
     "L10": [
-     0.3587,
-     0.2253
+     0.3174,
+     0.1574
     ],
     "L15": [
-     0.5337,
-     0.4952
+     0.3832,
+     0.4516
     ],
     "L18": [
-     0.4234,
-     0.4478
+     0.1978,
+     0.3884
     ],
     "L19": [
-     0.3577,
-     0.5163
+     0.3095,
+     0.4973
     ],
     "L20": [
-     0.6634,
-     0.2956
+     0.5587,
+     0.2083
+    ],
+    "L22": [
+     0.2733,
+     0.1442
     ]
    }
   },
@@ -92,29 +140,57 @@ window.AMBIENTE = {
    "largura": 1080,
    "altura": 1920,
    "pontos": {
+    "K01": [
+     0.6773,
+     0.4193
+    ],
+    "K04": [
+     0.7726,
+     0.4007
+    ],
+    "K19": [
+     0.7874,
+     0.4748
+    ],
+    "K20": [
+     0.7953,
+     0.3179
+    ],
     "L09": [
-     0.8614,
-     0.4977
+     0.7474,
+     0.532
+    ],
+    "L10": [
+     0.8382,
+     0.3656
     ],
     "L14": [
-     0.0941,
-     0.4825
+     0.297,
+     0.5793
     ],
     "L15": [
      0.23,
      0.56
     ],
     "L16": [
-     0.5224,
-     0.6308
+     0.5513,
+     0.61
+    ],
+    "L17": [
+     0.0784,
+     0.664
     ],
     "L18": [
-     0.3519,
-     0.4521
+     0.4226,
+     0.485
     ],
     "L20": [
-     0.6213,
-     0.2236
+     0.5579,
+     0.3119
+    ],
+    "L22": [
+     0.6344,
+     0.1592
     ]
    }
   }
@@ -144,105 +220,170 @@ window.AMBIENTE = {
     },
     "olhar": 1.4117,
     "produtos": {
+     "K01": [
+      -0.99,
+      0.0027,
+      -0.141
+     ],
+     "K02": [
+      -0.5299,
+      0.7981,
+      -0.2866
+     ],
+     "K03": [
+      -0.5781,
+      0.8159,
+      0.0137
+     ],
+     "K04": [
+      -0.9338,
+      0.3565,
+      -0.0302
+     ],
+     "K05": [
+      -0.7741,
+      0.6148,
+      0.151
+     ],
+     "K06": [
+      -0.4074,
+      0.8908,
+      -0.2011
+     ],
+     "K14": [
+      -0.4763,
+      0.5418,
+      -0.6925
+     ],
+     "K18": [
+      -0.9601,
+      0.2532,
+      -0.1187
+     ],
+     "K19": [
+      -0.6708,
+      0.5803,
+      -0.4619
+     ],
+     "K20": [
+      -0.6025,
+      0.6355,
+      0.4828
+     ],
      "L01": [
-      0.3025,
-      0.9186,
-      -0.2543
+      0.3006,
+      0.9191,
+      -0.2549
      ],
      "L02": [
-      0.3416,
-      0.9107,
-      -0.2324
+      0.3394,
+      0.9139,
+      -0.2229
      ],
      "L03": [
-      0.4424,
-      0.8308,
-      -0.3378
+      0.4375,
+      0.8384,
+      -0.325
      ],
      "L04": [
-      0.1816,
-      0.853,
-      -0.4893
+      0.1819,
+      0.8532,
+      -0.4889
      ],
      "L05": [
-      0.1071,
-      0.8686,
-      -0.4838
+      0.1209,
+      0.8709,
+      -0.4763
      ],
      "L06": [
-      -0.0798,
-      0.9502,
-      -0.3014
+      -0.0449,
+      0.9718,
+      -0.2314
      ],
      "L07": [
-      -0.1115,
-      0.9901,
-      -0.0855
+      -0.1112,
+      0.9903,
+      -0.0837
      ],
      "L08": [
-      0.4446,
-      0.5982,
-      -0.6667
+      0.4307,
+      0.6027,
+      -0.6718
      ],
      "L09": [
-      0.5267,
-      0.5236,
-      -0.6697
+      0.535,
+      0.5171,
+      -0.6681
      ],
      "L10": [
-      0.6184,
-      0.6593,
-      0.4276
+      0.6215,
+      0.6608,
+      0.4208
      ],
      "L11": [
-      -0.0055,
-      0.9694,
-      -0.2453
+      0.0008,
+      0.9728,
+      -0.2315
      ],
      "L12": [
-      0.4565,
-      0.8897,
-      0.0061
+      0.4603,
+      0.8877,
+      0.0065
      ],
      "L13": [
-      0.1062,
-      0.9789,
-      0.1744
+      0.0989,
+      0.9817,
+      0.1628
      ],
      "L14": [
-      0.9959,
-      -0.0726,
-      -0.0538
+      0.996,
+      -0.0739,
+      -0.0496
      ],
      "L15": [
-      0.8541,
-      -0.1479,
-      -0.4986
+      0.854,
+      -0.1511,
+      -0.4979
      ],
      "L16": [
-      0.8589,
-      -0.0588,
-      -0.5087
+      0.8607,
+      -0.059,
+      -0.5056
      ],
      "L17": [
-      0.9899,
-      -0.0538,
-      -0.1309
+      0.9909,
+      -0.0548,
+      -0.1233
      ],
      "L18": [
       0.9742,
-      -0.1166,
-      -0.1933
+      -0.1167,
+      -0.1934
      ],
      "L19": [
-      0.6465,
-      0.6594,
-      -0.3838
+      0.647,
+      0.659,
+      -0.3836
      ],
      "L20": [
-      0.828,
-      -0.2599,
-      0.4969
+      0.8235,
+      -0.2617,
+      0.5034
+     ],
+     "L21": [
+      0.1873,
+      0.9325,
+      0.3088
+     ],
+     "L22": [
+      0.9022,
+      0.0644,
+      0.4265
+     ],
+     "L24": [
+      -0.0677,
+      0.9873,
+      -0.1439
      ]
     },
     "faces": {
@@ -276,90 +417,165 @@ window.AMBIENTE = {
     },
     "olhar": 1.1659,
     "produtos": {
+     "K01": [
+      -0.463,
+      -0.8852,
+      -0.0454
+     ],
+     "K02": [
+      -0.7873,
+      -0.5147,
+      -0.3394
+     ],
+     "K05": [
+      -0.7606,
+      -0.6388,
+      0.1162
+     ],
+     "K19": [
+      -0.6361,
+      -0.7109,
+      -0.2998
+     ],
+     "K20": [
+      -0.5977,
+      -0.7054,
+      0.381
+     ],
+     "K22": [
+      -0.4258,
+      -0.4251,
+      -0.7987
+     ],
+     "K23": [
+      -0.5798,
+      -0.6996,
+      -0.4177
+     ],
      "L01": [
-      0.615,
-      0.1659,
-      -0.7708
+      0.6324,
+      0.1441,
+      -0.7611
      ],
      "L02": [
-      0.7345,
-      0.0864,
-      -0.6731
+      0.7308,
+      0.1012,
+      -0.6751
      ],
      "L03": [
-      0.5746,
-      -0.4928,
-      -0.6534
+      0.5745,
+      -0.5029,
+      -0.6458
      ],
      "L04": [
-      0.1662,
-      -0.4034,
-      -0.8998
+      0.1611,
+      -0.3972,
+      -0.9035
      ],
      "L05": [
-      0.0892,
-      -0.1008,
-      -0.9909
+      0.0675,
+      -0.0697,
+      -0.9953
      ],
      "L06": [
-      -0.4826,
-      0.1629,
-      -0.8606
+      -0.4793,
+      0.1098,
+      -0.8707
      ],
      "L07": [
-      -0.817,
-      0.4584,
-      -0.3499
+      -0.8228,
+      0.4478,
+      -0.35
      ],
      "L08": [
-      0.2882,
-      -0.8524,
-      -0.4364
+      0.2254,
+      -0.8658,
+      -0.4468
      ],
      "L09": [
-      0.3285,
-      -0.7577,
-      -0.5639
+      0.3349,
+      -0.7626,
+      -0.5535
      ],
      "L10": [
-      0.3394,
-      -0.8854,
-      0.3177
+      0.339,
+      -0.8853,
+      0.3183
      ],
      "L11": [
-      -0.2522,
-      0.5644,
-      -0.786
+      -0.2512,
+      0.5647,
+      -0.7862
      ],
      "L12": [
-      0.9933,
-      0.113,
-      0.026
+      0.9946,
+      0.1018,
+      0.0173
      ],
      "L13": [
-      0.1082,
-      0.8006,
-      0.5893
+      0.2564,
+      0.6962,
+      0.6705
      ],
      "L15": [
-      0.3923,
-      -0.8959,
-      -0.2087
+      0.3943,
+      -0.8947,
+      -0.2097
      ],
      "L16": [
-      0.4766,
-      -0.8427,
-      -0.2506
+      0.4747,
+      -0.8443,
+      -0.2486
      ],
      "L19": [
-      0.3485,
-      -0.8908,
-      -0.2915
+      0.3524,
+      -0.889,
+      -0.2925
      ],
      "L20": [
-      0.2054,
-      -0.958,
-      0.2001
+      0.2041,
+      -0.9588,
+      0.1975
+     ],
+     "L21": [
+      0.2902,
+      -0.0932,
+      0.9524
+     ],
+     "L22": [
+      0.4479,
+      -0.8464,
+      0.2881
+     ],
+     "L23": [
+      -0.6067,
+      0.0646,
+      -0.7923
+     ],
+     "L24": [
+      -0.531,
+      0.6673,
+      -0.5222
+     ],
+     "L25": [
+      -0.553,
+      0.3594,
+      -0.7517
+     ],
+     "V03": [
+      0.1981,
+      0.7223,
+      -0.6626
+     ],
+     "V05": [
+      0.6905,
+      0.7172,
+      0.0933
+     ],
+     "V10": [
+      0.5947,
+      0.8036,
+      -0.0231
      ]
     },
     "faces": {
@@ -393,55 +609,85 @@ window.AMBIENTE = {
     },
     "olhar": -2.1855,
     "produtos": {
+     "K01": [
+      -0.9908,
+      -0.1107,
+      -0.0783
+     ],
+     "K04": [
+      -0.9982,
+      0.0578,
+      -0.014
+     ],
+     "K05": [
+      -0.9772,
+      0.2028,
+      0.0636
+     ],
+     "K19": [
+      -0.9601,
+      0.1663,
+      -0.2249
+     ],
+     "K20": [
+      -0.9516,
+      0.1862,
+      0.2445
+     ],
      "L08": [
-      -0.7415,
-      0.2415,
-      -0.626
+      -0.7427,
+      0.242,
+      -0.6243
      ],
      "L09": [
-      -0.8243,
-      0.0442,
-      -0.5643
+      -0.8218,
+      0.0418,
+      -0.5682
      ],
      "L10": [
-      -0.9407,
-      0.3086,
-      0.1408
+      -0.9416,
+      0.315,
+      0.1193
      ],
      "L14": [
-      0.6139,
-      -0.62,
-      -0.4886
+      0.6012,
+      -0.6095,
+      -0.5169
      ],
      "L15": [
-      -0.1531,
-      -0.4645,
-      -0.8722
+      -0.1486,
+      -0.4655,
+      -0.8725
      ],
      "L16": [
-      -0.2971,
-      -0.4205,
-      -0.8573
+      -0.2815,
+      -0.422,
+      -0.8618
      ],
      "L17": [
-      0.89,
-      -0.3447,
-      -0.2984
+      0.8888,
+      -0.3426,
+      -0.3042
      ],
      "L18": [
-      -0.0673,
-      -0.8549,
-      -0.5143
+      -0.0726,
+      -0.8453,
+      -0.5294
      ],
      "L19": [
-      -0.8892,
-      0.3324,
-      -0.3144
+      -0.8901,
+      0.3375,
+      -0.3063
      ],
      "L20": [
-      -0.8295,
-      -0.4167,
-      0.3719
+      -0.8307,
+      -0.4152,
+      0.3708
+     ],
+     "L22": [
+      0.0981,
+      -0.1887,
+      0.9771
      ]
     },
     "faces": {
@@ -756,7 +1002,408 @@ window.AMBIENTE = {
    "link": "https://meli.la/23XYaPm",
    "foto": "img/produtos/L20.webp",
    "modelo3d": null
+  },
+  {
+   "id": "L21",
+   "nome": "Plafon 40 × 40 freijó (lâmpadas não inclusas)",
+   "titulo": "Luminária Sobrepor Teto Acrílico 40x40 Com Madeira Mdf 110v/220v (bivolt) Freijo",
+   "categoria": "Iluminação",
+   "loja": "Mercado Livre",
+   "preco": 239.0,
+   "precoOriginal": null,
+   "nota": 4.8,
+   "avaliacoes": 48,
+   "qtd": 1,
+   "link": "https://meli.la/1hz8CWC",
+   "foto": "img/produtos/L21.webp",
+   "modelo3d": null
+  },
+  {
+   "id": "L22",
+   "nome": "Plafon 30 × 30 freijó (2 unidades)",
+   "titulo": "Plafon Sobrepor Luminária 30x30 Madeira Acrílico Freijó Mdf",
+   "categoria": "Iluminação",
+   "loja": "Mercado Livre",
+   "preco": 123.99,
+   "precoOriginal": null,
+   "nota": 4.8,
+   "avaliacoes": 420,
+   "qtd": 2,
+   "link": "https://meli.la/1DNTuV2",
+   "foto": "img/produtos/L22.webp",
+   "modelo3d": null
+  },
+  {
+   "id": "L23",
+   "nome": "Kit 2 caixas-livro de linho bege",
+   "titulo": "Kit 2 Caixas Livro Decorativas Linho Quero Minas Porta Objetos Bege",
+   "categoria": "Decoração",
+   "loja": "Mercado Livre",
+   "preco": 54.99,
+   "precoOriginal": 129.9,
+   "nota": 4.8,
+   "avaliacoes": 64,
+   "qtd": 1,
+   "link": "https://meli.la/2TyeeDs",
+   "foto": "img/produtos/L23.webp",
+   "modelo3d": null
+  },
+  {
+   "id": "L24",
+   "nome": "Trio de vasos com eucalipto (variação Flor Verde)",
+   "titulo": "Arranjo De Flor Artificial Planta Artificial Trio De Vasos Flor Verde",
+   "categoria": "Decoração",
+   "loja": "Mercado Livre",
+   "preco": 69.46,
+   "precoOriginal": 105.2,
+   "nota": 4.7,
+   "avaliacoes": 1736,
+   "qtd": 1,
+   "link": "https://meli.la/347XtKh",
+   "foto": "img/produtos/L24.webp",
+   "modelo3d": null
+  },
+  {
+   "id": "L25",
+   "nome": "Kit bandeja, vaso canelado e porta-vela (cor Areia, sem flores e vela)",
+   "titulo": "Kit Vaso Decorativo Bandeja Porta Vela Mesa Sala Moderno Areia Canelado",
+   "categoria": "Decoração",
+   "loja": "Mercado Livre",
+   "preco": 69.51,
+   "precoOriginal": 78.99,
+   "nota": 4.6,
+   "avaliacoes": 170,
+   "qtd": 1,
+   "link": "https://meli.la/2rADyXM",
+   "foto": "img/produtos/L25.webp",
+   "modelo3d": null
+  }
+ ],
+ "vizinhos": [
+  {
+   "id": "K01",
+   "nome": "Geladeira Consul frost free 377 L",
+   "titulo": "Geladeira Consul Frost Free 377 Litros Duplex Inox CRM44MK",
+   "categoria": "Eletrodomésticos",
+   "loja": "Mercado Livre",
+   "preco": 3155.0,
+   "precoOriginal": null,
+   "nota": 4.9,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/1wLKwKw",
+   "foto": "img/produtos/K01.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K02",
+   "nome": "Fogão Consul 4 bocas inox",
+   "titulo": "Fogão Consul 4 Bocas Inox Mesa de Vidro CFO4VAR",
+   "categoria": "Eletrodomésticos",
+   "loja": "Mercado Livre",
+   "preco": 1601.0,
+   "precoOriginal": null,
+   "nota": 4.8,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/2iHJh3V",
+   "foto": "img/produtos/K02.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K03",
+   "nome": "Depurador slim 60 cm inox",
+   "titulo": "Depurador E Exaustor Slim Pdr60i 60cm Inox Philco",
+   "categoria": "Eletrodomésticos",
+   "loja": "Mercado Livre",
+   "preco": 549.0,
+   "precoOriginal": 699.0,
+   "nota": 4.8,
+   "avaliacoes": 1833,
+   "qtd": 1,
+   "link": "https://meli.la/2QbcdKg",
+   "foto": "img/produtos/K03.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K04",
+   "nome": "Micro-ondas Midea 20 L",
+   "titulo": "Micro-ondas Midea 20L 220V Prata MHP20S2",
+   "categoria": "Eletrodomésticos",
+   "loja": "Mercado Livre",
+   "preco": 494.55,
+   "precoOriginal": null,
+   "nota": 4.9,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/2VFP1Kn",
+   "foto": "img/produtos/K04.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K05",
+   "nome": "Armário aéreo 120 cm freijó",
+   "titulo": "Armário Aéreo Cozinha Dacheri Pop 120cm 3 Portas Freijo Baunilha MDP",
+   "categoria": "Móveis",
+   "loja": "Mercado Livre",
+   "preco": 329.68,
+   "precoOriginal": null,
+   "nota": 4.8,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/2ctp3sD",
+   "foto": "img/produtos/K05.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K06",
+   "nome": "Máquina de lavar Consul 12 kg",
+   "titulo": "Máquina De Lavar Branca Consul 12kg Com Dosagem Econômica E Cor Branco 110v",
+   "categoria": "Eletrodomésticos",
+   "loja": "Mercado Livre",
+   "preco": 1462.0,
+   "precoOriginal": null,
+   "nota": 4.9,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/2vXoiT1",
+   "foto": "img/produtos/K06.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K14",
+   "nome": "Passadeira de cozinha 1,40 × 0,50",
+   "titulo": "Tapete Passadeira Cozinha Axia 1,40mx0,50cm Tear Jacquard",
+   "categoria": "Têxteis",
+   "loja": "Mercado Livre",
+   "preco": 59.9,
+   "precoOriginal": null,
+   "nota": 4.9,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/2BFRA6E",
+   "foto": "img/produtos/K14.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K17",
+   "nome": "Cesto de roupa de bambu 72 L",
+   "titulo": "Cesto de Roupa Bambu Retangular de 72L com Tampa e Forro de Linho",
+   "categoria": "Utilidades",
+   "loja": "Mercado Livre",
+   "preco": 55.99,
+   "precoOriginal": null,
+   "nota": 4.9,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/2frq2Jy",
+   "foto": "img/produtos/K17.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K18",
+   "nome": "Suporte de parede para micro-ondas",
+   "titulo": "Suporte Parede Microondas Forno Elétrico Ajustável Até 40 Kg",
+   "categoria": "Utilidades",
+   "loja": "Mercado Livre",
+   "preco": 78.95,
+   "precoOriginal": null,
+   "nota": 4.8,
+   "avaliacoes": 2649,
+   "qtd": 1,
+   "link": "https://meli.la/1Gmy5qm",
+   "foto": "img/produtos/K18.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K19",
+   "nome": "Balcão de pia 120 cm freijó",
+   "titulo": "Balcao De Pia Cozinha 120 Cm Armario Sem Tampo Copa Cor Freijo/baunilha",
+   "categoria": "Móveis",
+   "loja": "Mercado Livre",
+   "preco": 389.99,
+   "precoOriginal": null,
+   "nota": 4.8,
+   "avaliacoes": 68,
+   "qtd": 1,
+   "link": "https://meli.la/1KZZqKP",
+   "foto": "img/produtos/K19.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K20",
+   "nome": "Trilho preto 1,5 m com 5 spots LED",
+   "titulo": "Kit Trilho Eletrificado Parede Ou Teto 1,5m + 5 Spot Led 7w Estrutura Preto Luz 3000k Branco Quente",
+   "categoria": "Iluminação",
+   "loja": "Mercado Livre",
+   "preco": 139.9,
+   "precoOriginal": 169.9,
+   "nota": 4.9,
+   "avaliacoes": 285,
+   "qtd": 1,
+   "link": "https://meli.la/17epjd6",
+   "foto": "img/produtos/K20.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K21",
+   "nome": "Plafon 30 × 30 freijó",
+   "titulo": "Plafon Sobrepor Luminária 30x30 Madeira Acrílico Freijó Mdf",
+   "categoria": "Iluminação",
+   "loja": "Mercado Livre",
+   "preco": 123.99,
+   "precoOriginal": null,
+   "nota": 4.8,
+   "avaliacoes": 420,
+   "qtd": 1,
+   "link": "https://meli.la/1DNTuV2",
+   "foto": "img/produtos/K21.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K22",
+   "nome": "Balcão da península 120 cm freijó (pedra à parte, na marmoraria)",
+   "titulo": "Balcao De Pia Cozinha 120 Cm Armario Sem Tampo Copa Cor Freijo/baunilha",
+   "categoria": "Móveis",
+   "loja": "Mercado Livre",
+   "preco": 389.99,
+   "precoOriginal": null,
+   "nota": 4.8,
+   "avaliacoes": 68,
+   "qtd": 1,
+   "link": "https://meli.la/1KZZqKP",
+   "foto": "img/produtos/K22.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K23",
+   "nome": "Air fryer Mondial 4 L preta (escolher 220 V)",
+   "titulo": "Fritadeira sem óleo air fryer 4L Mondial 1500W AFN-40-BFT",
+   "categoria": "Eletrodomésticos",
+   "loja": "Mercado Livre",
+   "preco": 224.1,
+   "precoOriginal": null,
+   "nota": 4.9,
+   "avaliacoes": 97138,
+   "qtd": 1,
+   "link": "https://meli.la/2Fojzxf",
+   "foto": "img/produtos/K23.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "K25",
+   "nome": "Jogo de 6 taças de cristal 360 ml",
+   "titulo": "Jogo De 6 Taças Para Vinho Bohemia Cristal 360ml Design Luxo",
+   "categoria": "Utilidades",
+   "loja": "Mercado Livre",
+   "preco": 171.99,
+   "precoOriginal": 378.31,
+   "nota": 4.9,
+   "avaliacoes": 1630,
+   "qtd": 1,
+   "link": "https://meli.la/14Kt6B5",
+   "foto": "img/produtos/K25.webp",
+   "modelo3d": null,
+   "de": "Da cozinha",
+   "pagina": "cozinha.html",
+   "chamada": "Ver a cozinha completa"
+  },
+  {
+   "id": "V03",
+   "nome": "Deck de pinus 30 × 30 (kit com 4)",
+   "titulo": "Kit 4 Deck Madeira Modular 30x30 Natural Área Interna Pinus",
+   "categoria": "Piso",
+   "loja": "Mercado Livre",
+   "preco": 39.98,
+   "precoOriginal": null,
+   "nota": 4.8,
+   "avaliacoes": null,
+   "qtd": 9,
+   "link": "https://meli.la/11L1KRE",
+   "foto": "img/produtos/V03.webp",
+   "modelo3d": null,
+   "de": "Da varanda",
+   "pagina": "varanda.html",
+   "chamada": "Ver a varanda completa"
+  },
+  {
+   "id": "V05",
+   "nome": "Prateleira de pinus 60 × 20",
+   "titulo": "Prateleira Madeira Nicho Painel Pinus + Suporte 60x20",
+   "categoria": "Decoração",
+   "loja": "Mercado Livre",
+   "preco": 36.9,
+   "precoOriginal": null,
+   "nota": 4.8,
+   "avaliacoes": null,
+   "qtd": 2,
+   "link": "https://meli.la/1xvpjLu",
+   "foto": "img/produtos/V05.webp",
+   "modelo3d": null,
+   "de": "Da varanda",
+   "pagina": "varanda.html",
+   "chamada": "Ver a varanda completa"
+  },
+  {
+   "id": "V10",
+   "nome": "Kit 4 samambaias pendentes",
+   "titulo": "Kit 4 Pendentes Samambaia Artificial Realista de Plástico Verde",
+   "categoria": "Decoração",
+   "loja": "Mercado Livre",
+   "preco": 37.59,
+   "precoOriginal": null,
+   "nota": 4.7,
+   "avaliacoes": null,
+   "qtd": 1,
+   "link": "https://meli.la/22GvUwR",
+   "foto": "img/produtos/V10.webp",
+   "modelo3d": null,
+   "de": "Da varanda",
+   "pagina": "varanda.html",
+   "chamada": "Ver a varanda completa"
   }
  ]
 };
-window.AMBIENTE.versao = "202612131608";
+window.AMBIENTE.versao = "202612141008";

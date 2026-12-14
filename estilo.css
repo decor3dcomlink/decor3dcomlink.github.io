@@ -269,3 +269,8 @@ a.projeto:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(46, 4
   .comodo-rotulo small { display: none; }
 }
 .projetos .projeto-planta { grid-column: 1 / -1; }
+
+/* ficha de produto de outro cômodo (área aberta): caminho para a página dele */
+.botao-outro { display: block; text-align: center; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--borda, #E3DBCF); color: var(--texto); font-weight: 600; text-decoration: none; }
+.botao-outro:hover, .botao-outro:focus-visible { background: rgba(43, 41, 38, .05); }
+.botao-outro[hidden] { display: none; }
