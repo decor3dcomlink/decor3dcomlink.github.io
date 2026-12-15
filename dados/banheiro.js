@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "banheiro",
  "titulo": "Banheiro · Apê Freijó",
  "descricao": "Banheiro do Apê Freijó (2,08 × 1,34 m): box de correr de parede a parede, metais pretos, madeira freijó e toalhas em greige e taupe. Toque nos pontos para ver cada produto.",
- "atualizado": "11/12/2026",
+ "atualizado": "14/12/2026",
  "tv": "B05",
  "rotuloTotal": "Banheiro completo",
  "vistas": [
@@ -759,4 +759,4 @@ window.AMBIENTE = {
   }
  ]
 };
-window.AMBIENTE.versao = "202612111609";
+window.AMBIENTE.versao = "202612142235";
