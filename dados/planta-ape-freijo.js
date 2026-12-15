@@ -76,7 +76,7 @@ window.PLANTA = {
    "y": 74.21,
    "w": 34.93,
    "h": 21.63,
-   "link": "sala.html",
+   "link": "sala.html?p=home_office",
    "nota": "Na página da sala"
   }
  ]

@@ -13,7 +13,7 @@ const FACES = {
 const FOV_MIN = 30, FOV_MAX = 100;
 const v3 = (a) => new THREE.Vector3(...a);
 
-export function criarTour({ canvas, camadaPontos, camadaSetas, tour, produtos, aoTocarProduto, aoMudarPonto }) {
+export function criarTour({ canvas, camadaPontos, camadaSetas, tour, produtos, aoTocarProduto, aoMudarPonto, aoAndar }) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -150,7 +150,7 @@ export function criarTour({ canvas, camadaPontos, camadaSetas, tour, produtos, a
       b.className = "seta";
       b.innerHTML = `<span class="seta-icone" aria-hidden="true"></span><span class="seta-rotulo">${p.nome}</span>`;
       b.setAttribute("aria-label", `Ir para: ${p.nome}`);
-      b.addEventListener("click", () => irPara(p.id));
+      b.addEventListener("click", () => { aoAndar?.(p.id); irPara(p.id); });
       camadaSetas.appendChild(b);
       elSetas.push({ el: b, pos: alvo, ang: Math.atan2(d.y, d.x) });
     }
@@ -164,6 +164,28 @@ export function criarTour({ canvas, camadaPontos, camadaSetas, tour, produtos, a
     el.style.display = "";
     el.style.transform = `translate(${(tmp.x + 1) / 2 * largura}px, ${(1 - tmp.y) / 2 * altura}px)`;
     return true;
+  }
+
+  // pontos que caem a menos de 36 px um do outro na tela são afastados (senão o dedo acerta o produto errado)
+  const DIST_MIN = 36;
+  function afastarPontos() {
+    const vis = [];
+    for (const p of elPontos) {
+      tmp.copy(p.dir).project(camera);
+      if (!(tmp.z < 1 && Math.abs(tmp.x) < 1.05 && Math.abs(tmp.y) < 1.05)) { p.el.style.display = "none"; continue; }
+      vis.push({ el: p.el, x: (tmp.x + 1) / 2 * largura, y: (1 - tmp.y) / 2 * altura });
+    }
+    for (let it = 0; it < 3; it++) {
+      for (let i = 0; i < vis.length; i++) for (let j = i + 1; j < vis.length; j++) {
+        const a = vis[i], b = vis[j];
+        let dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy);
+        if (d >= DIST_MIN) continue;
+        if (d < 0.01) { dx = 1; dy = 0; d = 1; }
+        const k = (DIST_MIN - d) / 2 / d;
+        a.x -= dx * k; a.y -= dy * k; b.x += dx * k; b.y += dy * k;
+      }
+    }
+    for (const v of vis) { v.el.style.display = ""; v.el.style.transform = `translate(${v.x}px, ${v.y}px)`; }
   }
 
   // ---------- desenho ----------
@@ -199,7 +221,7 @@ export function criarTour({ canvas, camadaPontos, camadaSetas, tour, produtos, a
     camera.lookAt(cp * Math.cos(yaw), cp * Math.sin(yaw), Math.sin(pitch));
     camera.updateMatrixWorld();
     renderer.render(cena, camera);
-    for (const p of elPontos) posicionar(p.el, p.dir);
+    afastarPontos();
     for (const s of elSetas) {
       if (posicionar(s.el, s.pos)) {
         // gira a seta para apontar para onde se anda, vista da câmera

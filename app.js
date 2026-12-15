@@ -5,8 +5,13 @@ const brl = (v) => v == null ? "" : v.toLocaleString("pt-BR", { style: "currency
 const porId = Object.fromEntries([...A.produtos, ...(A.vizinhos || []).map((p) => ({ ...p, outro: true }))]
   .map((p) => [p.id, { ...p, precoTexto: brl(p.preco) }]));
 const cenaEl = $("cena");
+const barra = $("barra-lista");
 const pontos = $("pontos");
 let tour = null;   // visualizador 360° (se o aparelho aguentar)
+let vistaId = null; // ponto de vista (tour) ou foto atual, para os eventos
+// Analytics: todo evento leva o ambiente; ?eu=1 desliga (o gtag nem carrega)
+const ga = (nome, extra = {}) => { try { window.gtag?.("event", nome, { ambiente: A.titulo, ...extra }); } catch {} };
+const lojaDe = (p) => /shopee/i.test(p.loja) ? "Shopee" : "Mercado Livre";
 
 // ---------- textos ----------
 $("titulo").textContent = A.titulo;
@@ -27,11 +32,12 @@ function montarAbas(itens, aoEscolher) {
     b.role = "tab";
     b.dataset.id = it.id;
     b.textContent = it.rotulo;
-    b.addEventListener("click", () => aoEscolher(it.id));
+    b.addEventListener("click", () => { aoEscolher(it.id); ga("trocar_vista", { vista: it.id, como: "aba" }); });
     $("vistas").appendChild(b);
   }
 }
 function marcarAba(id) {
+  vistaId = id;
   for (const b of $("vistas").children) b.setAttribute("aria-selected", b.dataset.id === id);
 }
 
@@ -90,9 +96,9 @@ for (const c of cats) {
     b.className = "item";
     b.innerHTML = `
       <img src="${p.foto}" alt="" loading="lazy" width="64" height="64">
-      <span><span class="item-nome">${p.nome}</span><br><span class="item-info">${p.loja}${p.nota ? ` · ★ ${p.nota}` : ""}</span></span>
+      <span><span class="item-nome">${p.nome}</span><br><span class="item-info">${p.loja}${p.nota ? ` · ★ ${String(p.nota).replace(".", ",")}` : ""}</span></span>
       <span class="item-preco">${qtd(p) > 1 ? `<small>${qtd(p)} × </small>` : ""}${brl(p.preco)}${p.precoOriginal ? `<small><s>${brl(p.precoOriginal)}</s></small>` : ""}</span>`;
-    b.addEventListener("click", () => abrir(p.id));
+    b.addEventListener("click", () => abrir(p.id, { origem: "lista" }));
     sec.appendChild(b);
   }
   $("categorias").appendChild(sec);
@@ -104,10 +110,12 @@ let atual = null;
 const estrelas = (n) => "★★★★★".slice(0, Math.round(n)) + "☆☆☆☆☆".slice(0, 5 - Math.round(n));
 const milhar = (n) => n >= 1000 ? (n / 1000).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " mil" : String(n);
 
-function abrir(id, { semHistorico = false } = {}) {
+let origemAtual = "ponto";
+function abrir(id, { semHistorico = false, origem = "ponto" } = {}) {
   const p = porId[id];
   if (!p) return;
   atual = p;
+  origemAtual = origem;
   $("ficha-midia").innerHTML = `<img src="${p.foto}" alt="${p.nome}">`;
   $("ficha-cat").textContent = p.outro ? `${p.de} · ${p.categoria}` : p.categoria;
   $("ficha-nome").textContent = p.nome;
@@ -123,6 +131,19 @@ function abrir(id, { semHistorico = false } = {}) {
   link.href = p.link;
   link.className = "botao-loja " + (shopee ? "shopee" : "ml");
   link.textContent = shopee ? "Ver na Shopee" : "Ver no Mercado Livre";
+  // data do preço (transparência) e aviso de afiliado logo abaixo do botão
+  let data = $("ficha-data");
+  if (!data) {
+    data = document.createElement("p");
+    data.id = "ficha-data";
+    data.className = "ficha-data";
+    $("ficha-valor").parentNode.after(data);
+    const av = document.createElement("p");
+    av.className = "ficha-afiliado";
+    av.textContent = "Link de afiliado: você paga o mesmo e o perfil ganha uma pequena comissão.";
+    link.parentNode.after(av);
+  }
+  data.textContent = `Preço de ${p.conferido || A.atualizado}. Pode ter mudado: confira na loja.`;   // conferido: data da última checagem automática
   let irOutro = $("ficha-outro");
   if (!irOutro) {
     irOutro = document.createElement("a");
@@ -138,7 +159,9 @@ function abrir(id, { semHistorico = false } = {}) {
   if (!ficha.open) ficha.showModal();
   tour?.olharPara(id);
   destacar(id);
-  if (!semHistorico) history.replaceState(null, "", "#" + id);
+  if (!semHistorico) history.replaceState(null, "", location.pathname + location.search + "#" + id);
+  barra?.classList.add("some");
+  ga("ver_produto", { produto_id: p.id, produto_nome: p.nome, loja: lojaDe(p), origem, vista: vistaId });
 }
 
 function destacar(id) {
@@ -147,6 +170,7 @@ function destacar(id) {
 
 ficha.addEventListener("close", () => {
   destacar(null);
+  atualizarBarra();
   history.replaceState(null, "", location.pathname + location.search);
 });
 ficha.addEventListener("click", (e) => { if (e.target === ficha) ficha.close(); });
@@ -172,6 +196,7 @@ $("ficha-3d").addEventListener("click", async () => {
     $("ficha-3d").textContent = "Girar em 3D";
     return;
   }
+  ga("girar_3d", { produto_id: p.id });
   $("ficha-3d").textContent = "Carregando 3D…";
   try { await carregarModelViewer(); } catch { $("ficha-3d").textContent = "Não deu para carregar o 3D"; return; }
   if (atual !== p) return;
@@ -190,7 +215,11 @@ function definirPontos(visiveis) {
   $("dica").style.visibility = visiveis ? "" : "hidden";
   try { localStorage.setItem("pontos", visiveis ? "1" : "0"); } catch {}
 }
-botaoPontos.addEventListener("click", () => definirPontos(botaoPontos.getAttribute("aria-pressed") !== "true"));
+botaoPontos.addEventListener("click", () => {
+  const ver = botaoPontos.getAttribute("aria-pressed") !== "true";
+  definirPontos(ver);
+  ga("ocultar_pontos", { visiveis: ver });
+});
 let pontosSalvos = "1";
 try { pontosSalvos = localStorage.getItem("pontos") ?? "1"; } catch {}
 definirPontos(pontosSalvos !== "0");
@@ -214,6 +243,7 @@ async function iniciarTour() {
     canvas, camadaPontos: pontos, camadaSetas: setas, tour: A.tour, produtos: porId,
     aoTocarProduto: abrir,
     aoMudarPonto: (id) => { marcarAba(id); if (ficha.open && atual) destacar(atual.id); },
+    aoAndar: (id) => ga("trocar_vista", { vista: id, como: "seta" }),
   });
   montarAbas(A.tour.pontos.map((p) => ({ id: p.id, rotulo: p.nome })), (id) => tour.irPara(id));
   $("zoom").hidden = false;
@@ -235,7 +265,7 @@ async function iniciarTour() {
       tour.definirNoite(noite);
       try { localStorage.setItem("noite", noite ? "1" : "0"); } catch {}
     };
-    bn.addEventListener("click", () => definir(bn.getAttribute("aria-pressed") !== "true"));
+    bn.addEventListener("click", () => { const n = bn.getAttribute("aria-pressed") !== "true"; definir(n); ga("ver_noite", { noite: n }); });
     let salva = null;
     try { salva = localStorage.getItem("noite"); } catch {}
     const q = params.get("noite");
@@ -253,7 +283,8 @@ try {
   if (params.get("modo") === "foto" || !temWebGL()) throw new Error("foto");
   await iniciarTour();
 } catch (e) {
-  if (e.message !== "foto") console.warn("Tour 360° indisponível, usando fotos:", e);
+  if (e.message !== "foto") { console.warn("Tour 360° indisponível, usando fotos:", e); ga("tour_indisponivel", { motivo: String(e.message || e).slice(0, 90) }); }
+  else ga("tour_indisponivel", { motivo: params.get("modo") === "foto" ? "modo_foto" : "sem_webgl" });
   tour = null;
   $("tour").hidden = true;
   img.hidden = false;
@@ -261,11 +292,30 @@ try {
   montarAbas(A.vistas, mostrarVista);
   mostrarVista(params.get("v") || (porId[inicial] && A.vistas.find((v) => v.pontos[inicial])?.id));
 }
-if (porId[inicial]) abrir(inicial, { semHistorico: true });
+if (porId[inicial]) abrir(inicial, { semHistorico: true, origem: "link_direto" });
 
-// Botão "Ver todos os produtos": desce a página até a lista.
+// Botão "Ver todos os produtos" (páginas antigas): desce a página até a lista.
 document.getElementById("ver-produtos")?.addEventListener("click", () => {
   document.getElementById("lista")?.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+// ---------- lista à vista: some a barra fixa e conta "ver_lista" uma vez ----------
+let listaVisivel = false;
+function atualizarBarra() { barra?.classList.toggle("some", listaVisivel || ficha.open); }
+if ($("lista") && "IntersectionObserver" in window) {
+  let contou = false;
+  new IntersectionObserver((e) => {
+    listaVisivel = e[0].isIntersecting;
+    atualizarBarra();
+    if (listaVisivel && !contou) { contou = true; ga("ver_lista"); }
+  }, { rootMargin: "0px 0px -40% 0px" }).observe($("lista"));
+}
+barra?.addEventListener("click", () => ga("clique_barra_lista"));
+
+// ---------- ir para outro cômodo ("Continue o passeio" e botão da ficha) ----------
+document.addEventListener("click", (e) => {
+  const a = e.target.closest?.(".proximo a, #ficha-outro, .topo-voltar");
+  if (a) ga("ir_outro_comodo", { de: A.id, para: a.getAttribute("href"), local: a.id === "ficha-outro" ? "ficha" : a.closest(".proximo") ? "fim_da_pagina" : "topo" });
 });
 
 // ---------- Analytics: clique no botão da loja (link de afiliado) ----------
@@ -275,7 +325,9 @@ $("ficha-link").addEventListener("click", () => {
     produto_id: atual.id,
     produto_nome: atual.nome,
     ambiente: A.titulo,
-    loja: /shopee/i.test(atual.loja) ? "Shopee" : "Mercado Livre",
+    loja: lojaDe(atual),
+    origem: origemAtual,
+    vista: vistaId,
     value: atual.preco,
     currency: "BRL",
     transport_type: "beacon",

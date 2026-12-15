@@ -22,13 +22,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Quarto de solteiro japandi · Apê Freijó · Decor 3D com Link</title>
 <meta name="description" content="Quarto de solteiro japandi com verde-sálvia montado em 3D com produtos reais da Shopee e do Mercado Livre. Toque em cada item para ver preço e link.">
-<meta name="theme-color" content="#F6F1EA">
+<meta name="theme-color" content="#F1ECE4">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Quarto de solteiro japandi · Apê Freijó — tudo com link">
 <meta property="og:description" content="Toque em cada item do quarto para ver o produto real, o preço e onde comprar.">
-<meta property="og:image" content="img/capa-quarto-solteiro.jpg">
+<meta property="og:image" content="https://decor3dcomlink.github.io/img/capa-quarto-solteiro.jpg">
+<meta property="og:url" content="https://decor3dcomlink.github.io/quarto-solteiro.html">
+<link rel="canonical" href="https://decor3dcomlink.github.io/quarto-solteiro.html">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="icon" href="img/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="stylesheet" href="estilo.css?v=202612131726">
+<link rel="stylesheet" href="estilo.css?v=202612142334">
 </head>
 <body>
 
@@ -48,18 +51,17 @@
         <span class="alternar-icone" aria-hidden="true"></span><span id="alternar-texto">Pontos</span>
       </button>
     </div>
-    <div class="cena" id="cena">
-      <canvas class="tour" id="tour" hidden></canvas>
+    <div class="cena modo-tour" id="cena">
+      <canvas class="tour" id="tour" role="img" aria-label="Tour 360° do cômodo: arraste para olhar em volta e toque nos pontos dourados" hidden></canvas>
       <img id="cena-img" alt="" decoding="async">
       <div class="pontos" id="pontos"></div>
       <div class="zoom" id="zoom" hidden>
         <button type="button" id="zoom-mais" aria-label="Aproximar">+</button>
         <button type="button" id="zoom-menos" aria-label="Afastar">&minus;</button>
       </div>
-      <div class="dica-arraste" id="dica-arraste" hidden><span aria-hidden="true">&#8596;</span> Arraste para olhar em volta</div>
+      <div class="dica-arraste" id="dica-arraste" hidden><span aria-hidden="true">&#8596;</span> Arraste para olhar · toque nos pontos</div>
     </div>
     <p class="dica" id="dica">Toque nos pontos <span class="dica-ponto" aria-hidden="true"></span> para ver cada produto</p>
-    <button class="ver-produtos" id="ver-produtos" type="button">Ver todos os produtos <span aria-hidden="true">&#8595;</span></button>
   </section>
 
   <section class="lista" id="lista" aria-labelledby="titulo">
@@ -73,6 +75,14 @@
 
     <div id="categorias"></div>
 
+<!-- proximo -->
+<nav class="proximo" aria-label="Outros cômodos do Apê Freijó">
+  <h2>Continue o passeio pelo Apê Freijó</h2>
+  <a href="banheiro.html"><span>Banheiro</span><small>17 produtos &rarr;</small></a>
+  <a href="sala.html"><span>Sala</span><small>25 produtos &rarr;</small></a>
+  <a class="proximo-planta" href="./#ape-freijo">Ver a planta inteira &rarr;</a>
+</nav>
+<!-- /proximo -->
     <footer class="aviso">
       <p><strong>Links de afiliado.</strong> Este site participa dos programas de afiliados da Shopee e do Mercado Livre: se você comprar por estes links, recebemos uma comissão, sem custo a mais para você.</p>
       <p>Preços consultados em <span id="atualizado"></span>, sem cupom, e podem mudar. Confira sempre o valor, a cor e as medidas na loja antes de comprar. Imagens do quarto geradas em 3D.</p>
@@ -80,6 +90,9 @@
   </section>
 </main>
 
+<!-- barra-lista -->
+<a class="barra-lista" id="barra-lista" href="#lista"><span><strong>Quarto de solteiro</strong> · 20 com link</span><span>Ver lista &darr;</span></a>
+<!-- /barra-lista -->
 <dialog class="ficha" id="ficha" aria-labelledby="ficha-nome">
   <form method="dialog"><button class="fechar" aria-label="Fechar">&times;</button></form>
   <div class="ficha-midia" id="ficha-midia">
@@ -99,7 +112,7 @@
 </dialog>
 
 <script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
-<script src="dados/quarto-solteiro.js?v=202612141526"></script>
-<script type="module" src="app.js?v=202612131804"></script>
+<script src="dados/quarto-solteiro.js?v=202612142334"></script>
+<script type="module" src="app.js?v=202612142334"></script>
 </body>
 </html>
