@@ -10,7 +10,7 @@ const FACES = {
   pz: [[0, 0, 1], [0, -1, 0]],
   nz: [[0, 0, -1], [0, 1, 0]],
 };
-const FOV_MIN = 30, FOV_MAX = 100;
+const FOV_MIN = 30, FOV_MAX = 100;   // a página pode pedir outro mínimo em tour.fovMin (zoom maior)
 const v3 = (a) => new THREE.Vector3(...a);
 
 export function criarTour({ canvas, camadaPontos, camadaSetas, tour, produtos, aoTocarProduto, aoMudarPonto, aoAndar }) {
@@ -23,7 +23,8 @@ export function criarTour({ canvas, camadaPontos, camadaSetas, tour, produtos, a
   const carregador = new THREE.TextureLoader();
   const anis = renderer.capabilities.getMaxAnisotropy();
 
-  let yaw = 0, pitch = -0.18, fovBase = 75, fovAjustado = false;
+  const fovMin = tour.fovMin || FOV_MIN;
+  let yaw = 0, pitch = tour.pitch ?? -0.18, fovBase = 75, fovAjustado = false;
   let atual = null;           // ponto de vista atual
   let cubo = null;            // grupo de planos do ponto atual
   let precisaDesenhar = true;
@@ -74,17 +75,20 @@ export function criarTour({ canvas, camadaPontos, camadaSetas, tour, produtos, a
     if (atual !== ponto) return;
     cena.add(previa.g);
     cubo = previa.g;
-    const yawAlvo = olhar ?? chegada ?? ponto.olhar;
+    // ponto.fixarOlhar: chega sempre olhando para ponto.olhar (e ponto.pitch), venha de onde vier
+    const yawAlvo = olhar ?? (ponto.fixarOlhar ? ponto.olhar : chegada) ?? ponto.olhar;
+    const pitchAlvo = olhar == null && ponto.fixarOlhar && ponto.pitch != null ? ponto.pitch : pitch;
 
     if (velho && !instantaneo) {
       // transição: "anda" para frente (zoom) enquanto a nova foto aparece
       previa.g.children.forEach((m) => (m.material.opacity = 0));
       previa.g.renderOrder = 1;
-      const y0 = yaw, f0 = fovBase, t0 = performance.now(), dur = 650;
+      const y0 = yaw, p0 = pitch, f0 = fovBase, t0 = performance.now(), dur = 650;
       const dy = Math.atan2(Math.sin(yawAlvo - y0), Math.cos(yawAlvo - y0));
       animacao = (t) => {
         const k = Math.min(1, (t - t0) / dur), e = k * k * (3 - 2 * k);
         yaw = y0 + dy * e;
+        pitch = p0 + (pitchAlvo - p0) * e;
         camera.fov = f0 - 22 * Math.sin(Math.PI * k);
         previa.g.children.forEach((m) => (m.material.opacity = e));
         if (k >= 1) { cena.remove(velho); descartar(velho); camera.fov = fovBase; animacao = null; }
@@ -92,6 +96,7 @@ export function criarTour({ canvas, camadaPontos, camadaSetas, tour, produtos, a
     } else {
       if (velho) { cena.remove(velho); descartar(velho); }
       yaw = yawAlvo;
+      pitch = pitchAlvo;
     }
     precisaDesenhar = true;
 
@@ -196,7 +201,8 @@ export function criarTour({ canvas, camadaPontos, camadaSetas, tour, produtos, a
     renderer.setSize(largura, altura, false);
     camera.aspect = largura / altura;
     // celular em pé: ângulo vertical maior, senão a vista fica estreita demais
-    if (!fovAjustado) { fovBase = camera.aspect < 1 ? 92 : 72; fovAjustado = true; }
+    // (tour.fovInicio = [em pé, deitado] muda o ângulo de abertura só daquela página)
+    if (!fovAjustado && largura > 0) { fovBase = (tour.fovInicio || [92, 72])[camera.aspect < 1 ? 0 : 1]; fovAjustado = true; }
     camera.updateProjectionMatrix();
     precisaDesenhar = true;
   }
@@ -236,7 +242,7 @@ export function criarTour({ canvas, camadaPontos, camadaSetas, tour, produtos, a
   const toques = new Map();
   let arrastando = false, inercia = null, ultimo = null, pinca = null, moveu = 0;
   const limitar = () => { pitch = Math.max(-1.45, Math.min(1.45, pitch)); };
-  const zoom = (f) => { fovBase = Math.max(FOV_MIN, Math.min(FOV_MAX, f)); precisaDesenhar = true; };
+  const zoom = (f) => { fovBase = Math.max(fovMin, Math.min(FOV_MAX, f)); precisaDesenhar = true; };
 
   canvas.addEventListener("pointerdown", (e) => {
     canvas.setPointerCapture(e.pointerId);
@@ -332,6 +338,8 @@ export function criarTour({ canvas, camadaPontos, camadaSetas, tour, produtos, a
     olharPara,
     temProduto: (id) => !!atual?.produtos[id],
     pontoComProduto: (id) => tour.pontos.find((p) => p.produtos[id])?.id,
+    // a página escondeu o tour e mostrou fotos na mesma camada de pontos: põe os pontos e as setas de volta
+    remontar: () => { if (atual) { montarSetas(); montarPontos(); } precisaDesenhar = true; },
     zoomMais: () => zoom(fovBase / 1.25),
     zoomMenos: () => zoom(fovBase * 1.25),
     set aoArrastar(f) { aoArrastar = f; },

@@ -340,3 +340,21 @@ a.projeto:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(46, 4
   .cena:not(.modo-tour) img:not(.deitada) { max-height: calc(100svh - 256px); width: auto; }   /* topo + abas (~181 px) + barra fixa (~75 px) */
   .cena:not(.modo-tour) { overflow: hidden; }   /* rótulo de ponto na borda não alarga a página */
 }
+
+/* 2 modos (Sala Oliva): "Foto ampla" e "Entrar na sala 360°" como protagonistas; outras fotos em "Mais vistas" */
+.modos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 10px; }
+.modos button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 0 10px;
+  border: 1.5px solid var(--salvia-escura); border-radius: 12px; background: var(--papel); color: var(--salvia-escura);
+  font: 700 15px var(--sans); line-height: 1.1; white-space: nowrap; }
+@media (max-width: 400px) { .modos button { font-size: 14px; gap: 4px; padding: 0 6px; } .modo-icone { font-size: 14px; } }
+.modos button[aria-pressed="true"] { background: var(--salvia-escura); color: #fff; }
+.modos button:focus-visible { outline: 3px solid var(--ouro); outline-offset: 2px; }
+.modo-icone { font-size: 17px; font-weight: 400; }
+.vistas-rotulo { font-size: 13px; color: var(--suave); }
+.vistas-rotulo[hidden] { display: none; }
+@media (min-width: 900px) { .modos { max-width: 560px; margin: 0 auto 10px; width: 100%; } }
+/* foto ampla no celular: a vista horizontal vai de ponta a ponta */
+@media (max-width: 899px) {
+  .cena.ampla { margin: 0 -12px; }
+  .cena.ampla img { border-radius: 0; box-shadow: none; }
+}

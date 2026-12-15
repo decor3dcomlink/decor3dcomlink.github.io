@@ -29,9 +29,10 @@
 <meta property="og:image" content="https://decor3dcomlink.github.io/img/capa-sala-oliva.jpg">
 <meta property="og:url" content="https://decor3dcomlink.github.io/sala-oliva.html">
 <link rel="canonical" href="https://decor3dcomlink.github.io/sala-oliva.html">
-<link rel="preload" as="image" href="img/sala-oliva-a-1080.webp" imagesrcset="img/sala-oliva-a-720.webp 720w, img/sala-oliva-a-1080.webp 1080w" imagesizes="(min-width: 900px) 56vh, 100vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/sala-oliva-h-1080.webp" imagesrcset="img/sala-oliva-h-1080.webp 1080w, img/sala-oliva-h-1920.webp 1920w" imagesizes="(min-width: 900px) 60vw, 100vw" fetchpriority="high">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="icon" href="img/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="stylesheet" href="estilo.css?v=202612151310">
+<link rel="stylesheet" href="estilo.css?v=202612151349">
 </head>
 <body>
 
@@ -42,7 +43,12 @@
 
 <main class="layout">
   <section class="palco" aria-label="Imagem da sala">
+    <div class="modos" id="modos" role="group" aria-label="Como ver a sala" hidden>
+      <button type="button" id="modo-foto" aria-pressed="true"><span class="modo-icone" aria-hidden="true">&#9635;</span>Foto ampla</button>
+      <button type="button" id="modo-tour" aria-pressed="false"><span class="modo-icone" aria-hidden="true">&#8634;</span>Entrar na sala 360°</button>
+    </div>
     <div class="controles">
+      <span class="vistas-rotulo" id="mais-vistas" hidden>Mais vistas</span>
       <div class="vistas" role="tablist" id="vistas"></div>
       <button class="alternar-pontos alternar-noite" id="alternar-noite" type="button" aria-pressed="false" hidden>
         <span class="noite-icone" aria-hidden="true">&#9790;</span><span id="noite-texto">Ver à noite</span>
@@ -52,8 +58,14 @@
       </button>
     </div>
     <div class="cena" id="cena">
+      <canvas class="tour" id="tour" role="img" aria-label="Tour 360° do cômodo: arraste para olhar em volta e toque nos pontos dourados" hidden></canvas>
       <img id="cena-img" alt="" decoding="async">
       <div class="pontos" id="pontos"></div>
+      <div class="zoom" id="zoom" hidden>
+        <button type="button" id="zoom-mais" aria-label="Aproximar">+</button>
+        <button type="button" id="zoom-menos" aria-label="Afastar">&minus;</button>
+      </div>
+      <div class="dica-arraste" id="dica-arraste" hidden><span aria-hidden="true">&#8596;</span> Arraste para olhar · pinça ou roda para aproximar</div>
     </div>
     <p class="dica" id="dica">Toque nos pontos <span class="dica-ponto" aria-hidden="true"></span> para ver cada produto</p>
   </section>
@@ -106,7 +118,8 @@
   </div>
 </dialog>
 
-<script src="dados/sala-oliva.js?v=202612151310"></script>
-<script type="module" src="app.js?v=202612151310"></script>
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
+<script src="dados/sala-oliva.js?v=202612151349"></script>
+<script type="module" src="app.js?v=202612151349"></script>
 </body>
 </html>

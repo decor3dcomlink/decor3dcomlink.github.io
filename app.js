@@ -75,7 +75,9 @@ function mostrarVista(id) {
   img.src = `${v.imagem}-1080.webp`;
   img.alt = `${A.titulo} — ${v.rotulo.toLowerCase()}`;
   pontos.innerHTML = "";
-  for (const [pid, [x, y]] of Object.entries(v.pontos)) {
+  // vista com poucos pixels no celular (foto ampla): usa os pontos afastados para o dedo, se a página tiver
+  const lista = v.pontosCelular && innerWidth < 900 ? v.pontosCelular : v.pontos;
+  for (const [pid, [x, y]] of Object.entries(lista)) {
     const p = porId[pid];
     if (!p) continue;
     const b = document.createElement("button");
@@ -250,27 +252,36 @@ definirPontos(pontosSalvos !== "0");
 const params = new URLSearchParams(location.search);
 const inicial = location.hash.slice(1).toUpperCase();
 
+let tourCriado = null;   // o tour fica guardado ao voltar para as fotos (A.inicio = "foto")
+let pontoTour = null;
+let setasEl = null;
+// mostra a camada do tour (canvas, setas, zoom) e esconde a foto
+function mostrarCamadaTour() {
+  $("tour").hidden = false;
+  img.hidden = true;
+  cenaEl.classList.add("modo-tour");
+  Object.assign(pontos.style, { left: "", top: "", width: "", height: "", right: "", bottom: "" });
+  if (setasEl) setasEl.hidden = false;
+  $("zoom").hidden = false;
+  montarAbas(A.tour.pontos.map((p) => ({ id: p.id, rotulo: p.nome })), (id) => tour.irPara(id));
+  if (pontoTour) marcarAba(pontoTour);
+}
 async function iniciarTour() {
   if (!A.tour?.pontos?.length) throw new Error("sem tour");
   const { criarTour } = await import(`./tour.js?v=${A.versao || ""}`);
   const canvas = $("tour");
-  canvas.hidden = false;
-  img.hidden = true;
-  cenaEl.classList.add("modo-tour");
-  Object.assign(pontos.style, { left: "", top: "", width: "", height: "", right: "", bottom: "" });
-  const setas = document.createElement("div");
-  setas.className = "setas";
-  cenaEl.appendChild(setas);
-  tour = criarTour({
-    canvas, camadaPontos: pontos, camadaSetas: setas, tour: A.tour, produtos: porId,
+  setasEl = document.createElement("div");
+  setasEl.className = "setas";
+  cenaEl.appendChild(setasEl);
+  mostrarCamadaTour();
+  tour = tourCriado = criarTour({
+    canvas, camadaPontos: pontos, camadaSetas: setasEl, tour: A.tour, produtos: porId,
     aoTocarProduto: abrir,
-    aoMudarPonto: (id) => { marcarAba(id); if (ficha.open && atual) destacar(atual.id); },
+    aoMudarPonto: (id) => { pontoTour = id; marcarAba(id); if (ficha.open && atual) destacar(atual.id); },
     aoAndar: (id) => ga("trocar_vista", { vista: id, como: "seta" }),
   });
-  montarAbas(A.tour.pontos.map((p) => ({ id: p.id, rotulo: p.nome })), (id) => tour.irPara(id));
-  $("zoom").hidden = false;
-  $("zoom-mais").addEventListener("click", () => tour.zoomMais());
-  $("zoom-menos").addEventListener("click", () => tour.zoomMenos());
+  $("zoom-mais").addEventListener("click", () => tour?.zoomMais());
+  $("zoom-menos").addEventListener("click", () => tour?.zoomMenos());
   const dica = $("dica-arraste");
   dica.hidden = false;
   tour.aoArrastar = () => dica.classList.add("some");
@@ -301,20 +312,64 @@ function temWebGL() {
   try { return !!document.createElement("canvas").getContext("webgl2"); } catch { return false; }
 }
 
-try {
-  if (!A.tour?.pontos?.length) throw new Error("sem_tour");
-  if (params.get("modo") === "foto" || !temWebGL()) throw new Error("foto");
-  await iniciarTour();
-} catch (e) {
-  if (e.message === "sem_tour") { /* página só de fotos: nada a registrar */ }
-  else if (e.message !== "foto") { console.warn("Tour 360° indisponível, usando fotos:", e); ga("tour_indisponivel", { motivo: String(e.message || e).slice(0, 90) }); }
-  else ga("tour_indisponivel", { motivo: params.get("modo") === "foto" ? "modo_foto" : "sem_webgl" });
+// fotos fixas: a 1ª vista é a "Foto ampla" quando a página tem os 2 modos; as outras ficam em "Mais vistas"
+const doisModos = A.inicio === "foto" && !!$("modos");
+function mostrarFotos(id) {
   tour = null;
   if ($("tour")) $("tour").hidden = true;
+  if (setasEl) setasEl.hidden = true;
+  if ($("zoom")) $("zoom").hidden = true;
+  if ($("dica-arraste")) $("dica-arraste").hidden = true;
   img.hidden = false;
   cenaEl.classList.remove("modo-tour");
-  montarAbas(A.vistas, mostrarVista);
-  mostrarVista(params.get("v") || (porId[inicial] && A.vistas.find((v) => v.pontos[inicial])?.id));
+  if (doisModos) {
+    montarAbas(A.vistas.slice(1), (v) => { mostrarVista(v); marcarModo("foto", v); });
+    mostrarVista(id || A.vistas[0].id);
+    marcarModo("foto", vistaAtual.id);
+  } else {
+    montarAbas(A.vistas, mostrarVista);
+    mostrarVista(id);
+  }
+}
+// botões "Foto ampla" / "Entrar na sala" (aria-pressed) e o rótulo "Mais vistas" só no modo foto
+function marcarModo(modo, vista) {
+  if (!doisModos) return;
+  $("modo-foto").setAttribute("aria-pressed", modo === "foto" && vista === A.vistas[0].id);
+  $("modo-tour").setAttribute("aria-pressed", modo === "tour");
+  $("mais-vistas").hidden = modo === "tour";
+  cenaEl.classList.toggle("ampla", modo === "foto" && vista === A.vistas[0].id);
+}
+async function entrarNaSala() {
+  if (tour) return;
+  if (tourCriado) { tour = tourCriado; mostrarCamadaTour(); tour.remontar(); }
+  else await iniciarTour();
+  marcarModo("tour");
+}
+
+const podeTour = !!A.tour?.pontos?.length && params.get("modo") !== "foto" && temWebGL();
+if (doisModos) {
+  // Sala Oliva: abre na foto ampla; o tour 360° só carrega quando a pessoa pede ("Entrar na sala")
+  $("modos").hidden = false;
+  $("modo-tour").hidden = !podeTour;
+  $("modo-foto").addEventListener("click", () => { mostrarFotos(A.vistas[0].id); ga("trocar_modo", { modo: "foto" }); });
+  $("modo-tour").addEventListener("click", async () => {
+    ga("trocar_modo", { modo: "tour" });
+    try { await entrarNaSala(); }
+    catch (e) { console.warn("Tour 360° indisponível:", e); ga("tour_indisponivel", { motivo: String(e.message || e).slice(0, 90) }); mostrarFotos(); $("modo-tour").hidden = true; }
+  });
+  if (podeTour && params.get("modo") === "tour") await entrarNaSala().catch(() => mostrarFotos());
+  else mostrarFotos(params.get("v") || undefined);
+} else {
+  try {
+    if (!A.tour?.pontos?.length) throw new Error("sem_tour");
+    if (params.get("modo") === "foto" || !temWebGL()) throw new Error("foto");
+    await iniciarTour();
+  } catch (e) {
+    if (e.message === "sem_tour") { /* página só de fotos: nada a registrar */ }
+    else if (e.message !== "foto") { console.warn("Tour 360° indisponível, usando fotos:", e); ga("tour_indisponivel", { motivo: String(e.message || e).slice(0, 90) }); }
+    else ga("tour_indisponivel", { motivo: params.get("modo") === "foto" ? "modo_foto" : "sem_webgl" });
+    mostrarFotos(params.get("v") || (porId[inicial] && A.vistas.find((v) => v.pontos[inicial])?.id));
+  }
 }
 if (porId[inicial]) abrir(inicial, { semHistorico: true, origem: "link_direto" });
 
