@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "varanda",
  "titulo": "Varanda · Apê Freijó",
  "descricao": "Varanda do Apê Freijó (3,6 × 1 m): deck de madeira, mesinha bistrô para dois, plantas e varal de luzes. Toque nos pontos para ver cada produto.",
- "atualizado": "14/12/2026",
+ "atualizado": "15/12/2026",
  "tv": "V01",
  "rotuloTotal": "Varanda completa",
  "vistas": [
@@ -337,7 +337,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2p723iP",
    "foto": "img/produtos/V01.webp",
    "modelo3d": null,
-   "conferido": "14/12/2026"
+   "conferido": "15/12/2026"
   },
   {
    "id": "V02",
@@ -352,7 +352,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2hF5hcd",
    "foto": "img/produtos/V02.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "V03",
@@ -367,7 +368,8 @@ window.AMBIENTE = {
    "qtd": 9,
    "link": "https://meli.la/11L1KRE",
    "foto": "img/produtos/V03.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "V04",
@@ -382,7 +384,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2JRPJ51",
    "foto": "img/produtos/V04.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "V05",
@@ -397,7 +400,8 @@ window.AMBIENTE = {
    "qtd": 2,
    "link": "https://meli.la/1xvpjLu",
    "foto": "img/produtos/V05.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "V06",
@@ -412,7 +416,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2y2T31j",
    "foto": "img/produtos/V06.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "V07",
@@ -427,7 +432,8 @@ window.AMBIENTE = {
    "qtd": 2,
    "link": "https://meli.la/1FhZXm9",
    "foto": "img/produtos/V07.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "V08",
@@ -442,7 +448,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2REXKJp",
    "foto": "img/produtos/V08.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "V09",
@@ -457,7 +464,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1E2HWQi",
    "foto": "img/produtos/V09.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "V10",
@@ -465,14 +473,15 @@ window.AMBIENTE = {
    "titulo": "Kit 4 Pendentes Samambaia Artificial Realista de Plástico Verde",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 37.59,
-   "precoOriginal": null,
+   "preco": 39.89,
+   "precoOriginal": 54.0,
    "nota": 4.7,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/22GvUwR",
    "foto": "img/produtos/V10.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   }
  ],
  "vizinhos": [
@@ -482,7 +491,7 @@ window.AMBIENTE = {
    "titulo": "Sofá Beny 1,80 Linho Cru Pés Em Madeira Cor Bege",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1078.0,
+   "preco": 1078.38,
    "precoOriginal": null,
    "nota": 4.7,
    "avaliacoes": null,
@@ -492,7 +501,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L02",
@@ -500,8 +510,8 @@ window.AMBIENTE = {
    "titulo": "Kit 3 Capas de Almofada Linho e Couro Caramelo 45x45cm 30x50cm",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 122.72,
-   "precoOriginal": null,
+   "preco": 127.92,
+   "precoOriginal": 159.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
@@ -510,7 +520,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L05",
@@ -546,7 +557,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L07",
@@ -554,7 +566,7 @@ window.AMBIENTE = {
    "titulo": "Smart TV 4K 43\" LG NANO UHD AI NU850 2026 - 43NU850BPSA",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2100.0,
+   "preco": 2099.0,
    "precoOriginal": 2549.0,
    "nota": 4.9,
    "avaliacoes": null,
@@ -565,7 +577,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "14/12/2026"
+   "conferido": "15/12/2026"
   },
   {
    "id": "L09",
@@ -573,8 +585,8 @@ window.AMBIENTE = {
    "titulo": "Kit 4 Cadeira De Jantar Manuela Madeira Estofada Di Franco",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1436.0,
-   "precoOriginal": null,
+   "preco": 1436.33,
+   "precoOriginal": 1921.0,
    "nota": 4.8,
    "avaliacoes": null,
    "qtd": 1,
@@ -583,7 +595,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L12",
@@ -619,7 +632,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L15",
@@ -627,8 +641,8 @@ window.AMBIENTE = {
    "titulo": "Escrivania Mesa Para Estudo Star 120cm X 74cm X 45cm - Klm",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 176.8,
-   "precoOriginal": 458.8,
+   "preco": 189.9,
+   "precoOriginal": 458.0,
    "nota": 4.6,
    "avaliacoes": 1207,
    "qtd": 1,
@@ -637,7 +651,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L21",
@@ -655,7 +670,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "K01",
@@ -674,7 +690,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "14/12/2026"
+   "conferido": "15/12/2026"
   },
   {
    "id": "K17",
@@ -692,7 +708,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "15/12/2026"
   }
  ]
 };

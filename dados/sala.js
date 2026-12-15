@@ -709,14 +709,15 @@ window.AMBIENTE = {
    "titulo": "Sofá Beny 1,80 Linho Cru Pés Em Madeira Cor Bege",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1078.0,
+   "preco": 1078.38,
    "precoOriginal": null,
    "nota": 4.7,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/1W51wV9",
    "foto": "img/produtos/L01.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L02",
@@ -724,14 +725,15 @@ window.AMBIENTE = {
    "titulo": "Kit 3 Capas de Almofada Linho e Couro Caramelo 45x45cm 30x50cm",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 122.72,
-   "precoOriginal": null,
+   "preco": 127.92,
+   "precoOriginal": 159.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/1Xnepi3",
    "foto": "img/produtos/L02.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L03",
@@ -761,7 +763,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1CbgG16",
    "foto": "img/produtos/L04.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L05",
@@ -791,7 +794,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2k9biUB",
    "foto": "img/produtos/L06.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L07",
@@ -799,7 +803,7 @@ window.AMBIENTE = {
    "titulo": "Smart TV 4K 43\" LG NANO UHD AI NU850 2026 - 43NU850BPSA",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2100.0,
+   "preco": 2099.0,
    "precoOriginal": 2549.0,
    "nota": 4.9,
    "avaliacoes": null,
@@ -807,7 +811,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1U5GR6g",
    "foto": "img/produtos/L07.webp",
    "modelo3d": null,
-   "conferido": "14/12/2026"
+   "conferido": "15/12/2026"
   },
   {
    "id": "L08",
@@ -822,7 +826,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2seNNPF",
    "foto": "img/produtos/L08.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L09",
@@ -830,14 +835,15 @@ window.AMBIENTE = {
    "titulo": "Kit 4 Cadeira De Jantar Manuela Madeira Estofada Di Franco",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1436.0,
-   "precoOriginal": null,
+   "preco": 1436.33,
+   "precoOriginal": 1921.0,
    "nota": 4.8,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/1AVuiXk",
    "foto": "img/produtos/L09.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L10",
@@ -897,7 +903,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1k792Eh",
    "foto": "img/produtos/L13.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L14",
@@ -920,14 +927,15 @@ window.AMBIENTE = {
    "titulo": "Escrivania Mesa Para Estudo Star 120cm X 74cm X 45cm - Klm",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 176.8,
-   "precoOriginal": 458.8,
+   "preco": 189.9,
+   "precoOriginal": 458.0,
    "nota": 4.6,
    "avaliacoes": 1207,
    "qtd": 1,
    "link": "https://meli.la/2tVtWfe",
    "foto": "img/produtos/L15.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L16",
@@ -942,7 +950,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1B7LoYT",
    "foto": "img/produtos/L16.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L17",
@@ -957,7 +966,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2J833B4",
    "foto": "img/produtos/L17.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L18",
@@ -980,14 +990,15 @@ window.AMBIENTE = {
    "titulo": "Dupla Vaso Decorativo Cerâmica Enfeite Sala Rack Moderno",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 78.8,
-   "precoOriginal": null,
+   "preco": 70.19,
+   "precoOriginal": 78.0,
    "nota": 4.8,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2fpY5MU",
    "foto": "img/produtos/L19.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L20",
@@ -995,14 +1006,15 @@ window.AMBIENTE = {
    "titulo": "Ar-condicionado Samsung Inverter Windfree Ai Pro 12.000 Btus Frio Ar60h12d1awnaz",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2699.0,
+   "preco": 2599.0,
    "precoOriginal": null,
    "nota": 5,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/23XYaPm",
    "foto": "img/produtos/L20.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L21",
@@ -1017,7 +1029,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1hz8CWC",
    "foto": "img/produtos/L21.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L22",
@@ -1032,7 +1045,8 @@ window.AMBIENTE = {
    "qtd": 2,
    "link": "https://meli.la/1DNTuV2",
    "foto": "img/produtos/L22.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L23",
@@ -1047,7 +1061,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2TyeeDs",
    "foto": "img/produtos/L23.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L24",
@@ -1062,7 +1077,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/347XtKh",
    "foto": "img/produtos/L24.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "L25",
@@ -1077,7 +1093,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2rADyXM",
    "foto": "img/produtos/L25.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   }
  ],
  "vizinhos": [
@@ -1098,7 +1115,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "14/12/2026"
+   "conferido": "15/12/2026"
   },
   {
    "id": "K02",
@@ -1117,7 +1134,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "14/12/2026"
+   "conferido": "15/12/2026"
   },
   {
    "id": "K03",
@@ -1135,7 +1152,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "K04",
@@ -1153,7 +1171,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "K05",
@@ -1171,7 +1190,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "K06",
@@ -1179,8 +1199,8 @@ window.AMBIENTE = {
    "titulo": "Máquina De Lavar Branca Consul 12kg Com Dosagem Econômica E Cor Branco 110v",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 1462.0,
-   "precoOriginal": null,
+   "preco": 1539.0,
+   "precoOriginal": 1710.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
@@ -1189,7 +1209,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "K14",
@@ -1207,7 +1228,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "K17",
@@ -1225,7 +1247,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "K18",
@@ -1233,8 +1256,8 @@ window.AMBIENTE = {
    "titulo": "Suporte Parede Microondas Forno Elétrico Ajustável Até 40 Kg",
    "categoria": "Utilidades",
    "loja": "Mercado Livre",
-   "preco": 78.95,
-   "precoOriginal": null,
+   "preco": 69.47,
+   "precoOriginal": 78.0,
    "nota": 4.8,
    "avaliacoes": 2649,
    "qtd": 1,
@@ -1243,7 +1266,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "K19",
@@ -1261,7 +1285,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "K20",
@@ -1279,7 +1304,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "K21",
@@ -1297,7 +1323,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "K22",
@@ -1315,7 +1342,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "K23",
@@ -1333,7 +1361,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "K25",
@@ -1351,7 +1380,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "V03",
@@ -1369,7 +1399,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da varanda",
    "pagina": "varanda.html",
-   "chamada": "Ver a varanda completa"
+   "chamada": "Ver a varanda completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "V05",
@@ -1387,7 +1418,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da varanda",
    "pagina": "varanda.html",
-   "chamada": "Ver a varanda completa"
+   "chamada": "Ver a varanda completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "V10",
@@ -1395,8 +1427,8 @@ window.AMBIENTE = {
    "titulo": "Kit 4 Pendentes Samambaia Artificial Realista de Plástico Verde",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 37.59,
-   "precoOriginal": null,
+   "preco": 39.89,
+   "precoOriginal": 54.0,
    "nota": 4.7,
    "avaliacoes": null,
    "qtd": 1,
@@ -1405,7 +1437,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da varanda",
    "pagina": "varanda.html",
-   "chamada": "Ver a varanda completa"
+   "chamada": "Ver a varanda completa",
+   "conferido": "15/12/2026"
   }
  ]
 };

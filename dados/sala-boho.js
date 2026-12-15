@@ -643,7 +643,8 @@ window.AMBIENTE = {
    "avaliacoes": 42,
    "link": "https://meli.la/1wcdw91",
    "foto": "img/produtos/S03.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "S04",
@@ -693,13 +694,14 @@ window.AMBIENTE = {
    "titulo": "Tapete Sala Lancer 2,00 X 2,50m Sisal Antiderrapante",
    "categoria": "Têxteis",
    "loja": "Mercado Livre",
-   "preco": 389.93,
-   "precoOriginal": 599,
+   "preco": 383.93,
+   "precoOriginal": 599.0,
    "nota": 4.9,
    "avaliacoes": 37,
    "link": "https://meli.la/2emUSQQ",
    "foto": "img/produtos/S07.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "S08",
@@ -713,7 +715,8 @@ window.AMBIENTE = {
    "avaliacoes": 2277,
    "link": "https://meli.la/11HUm4m",
    "foto": "img/produtos/S08.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "S09",
@@ -727,7 +730,8 @@ window.AMBIENTE = {
    "avaliacoes": 2830,
    "link": "https://meli.la/1qgbr14",
    "foto": "img/produtos/S09.webp",
-   "modelo3d": "modelos/S09.glb"
+   "modelo3d": "modelos/S09.glb",
+   "conferido": "15/12/2026"
   },
   {
    "id": "S10",
@@ -735,13 +739,14 @@ window.AMBIENTE = {
    "titulo": "Soundbar Tcl Com Subwoofer Sem Fio Bluetooth 2.1 Canais 220w Rms Hdmi Arc S55h",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 798.52,
-   "precoOriginal": 1099,
+   "preco": 717.82,
+   "precoOriginal": 848.0,
    "nota": 4.9,
    "avaliacoes": 740,
    "link": "https://meli.la/2wSZV37",
    "foto": "img/produtos/S10.webp",
-   "modelo3d": "modelos/S10.glb"
+   "modelo3d": "modelos/S10.glb",
+   "conferido": "15/12/2026"
   },
   {
    "id": "S11",
@@ -749,13 +754,14 @@ window.AMBIENTE = {
    "titulo": "Amazon Echo Dot 5ª Geração Smart Speaker com Alexa Cor Branco Glacier White",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 515.99,
-   "precoOriginal": null,
+   "preco": 389.0,
+   "precoOriginal": 649.0,
    "nota": 4.8,
    "avaliacoes": 198362,
    "link": "https://meli.la/2DQyT9y",
    "foto": "img/produtos/S11.webp",
-   "modelo3d": "modelos/S11.glb"
+   "modelo3d": "modelos/S11.glb",
+   "conferido": "15/12/2026"
   },
   {
    "id": "S12",
@@ -769,7 +775,8 @@ window.AMBIENTE = {
    "avaliacoes": 78,
    "link": "https://meli.la/2b3yy51",
    "foto": "img/produtos/S12.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "S13",
@@ -797,7 +804,8 @@ window.AMBIENTE = {
    "avaliacoes": 31,
    "link": "https://meli.la/1qxrT6e",
    "foto": "img/produtos/S14.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "S15",
@@ -811,7 +819,8 @@ window.AMBIENTE = {
    "avaliacoes": 635,
    "link": "https://meli.la/1CyW8t5",
    "foto": "img/produtos/S15.webp",
-   "modelo3d": "modelos/S15.glb"
+   "modelo3d": "modelos/S15.glb",
+   "conferido": "15/12/2026"
   },
   {
    "id": "S16",
@@ -819,13 +828,14 @@ window.AMBIENTE = {
    "titulo": "Arranjo Flores Artificiais Capim Dos Pampas Vaso Off-white",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 85.4,
-   "precoOriginal": 89,
+   "preco": 89.9,
+   "precoOriginal": null,
    "nota": 4.9,
    "avaliacoes": 33,
    "link": "https://meli.la/1fa8EE3",
    "foto": "img/produtos/S16.webp",
-   "modelo3d": "modelos/S16.glb"
+   "modelo3d": "modelos/S16.glb",
+   "conferido": "15/12/2026"
   },
   {
    "id": "S17",
@@ -839,7 +849,8 @@ window.AMBIENTE = {
    "avaliacoes": 28,
    "link": "https://meli.la/2KY8bJt",
    "foto": "img/produtos/S17.webp",
-   "modelo3d": "modelos/S17.glb"
+   "modelo3d": "modelos/S17.glb",
+   "conferido": "15/12/2026"
   },
   {
    "id": "S18",
@@ -867,7 +878,8 @@ window.AMBIENTE = {
    "avaliacoes": 698,
    "link": "https://meli.la/2aG5Npb",
    "foto": "img/produtos/S19.webp",
-   "modelo3d": "modelos/S19.glb"
+   "modelo3d": "modelos/S19.glb",
+   "conferido": "15/12/2026"
   },
   {
    "id": "S20",
@@ -881,7 +893,8 @@ window.AMBIENTE = {
    "avaliacoes": 492,
    "link": "https://meli.la/1RBBjqb",
    "foto": "img/produtos/S20.webp",
-   "modelo3d": "modelos/S20.glb"
+   "modelo3d": "modelos/S20.glb",
+   "conferido": "15/12/2026"
   },
   {
    "id": "S21",
@@ -889,13 +902,14 @@ window.AMBIENTE = {
    "titulo": "Tinta Suvinil Verde Sálvia Acrílica Rende Cobre Muito 3,2l",
    "categoria": "Parede",
    "loja": "Mercado Livre",
-   "preco": 271.14,
-   "precoOriginal": 451,
+   "preco": 263.01,
+   "precoOriginal": 451.0,
    "nota": 4.9,
    "avaliacoes": 137,
    "link": "https://meli.la/1nkrbkj",
    "foto": "img/produtos/S21.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "S22",
@@ -903,13 +917,14 @@ window.AMBIENTE = {
    "titulo": "Ventilador De Teto Inverter Legacy Led 3 Pás Branco E Pinheiro Com Controle Remoto Ventisol",
    "categoria": "Iluminação",
    "loja": "Mercado Livre",
-   "preco": 319.9,
-   "precoOriginal": 487.78,
+   "preco": 279.37,
+   "precoOriginal": 307.0,
    "nota": 4.6,
    "avaliacoes": 4885,
    "link": "https://meli.la/19ysE1t",
    "foto": "img/produtos/S22.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "S23",
@@ -931,13 +946,14 @@ window.AMBIENTE = {
    "titulo": "Cortina Voil Gaze De Linho C/forro Blackout 3,00x2,50",
    "categoria": "Têxteis",
    "loja": "Mercado Livre",
-   "preco": 187.43,
-   "precoOriginal": 197.5,
+   "preco": 197.3,
+   "precoOriginal": null,
    "nota": 4.9,
    "avaliacoes": 186,
    "link": "https://meli.la/1aWk7FR",
    "foto": "img/produtos/S24.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "S25",
@@ -951,7 +967,8 @@ window.AMBIENTE = {
    "avaliacoes": 12575,
    "link": "https://meli.la/1pTqLDw",
    "foto": "img/produtos/S25.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   }
  ]
 };

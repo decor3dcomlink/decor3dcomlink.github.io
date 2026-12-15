@@ -650,14 +650,15 @@ window.AMBIENTE = {
    "titulo": "Base Box Baú Queen 158x198 B&G Courino Linho Bege com Pistão a Gás",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1136.0,
+   "preco": 1149.08,
    "precoOriginal": 1452.0,
    "nota": 4.6,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2Pyi67i",
    "foto": "img/produtos/Q01.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "Q02",
@@ -672,7 +673,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2DVC1qg",
    "foto": "img/produtos/Q02.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "Q03",
@@ -717,7 +719,8 @@ window.AMBIENTE = {
    "qtd": 2,
    "link": "https://meli.la/2chCzQ2",
    "foto": "img/produtos/Q05.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "Q06",
@@ -732,7 +735,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1WVUdcA",
    "foto": "img/produtos/Q06.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "Q07",
@@ -762,7 +766,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1pis6yy",
    "foto": "img/produtos/Q08.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "Q09",
@@ -770,14 +775,15 @@ window.AMBIENTE = {
    "titulo": "Kit 2 Travesseiros Antiestresse Carbono 50x70cm Camesa",
    "categoria": "Roupa de cama",
    "loja": "Mercado Livre",
-   "preco": 105.33,
-   "precoOriginal": 189.9,
+   "preco": 111.64,
+   "precoOriginal": 189.0,
    "nota": 4.7,
    "avaliacoes": 565,
    "qtd": 1,
    "link": "https://meli.la/1zpQWtP",
    "foto": "img/produtos/Q09.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "Q10",
@@ -785,14 +791,15 @@ window.AMBIENTE = {
    "titulo": "Kit 3 Capas de Almofadas Linho e Couro Sintético Bege e Marrom",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 143.86,
-   "precoOriginal": null,
+   "preco": 125.0,
+   "precoOriginal": 143.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2Jm7pRA",
    "foto": "img/produtos/Q10.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "Q11",
@@ -815,14 +822,15 @@ window.AMBIENTE = {
    "titulo": "Guarda Roupa Casal Fusion C/ Esp. 100% Mdf Bom Pastor Naturale/off",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1379.0,
+   "preco": 1499.0,
    "precoOriginal": 1899.0,
    "nota": 4.8,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2xefXSG",
    "foto": "img/produtos/Q12.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "Q13",
@@ -837,7 +845,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2TnN2D9",
    "foto": "img/produtos/Q13.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "Q14",
@@ -852,7 +861,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2LcsrEE",
    "foto": "img/produtos/Q14.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "Q16",
@@ -860,14 +870,15 @@ window.AMBIENTE = {
    "titulo": "Luminária De Teto Pendente Madeira E Tela Rústica Japandi",
    "categoria": "Iluminação",
    "loja": "Mercado Livre",
-   "preco": 193.9,
-   "precoOriginal": null,
+   "preco": 184.2,
+   "precoOriginal": 193.0,
    "nota": 4.8,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/1d4Pxcz",
    "foto": "img/produtos/Q16.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "Q17",
@@ -875,14 +886,15 @@ window.AMBIENTE = {
    "titulo": "Modofo Planta Artificial Decorativa Realista Oliveira 150cm",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 238.99,
-   "precoOriginal": null,
+   "preco": 255.99,
+   "precoOriginal": 799.0,
    "nota": null,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/1xytbvv",
    "foto": "img/produtos/Q17.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "Q18",
@@ -927,7 +939,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/24AEaZt",
    "foto": "img/produtos/Q20.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "Q21",
@@ -942,7 +955,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1ZEWFXS",
    "foto": "img/produtos/Q21.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "Q22",
@@ -980,14 +994,15 @@ window.AMBIENTE = {
    "titulo": "Ar Condicionado Split Hi Wall Inverter R-32 Airvolution Lite Midea 9.000 BTUs Frio Monofásico",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2012.0,
-   "precoOriginal": null,
+   "preco": 2118.94,
+   "precoOriginal": 2299.0,
    "nota": 4.8,
    "avaliacoes": 472,
    "qtd": 1,
    "link": "https://meli.la/2Tg6N4o",
    "foto": "img/produtos/Q24.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   }
  ]
 };

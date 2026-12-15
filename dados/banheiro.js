@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "banheiro",
  "titulo": "Banheiro · Apê Freijó",
  "descricao": "Banheiro do Apê Freijó (2,08 × 1,34 m): box de correr de parede a parede, metais pretos, madeira freijó e toalhas em greige e taupe. Toque nos pontos para ver cada produto.",
- "atualizado": "14/12/2026",
+ "atualizado": "15/12/2026",
  "tv": "B05",
  "rotuloTotal": "Banheiro completo",
  "vistas": [
@@ -508,14 +508,15 @@ window.AMBIENTE = {
    "titulo": "Espelho Redondo 60cm, Moldura 4cm Amadeirado - Freijó 60cm (Rei Dos Vidros)",
    "categoria": "Espelho e luz",
    "loja": "Mercado Livre",
-   "preco": 263.16,
-   "precoOriginal": null,
+   "preco": 239.99,
+   "precoOriginal": 263.0,
    "nota": 4.7,
    "avaliacoes": 33,
    "qtd": 1,
    "link": "https://meli.la/2qvduXj",
    "foto": "img/produtos/B01.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "B02",
@@ -523,14 +524,15 @@ window.AMBIENTE = {
    "titulo": "Arandela Espelho Fit Quadro Af011 Led Bivolt 50cm Preta",
    "categoria": "Espelho e luz",
    "loja": "Mercado Livre",
-   "preco": 192.46,
-   "precoOriginal": null,
+   "preco": 177.48,
+   "precoOriginal": 209.0,
    "nota": 4.8,
    "avaliacoes": 128,
    "qtd": 1,
    "link": "https://meli.la/2cLKZD4",
    "foto": "img/produtos/B02.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "B03",
@@ -545,7 +547,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/27XVM1h",
    "foto": "img/produtos/B03.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "B04",
@@ -553,14 +556,15 @@ window.AMBIENTE = {
    "titulo": "Box Vidro Incolor Temperado 8mm Para Banheiro Vãos 140cm (correr, porta 75 + fixo 70, kit preto)",
    "categoria": "Box e chuveiro",
    "loja": "Mercado Livre",
-   "preco": 1526.0,
-   "precoOriginal": null,
+   "preco": 1526.99,
+   "precoOriginal": 1695.0,
    "nota": null,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/293Sezn",
    "foto": "img/produtos/B04.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "B05",
@@ -568,14 +572,15 @@ window.AMBIENTE = {
    "titulo": "Chuveiro Eletrônico Lorenzetti Acqua Duo Ultra Preto Fosco 7800w 220v 7.8 Kw",
    "categoria": "Box e chuveiro",
    "loja": "Mercado Livre",
-   "preco": 689.0,
+   "preco": 689.9,
    "precoOriginal": null,
    "nota": 4.8,
    "avaliacoes": 45218,
    "qtd": 1,
    "link": "https://meli.la/1avMGNd",
    "foto": "img/produtos/B05.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "B06",
@@ -590,7 +595,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1gWzMd9",
    "foto": "img/produtos/B06.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "B07",
@@ -605,7 +611,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2L98xqX",
    "foto": "img/produtos/B07.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "B08",
@@ -620,7 +627,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2Doh7qt",
    "foto": "img/produtos/B08.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "B09",
@@ -650,7 +658,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2wetjXS",
    "foto": "img/produtos/B10.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "B11",
@@ -658,14 +667,15 @@ window.AMBIENTE = {
    "titulo": "Tapete Antiderrapante P/casa Allure 100% Algodão Buddemeyer",
    "categoria": "Têxteis",
    "loja": "Mercado Livre",
-   "preco": 99.9,
-   "precoOriginal": null,
+   "preco": 94.9,
+   "precoOriginal": 99.0,
    "nota": null,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2o3bGEU",
    "foto": "img/produtos/B11.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "B12",
@@ -673,14 +683,15 @@ window.AMBIENTE = {
    "titulo": "Kit Lavabo Fwb Preto Porcelana Bambu Saboneteira Porta Escova Bandeja",
    "categoria": "Acessórios",
    "loja": "Mercado Livre",
-   "preco": 62.99,
+   "preco": 87.32,
    "precoOriginal": null,
    "nota": 4.9,
    "avaliacoes": 255,
    "qtd": 1,
    "link": "https://meli.la/1ySRWfW",
    "foto": "img/produtos/B12.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "B13",
@@ -695,7 +706,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2b2H1hf",
    "foto": "img/produtos/B13.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "B14",
@@ -733,14 +745,15 @@ window.AMBIENTE = {
    "titulo": "Aromatizante Coala Difusor De Aromas 100ml Líquido Chá Branco",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 13.55,
-   "precoOriginal": null,
+   "preco": 12.99,
+   "precoOriginal": 22.0,
    "nota": 4.8,
    "avaliacoes": 5191,
    "qtd": 1,
    "link": "https://meli.la/2gtWYMU",
    "foto": "img/produtos/B16.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "B17",
@@ -755,7 +768,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1DNTuV2",
    "foto": "img/produtos/B17.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   }
  ]
 };

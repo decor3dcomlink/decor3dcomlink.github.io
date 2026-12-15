@@ -12,7 +12,7 @@ window.PLANTA = {
    "h": 49.72,
    "link": "quarto-solteiro.html",
    "itens": 20,
-   "total": 5849.65
+   "total": 5958.34
   },
   {
    "id": "quarto-casal",
@@ -23,7 +23,7 @@ window.PLANTA = {
    "h": 50.0,
    "link": "quarto-casal.html",
    "itens": 23,
-   "total": 9225.67
+   "total": 9460.44
   },
   {
    "id": "varanda",
@@ -34,7 +34,7 @@ window.PLANTA = {
    "h": 15.62,
    "link": "varanda.html",
    "itens": 10,
-   "total": 1289.15
+   "total": 1291.45
   },
   {
    "id": "banheiro",
@@ -45,7 +45,7 @@ window.PLANTA = {
    "h": 21.63,
    "link": "banheiro.html",
    "itens": 17,
-   "total": 3624.81
+   "total": 3607.32
   },
   {
    "id": "cozinha",
@@ -56,7 +56,7 @@ window.PLANTA = {
    "h": 73.94,
    "link": "cozinha.html",
    "itens": 25,
-   "total": 10368.4
+   "total": 10421.85
   },
   {
    "id": "sala",
@@ -67,7 +67,7 @@ window.PLANTA = {
    "h": 73.94,
    "link": "sala.html",
    "itens": 25,
-   "total": 11446.49
+   "total": 11355.89
   },
   {
    "id": "sala",

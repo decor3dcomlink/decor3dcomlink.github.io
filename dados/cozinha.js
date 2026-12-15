@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "cozinha",
  "titulo": "Cozinha · Apê Freijó",
  "descricao": "Cozinha em linha e área de serviço do Apê Freijó: armários freijó, eletros inox, utensílios pretos com madeira, balcão de pedra com air fryer e cantinho do vinho, e lavadora com prateleiras em cima. A pedra do balcão é feita na marmoraria (fora do total). Toque nos pontos para ver cada produto.",
- "atualizado": "14/12/2026",
+ "atualizado": "15/12/2026",
  "tv": "K01",
  "rotuloTotal": "Cozinha completa",
  "vistas": [
@@ -807,7 +807,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1wLKwKw",
    "foto": "img/produtos/K01.webp",
    "modelo3d": null,
-   "conferido": "14/12/2026"
+   "conferido": "15/12/2026"
   },
   {
    "id": "K02",
@@ -823,7 +823,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2iHJh3V",
    "foto": "img/produtos/K02.webp",
    "modelo3d": null,
-   "conferido": "14/12/2026"
+   "conferido": "15/12/2026"
   },
   {
    "id": "K03",
@@ -838,7 +838,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2QbcdKg",
    "foto": "img/produtos/K03.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K04",
@@ -853,7 +854,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2VFP1Kn",
    "foto": "img/produtos/K04.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K05",
@@ -868,7 +870,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2ctp3sD",
    "foto": "img/produtos/K05.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K06",
@@ -876,14 +879,15 @@ window.AMBIENTE = {
    "titulo": "Máquina De Lavar Branca Consul 12kg Com Dosagem Econômica E Cor Branco 110v",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 1462.0,
-   "precoOriginal": null,
+   "preco": 1539.0,
+   "precoOriginal": 1710.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2vXoiT1",
    "foto": "img/produtos/K06.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K07",
@@ -898,7 +902,8 @@ window.AMBIENTE = {
    "qtd": 2,
    "link": "https://meli.la/1xvpjLu",
    "foto": "img/produtos/K07.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K08",
@@ -906,14 +911,15 @@ window.AMBIENTE = {
    "titulo": "Varal De Parede Ou Teto 100cm Com 8 Varetas Aluminio Apartam",
    "categoria": "Utilidades",
    "loja": "Mercado Livre",
-   "preco": 281.21,
-   "precoOriginal": null,
+   "preco": 267.14,
+   "precoOriginal": 281.0,
    "nota": 4.6,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2Y4q6B2",
    "foto": "img/produtos/K08.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K09",
@@ -943,7 +949,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1Czd9hy",
    "foto": "img/produtos/K10.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K11",
@@ -958,7 +965,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1VzGq6a",
    "foto": "img/produtos/K11.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K12",
@@ -973,7 +981,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2h4q3LT",
    "foto": "img/produtos/K12.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K13",
@@ -988,7 +997,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1kPvKVt",
    "foto": "img/produtos/K13.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K14",
@@ -1003,7 +1013,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2BFRA6E",
    "foto": "img/produtos/K14.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K15",
@@ -1033,7 +1044,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2iLXzoA",
    "foto": "img/produtos/K16.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K17",
@@ -1048,7 +1060,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2frq2Jy",
    "foto": "img/produtos/K17.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K18",
@@ -1056,14 +1069,15 @@ window.AMBIENTE = {
    "titulo": "Suporte Parede Microondas Forno Elétrico Ajustável Até 40 Kg",
    "categoria": "Utilidades",
    "loja": "Mercado Livre",
-   "preco": 78.95,
-   "precoOriginal": null,
+   "preco": 69.47,
+   "precoOriginal": 78.0,
    "nota": 4.8,
    "avaliacoes": 2649,
    "qtd": 1,
    "link": "https://meli.la/1Gmy5qm",
    "foto": "img/produtos/K18.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K19",
@@ -1078,7 +1092,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1KZZqKP",
    "foto": "img/produtos/K19.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K20",
@@ -1093,7 +1108,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/17epjd6",
    "foto": "img/produtos/K20.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K21",
@@ -1108,7 +1124,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1DNTuV2",
    "foto": "img/produtos/K21.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K22",
@@ -1123,7 +1140,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1KZZqKP",
    "foto": "img/produtos/K22.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K23",
@@ -1138,7 +1156,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2Fojzxf",
    "foto": "img/produtos/K23.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K24",
@@ -1153,7 +1172,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2oxyUdb",
    "foto": "img/produtos/K24.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "K25",
@@ -1168,7 +1188,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/14Kt6B5",
    "foto": "img/produtos/K25.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   }
  ],
  "vizinhos": [
@@ -1178,8 +1199,8 @@ window.AMBIENTE = {
    "titulo": "Kit 3 Capas de Almofada Linho e Couro Caramelo 45x45cm 30x50cm",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 122.72,
-   "precoOriginal": null,
+   "preco": 127.92,
+   "precoOriginal": 159.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
@@ -1188,7 +1209,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L03",
@@ -1242,7 +1264,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L09",
@@ -1250,8 +1273,8 @@ window.AMBIENTE = {
    "titulo": "Kit 4 Cadeira De Jantar Manuela Madeira Estofada Di Franco",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1436.0,
-   "precoOriginal": null,
+   "preco": 1436.33,
+   "precoOriginal": 1921.0,
    "nota": 4.8,
    "avaliacoes": null,
    "qtd": 1,
@@ -1260,7 +1283,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L10",
@@ -1332,7 +1356,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L15",
@@ -1340,8 +1365,8 @@ window.AMBIENTE = {
    "titulo": "Escrivania Mesa Para Estudo Star 120cm X 74cm X 45cm - Klm",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 176.8,
-   "precoOriginal": 458.8,
+   "preco": 189.9,
+   "precoOriginal": 458.0,
    "nota": 4.6,
    "avaliacoes": 1207,
    "qtd": 1,
@@ -1350,7 +1375,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L16",
@@ -1368,7 +1394,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L20",
@@ -1376,7 +1403,7 @@ window.AMBIENTE = {
    "titulo": "Ar-condicionado Samsung Inverter Windfree Ai Pro 12.000 Btus Frio Ar60h12d1awnaz",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2699.0,
+   "preco": 2599.0,
    "precoOriginal": null,
    "nota": 5,
    "avaliacoes": null,
@@ -1386,7 +1413,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L21",
@@ -1404,7 +1432,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L22",
@@ -1422,7 +1451,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "L24",
@@ -1440,7 +1470,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "V01",
@@ -1459,7 +1490,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "14/12/2026"
+   "conferido": "15/12/2026"
   },
   {
    "id": "V03",
@@ -1477,7 +1508,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da varanda",
    "pagina": "varanda.html",
-   "chamada": "Ver a varanda completa"
+   "chamada": "Ver a varanda completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "V04",
@@ -1495,7 +1527,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da varanda",
    "pagina": "varanda.html",
-   "chamada": "Ver a varanda completa"
+   "chamada": "Ver a varanda completa",
+   "conferido": "15/12/2026"
   },
   {
    "id": "V10",
@@ -1503,8 +1536,8 @@ window.AMBIENTE = {
    "titulo": "Kit 4 Pendentes Samambaia Artificial Realista de Plástico Verde",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 37.59,
-   "precoOriginal": null,
+   "preco": 39.89,
+   "precoOriginal": 54.0,
    "nota": 4.7,
    "avaliacoes": null,
    "qtd": 1,
@@ -1513,7 +1546,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da varanda",
    "pagina": "varanda.html",
-   "chamada": "Ver a varanda completa"
+   "chamada": "Ver a varanda completa",
+   "conferido": "15/12/2026"
   }
  ]
 };

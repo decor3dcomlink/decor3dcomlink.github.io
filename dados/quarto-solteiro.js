@@ -573,14 +573,15 @@ window.AMBIENTE = {
    "titulo": "Cama Box Baú Solteiro 88x188 Reforçado Toque De Classe Bege",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 736.28,
-   "precoOriginal": null,
+   "preco": 759.05,
+   "precoOriginal": 799.0,
    "nota": 4.4,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/25PMc9n",
    "foto": "img/produtos/T01.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "T02",
@@ -595,7 +596,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/1JW3PRE",
    "foto": "img/produtos/T02.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "T03",
@@ -618,14 +620,15 @@ window.AMBIENTE = {
    "titulo": "Jogo De Lençol Solteiro Emília Enxovais 400 Fios Branco 188x88cm",
    "categoria": "Roupa de cama",
    "loja": "Mercado Livre",
-   "preco": 34.9,
-   "precoOriginal": null,
+   "preco": 39.9,
+   "precoOriginal": 59.0,
    "nota": 4.8,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/1JvYtWw",
    "foto": "img/produtos/T04.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "T05",
@@ -648,14 +651,15 @@ window.AMBIENTE = {
    "titulo": "Kit 2 Travesseiros Luxo Matelado Fibra Antialérgica 70x50cm Branco",
    "categoria": "Roupa de cama",
    "loja": "Mercado Livre",
-   "preco": 59.99,
-   "precoOriginal": null,
+   "preco": 59.97,
+   "precoOriginal": 79.0,
    "nota": null,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2zSjgTi",
    "foto": "img/produtos/T06.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "T07",
@@ -730,7 +734,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/23ygk54",
    "foto": "img/produtos/T11.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "T12",
@@ -760,7 +765,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2TnN2D9",
    "foto": "img/produtos/T13.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "T14",
@@ -790,7 +796,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/197pmCZ",
    "foto": "img/produtos/T15.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "T16",
@@ -835,7 +842,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/29gNGuD",
    "foto": "img/produtos/T18.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "T19",
@@ -850,7 +858,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2aC3eZX",
    "foto": "img/produtos/T19.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   },
   {
    "id": "T20",
@@ -858,14 +867,15 @@ window.AMBIENTE = {
    "titulo": "Ar Condicionado Split Hi Wall Inverter R-32 Airvolution Lite Midea 9.000 BTUs Frio",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2038.0,
-   "precoOriginal": null,
+   "preco": 2118.94,
+   "precoOriginal": 2299.0,
    "nota": null,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2Tg6N4o",
    "foto": "img/produtos/T20.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "15/12/2026"
   }
  ]
 };
