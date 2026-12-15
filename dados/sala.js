@@ -799,14 +799,15 @@ window.AMBIENTE = {
    "titulo": "Smart TV 4K 43\" LG NANO UHD AI NU850 2026 - 43NU850BPSA",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 1970.0,
-   "precoOriginal": null,
+   "preco": 2100.0,
+   "precoOriginal": 2549.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/1U5GR6g",
    "foto": "img/produtos/L07.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "14/12/2026"
   },
   {
    "id": "L08",
@@ -1086,8 +1087,8 @@ window.AMBIENTE = {
    "titulo": "Geladeira Consul Frost Free 377 Litros Duplex Inox CRM44MK",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 3155.0,
-   "precoOriginal": null,
+   "preco": 2699.0,
+   "precoOriginal": 2999.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
@@ -1096,7 +1097,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "14/12/2026"
   },
   {
    "id": "K02",
@@ -1104,7 +1106,7 @@ window.AMBIENTE = {
    "titulo": "Fogão Consul 4 Bocas Inox Mesa de Vidro CFO4VAR",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 1601.0,
+   "preco": 1601.66,
    "precoOriginal": null,
    "nota": 4.8,
    "avaliacoes": null,
@@ -1114,7 +1116,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "14/12/2026"
   },
   {
    "id": "K03",

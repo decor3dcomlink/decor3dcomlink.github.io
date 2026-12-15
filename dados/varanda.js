@@ -336,7 +336,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://meli.la/2p723iP",
    "foto": "img/produtos/V01.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "14/12/2026"
   },
   {
    "id": "V02",
@@ -553,8 +554,8 @@ window.AMBIENTE = {
    "titulo": "Smart TV 4K 43\" LG NANO UHD AI NU850 2026 - 43NU850BPSA",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 1970.0,
-   "precoOriginal": null,
+   "preco": 2100.0,
+   "precoOriginal": 2549.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
@@ -563,7 +564,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "14/12/2026"
   },
   {
    "id": "L09",
@@ -661,8 +663,8 @@ window.AMBIENTE = {
    "titulo": "Geladeira Consul Frost Free 377 Litros Duplex Inox CRM44MK",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 3155.0,
-   "precoOriginal": null,
+   "preco": 2699.0,
+   "precoOriginal": 2999.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
@@ -671,7 +673,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da cozinha",
    "pagina": "cozinha.html",
-   "chamada": "Ver a cozinha completa"
+   "chamada": "Ver a cozinha completa",
+   "conferido": "14/12/2026"
   },
   {
    "id": "K17",
