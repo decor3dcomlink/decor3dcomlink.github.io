@@ -10,8 +10,10 @@ const pontos = $("pontos");
 let tour = null;   // visualizador 360° (se o aparelho aguentar)
 let vistaId = null; // ponto de vista (tour) ou foto atual, para os eventos
 // Analytics: todo evento leva o ambiente; ?eu=1 desliga (o gtag nem carrega)
-const ga = (nome, extra = {}) => { try { window.gtag?.("event", nome, { ambiente: A.titulo, ...extra }); } catch {} };
+const ga = (nome, extra = {}) => { try { window.gtag?.("event", nome, { ambiente: A.titulo, tipo: A.tipo || "ape", ...extra }); } catch {} };
 const lojaDe = (p) => /shopee/i.test(p.loja) ? "Shopee" : "Mercado Livre";
+// selo colorido da loja (mesmas cores do botão da ficha)
+const selo = (p) => `<span class="selo-loja ${/shopee/i.test(p.loja) ? "shopee" : "ml"}">${lojaDe(p)}</span>`;
 
 // ---------- textos ----------
 $("titulo").textContent = A.titulo;
@@ -23,6 +25,12 @@ const tv = porId[A.tv || "S09"];
 $("total").textContent = brl(total);
 $("total-sem-tv").textContent = brl(total - (tv ? tv.preco * qtd(tv) : 0));
 if (A.rotuloTotal && $("rotulo-total")) $("rotulo-total").textContent = A.rotuloTotal;
+if (A.rotuloSem && $("rotulo-sem")) $("rotulo-sem").textContent = A.rotuloSem;
+// linha curta abaixo dos totais: quantos itens em cada loja (só nas páginas que têm o elemento)
+if ($("total-lojas")) {
+  const nSh = A.produtos.filter((p) => /shopee/i.test(p.loja)).length;
+  $("total-lojas").textContent = `${A.produtos.length - nSh} no Mercado Livre · ${nSh} na Shopee · sem frete`;
+}
 
 // ---------- abas (pontos de vista do tour, ou fotos fixas) ----------
 function montarAbas(itens, aoEscolher) {
@@ -59,8 +67,11 @@ function mostrarVista(id) {
   marcarAba(v.id);
   img.width = v.largura;
   img.height = v.altura;
-  img.srcset = `${v.imagem}-720.webp 720w, ${v.imagem}-1080.webp 1080w`;
-  img.sizes = "(min-width: 900px) 56vh, 100vw";
+  // vista deitada (horizontal): ocupa a largura da coluna sem cortar as laterais, e com versão nítida de 1920
+  const deitada = v.largura > v.altura;
+  img.classList.toggle("deitada", deitada);
+  img.srcset = deitada ? `${v.imagem}-1080.webp 1080w, ${v.imagem}-1920.webp 1920w` : `${v.imagem}-720.webp 720w, ${v.imagem}-1080.webp 1080w`;
+  img.sizes = deitada ? "(min-width: 900px) 60vw, 100vw" : "(min-width: 900px) 56vh, 100vw";
   img.src = `${v.imagem}-1080.webp`;
   img.alt = `${A.titulo} — ${v.rotulo.toLowerCase()}`;
   pontos.innerHTML = "";
@@ -83,7 +94,7 @@ img.addEventListener("load", encaixarPontos);
 new ResizeObserver(encaixarPontos).observe(cenaEl);
 
 // ---------- lista por categoria ----------
-const ordem = ["Móveis", "Roupa de cama", "Eletrônicos", "Iluminação", "Decoração", "Têxteis", "Parede"];
+const ordem = ["Móveis", "Roupa de cama", "Eletrônicos", "Iluminação", "Parede", "Têxteis", "Plantas", "Decoração"];
 const grupos = {};
 for (const p of A.produtos) (grupos[p.categoria] ||= []).push(porId[p.id]);
 const cats = Object.keys(grupos).sort((a, b) => (ordem.indexOf(a) + 99) % 99 - (ordem.indexOf(b) + 99) % 99);
@@ -96,8 +107,8 @@ for (const c of cats) {
     b.className = "item";
     b.innerHTML = `
       <img src="${p.foto}" alt="" loading="lazy" width="64" height="64">
-      <span><span class="item-nome">${p.nome}</span><br><span class="item-info">${p.loja}${p.nota ? ` · ★ ${String(p.nota).replace(".", ",")}` : ""}</span></span>
-      <span class="item-preco">${qtd(p) > 1 ? `<small>${qtd(p)} × </small>` : ""}${brl(p.preco)}${p.precoOriginal ? `<small><s>${brl(p.precoOriginal)}</s></small>` : ""}</span>`;
+      <span><span class="item-nome">${p.nome}</span><br><span class="item-info">${selo(p)}${p.nota ? ` ★ ${String(p.nota).replace(".", ",")}` : ""}</span>${p.escolha ? `<br><span class="item-escolha">${p.escolha}</span>` : ""}</span>
+      <span class="item-preco">${qtd(p) > 1 ? `<small>${qtd(p)} × </small>` : ""}${brl(p.preco)}${p.precoOriginal ? `<small><s>${brl(p.precoOriginal)}</s></small>` : ""}${p.avista ? "<small>à vista</small>" : ""}</span>`;
     b.addEventListener("click", () => abrir(p.id, { origem: "lista" }));
     sec.appendChild(b);
   }
@@ -124,13 +135,24 @@ function abrir(id, { semHistorico = false, origem = "ponto" } = {}) {
     ? `<span class="estrelas">${estrelas(p.nota)}</span> ${String(p.nota).replace(".", ",")}${p.avaliacoes ? ` · ${milhar(p.avaliacoes)} avaliações` : ""}`
     : "";
   $("ficha-original").textContent = p.precoOriginal ? brl(p.precoOriginal) : "";
-  $("ficha-valor").textContent = brl(p.preco);
+  $("ficha-valor").innerHTML = brl(p.preco) + (p.avista ? " <small>à vista</small>" : "");
   if (qtd(p) > 1) $("ficha-nota").innerHTML += `${p.nota ? " · " : ""}<strong>${qtd(p)} unidades</strong> ${p.outro ? p.de.replace(/^Da /, "na ") : "no ambiente"} (preço de cada)`;
   const link = $("ficha-link");
   const shopee = /shopee/i.test(p.loja);
   link.href = p.link;
   link.className = "botao-loja " + (shopee ? "shopee" : "ml");
   link.textContent = shopee ? "Ver na Shopee" : "Ver no Mercado Livre";
+  // aviso de cor/variação, num quadro logo acima do botão
+  let esc = $("ficha-escolha");
+  if (!esc) {
+    esc = document.createElement("p");
+    esc.id = "ficha-escolha";
+    esc.className = "ficha-escolha";
+    link.parentNode.before(esc);
+  }
+  esc.hidden = !p.escolha;
+  esc.innerHTML = p.escolha ? "<strong>Na loja:</strong> " : "";
+  if (p.escolha) esc.append(p.escolha);
   // data do preço (transparência) e aviso de afiliado logo abaixo do botão
   let data = $("ficha-data");
   if (!data) {
@@ -280,13 +302,15 @@ function temWebGL() {
 }
 
 try {
+  if (!A.tour?.pontos?.length) throw new Error("sem_tour");
   if (params.get("modo") === "foto" || !temWebGL()) throw new Error("foto");
   await iniciarTour();
 } catch (e) {
-  if (e.message !== "foto") { console.warn("Tour 360° indisponível, usando fotos:", e); ga("tour_indisponivel", { motivo: String(e.message || e).slice(0, 90) }); }
+  if (e.message === "sem_tour") { /* página só de fotos: nada a registrar */ }
+  else if (e.message !== "foto") { console.warn("Tour 360° indisponível, usando fotos:", e); ga("tour_indisponivel", { motivo: String(e.message || e).slice(0, 90) }); }
   else ga("tour_indisponivel", { motivo: params.get("modo") === "foto" ? "modo_foto" : "sem_webgl" });
   tour = null;
-  $("tour").hidden = true;
+  if ($("tour")) $("tour").hidden = true;
   img.hidden = false;
   cenaEl.classList.remove("modo-tour");
   montarAbas(A.vistas, mostrarVista);
@@ -328,6 +352,9 @@ $("ficha-link").addEventListener("click", () => {
     loja: lojaDe(atual),
     origem: origemAtual,
     vista: vistaId,
+    tipo: A.tipo || "ape",
+    a_vista: !!atual.avista,
+    com_escolha: !!atual.escolha,
     value: atual.preco,
     currency: "BRL",
     transport_type: "beacon",

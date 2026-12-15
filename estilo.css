@@ -318,3 +318,25 @@ a.projeto:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(46, 4
   .topo { padding: 10px 16px; align-items: center; }
   .topo-voltar { display: inline-flex; align-items: center; min-height: 44px; }
 }
+
+/* lojas juntas na lista: selo da loja, preço à vista e aviso de cor/variação (UX 15/12, Sala Oliva) */
+.selo-loja { display: inline-block; font-size: 12px; font-weight: 700; line-height: 1; padding: 4px 7px; border-radius: 6px; vertical-align: 1px; }
+.selo-loja.shopee { background: var(--shopee); color: #fff; }
+.selo-loja.ml { background: var(--ml); color: #2D3277; }
+.item-escolha { font-size: 13px; color: var(--suave); }
+.ficha-escolha { background: var(--fundo); border-left: 4px solid var(--salvia-escura); padding: 8px 12px; border-radius: 8px; font-size: 14px; margin: 0 0 14px; }
+.ficha-preco strong small { font: 400 15px var(--sans); color: var(--suave); }
+.total-lojas { font-size: 13px; color: var(--suave); margin: 0 0 4px; }
+
+/* home: atalhos do hero */
+.atalhos { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 0; }
+.atalhos a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px;
+  border: 1px solid var(--linha); background: var(--papel); color: var(--texto); text-decoration: none; font-weight: 600; font-size: 15px; }
+
+/* vista horizontal (H): sem corte no computador */
+@media (min-width: 900px) { .cena img.deitada { width: 100%; height: auto; max-height: 100%; align-self: center; } }
+/* celular em modo foto: a vista vertical cabe acima da barra fixa */
+@media (max-width: 899px) {
+  .cena:not(.modo-tour) img:not(.deitada) { max-height: calc(100svh - 256px); width: auto; }   /* topo + abas (~181 px) + barra fixa (~75 px) */
+  .cena:not(.modo-tour) { overflow: hidden; }   /* rótulo de ponto na borda não alarga a página */
+}
