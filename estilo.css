@@ -358,3 +358,17 @@ a.projeto:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(46, 4
   .cena.ampla { margin: 0 -12px; }
   .cena.ampla img { border-radius: 0; box-shadow: none; }
 }
+
+/* 360° em tela cheia (páginas com "Entrar na sala 360°"): o palco cobre a tela toda; "Voltar" (ou o voltar do celular) sai */
+.sair-360 { display: none; }
+body.tela-cheia { overflow: hidden; }
+.palco.tela-cheia { position: fixed; inset: 0; z-index: 50; display: flex; flex-direction: column;
+  height: 100vh; height: 100dvh; padding: 10px 10px calc(10px + env(safe-area-inset-bottom)); background: var(--fundo); }
+.palco.tela-cheia .modos, .palco.tela-cheia .dica, .palco.tela-cheia .vistas-rotulo { display: none; }
+.palco.tela-cheia .controles { margin-bottom: 8px; }
+.palco.tela-cheia .sair-360 { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 7px 16px;
+  border: 0; border-radius: 999px; background: var(--salvia-escura); color: #fff; font: 700 15px var(--sans); }
+.sair-360:focus-visible { outline: 3px solid var(--ouro); outline-offset: 2px; }
+.palco.tela-cheia .cena.modo-tour { flex: 1; height: auto; min-height: 0; margin: 0; }
+.palco.tela-cheia .zoom { top: auto; bottom: 10px; left: auto; right: 10px; flex-direction: column; }
+.palco.tela-cheia .dica-arraste { top: 14px; }
