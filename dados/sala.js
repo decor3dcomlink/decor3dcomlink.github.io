@@ -717,7 +717,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1W51wV9",
    "foto": "img/produtos/L01.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L02",
@@ -733,7 +733,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1Xnepi3",
    "foto": "img/produtos/L02.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L03",
@@ -764,7 +764,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1CbgG16",
    "foto": "img/produtos/L04.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L05",
@@ -795,7 +795,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2k9biUB",
    "foto": "img/produtos/L06.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L07",
@@ -803,7 +803,7 @@ window.AMBIENTE = {
    "titulo": "Smart TV 4K 43\" LG NANO UHD AI NU850 2026 - 43NU850BPSA",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2099.0,
+   "preco": 2013.94,
    "precoOriginal": 2549.0,
    "nota": 4.9,
    "avaliacoes": null,
@@ -811,7 +811,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1U5GR6g",
    "foto": "img/produtos/L07.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L08",
@@ -827,7 +827,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2seNNPF",
    "foto": "img/produtos/L08.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L09",
@@ -843,7 +843,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1AVuiXk",
    "foto": "img/produtos/L09.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L10",
@@ -904,7 +904,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1k792Eh",
    "foto": "img/produtos/L13.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L14",
@@ -935,7 +935,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2tVtWfe",
    "foto": "img/produtos/L15.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L16",
@@ -951,7 +951,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1B7LoYT",
    "foto": "img/produtos/L16.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L17",
@@ -967,7 +967,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2J833B4",
    "foto": "img/produtos/L17.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L18",
@@ -998,7 +998,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2fpY5MU",
    "foto": "img/produtos/L19.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L20",
@@ -1014,7 +1014,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/23XYaPm",
    "foto": "img/produtos/L20.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L21",
@@ -1046,7 +1046,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1DNTuV2",
    "foto": "img/produtos/L22.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L23",
@@ -1062,7 +1062,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2TyeeDs",
    "foto": "img/produtos/L23.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L24",
@@ -1078,7 +1078,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/347XtKh",
    "foto": "img/produtos/L24.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L25",
@@ -1094,7 +1094,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2rADyXM",
    "foto": "img/produtos/L25.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   }
  ],
  "vizinhos": [
@@ -1104,8 +1104,8 @@ window.AMBIENTE = {
    "titulo": "Geladeira Consul Frost Free 377 Litros Duplex Inox CRM44MK",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 2699.0,
-   "precoOriginal": 2999.0,
+   "preco": 3393.25,
+   "precoOriginal": null,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
@@ -1115,7 +1115,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "K02",
@@ -1134,7 +1134,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "K03",
@@ -1153,7 +1153,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "K04",
@@ -1161,8 +1161,8 @@ window.AMBIENTE = {
    "titulo": "Micro-ondas Midea 20L 220V Prata MHP20S2",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 494.55,
-   "precoOriginal": null,
+   "preco": 489.0,
+   "precoOriginal": 589.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
@@ -1172,7 +1172,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "K05",
@@ -1191,7 +1191,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "K06",
@@ -1210,7 +1210,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "K14",
@@ -1229,7 +1229,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "K17",
@@ -1237,7 +1237,7 @@ window.AMBIENTE = {
    "titulo": "Cesto de Roupa Bambu Retangular de 72L com Tampa e Forro de Linho",
    "categoria": "Utilidades",
    "loja": "Mercado Livre",
-   "preco": 55.99,
+   "preco": 77.76,
    "precoOriginal": null,
    "nota": 4.9,
    "avaliacoes": null,
@@ -1248,7 +1248,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "K18",
@@ -1267,7 +1267,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "K19",
@@ -1286,7 +1286,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "K20",
@@ -1305,7 +1305,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "K21",
@@ -1324,7 +1324,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "K22",
@@ -1343,7 +1343,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "K23",
@@ -1370,8 +1370,8 @@ window.AMBIENTE = {
    "titulo": "Jogo De 6 Taças Para Vinho Bohemia Cristal 360ml Design Luxo",
    "categoria": "Utilidades",
    "loja": "Mercado Livre",
-   "preco": 171.99,
-   "precoOriginal": 378.31,
+   "preco": 132.0,
+   "precoOriginal": 378.0,
    "nota": 4.9,
    "avaliacoes": 1630,
    "qtd": 1,
@@ -1381,7 +1381,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "V03",
@@ -1400,7 +1400,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "V05",
@@ -1419,7 +1419,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "V10",
@@ -1438,7 +1438,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   }
  ]
 };

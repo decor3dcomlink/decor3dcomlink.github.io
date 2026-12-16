@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "varanda",
  "titulo": "Varanda · Apê Freijó",
  "descricao": "Varanda do Apê Freijó (3,6 × 1 m): deck de madeira, mesinha bistrô para dois, plantas e varal de luzes. Toque nos pontos para ver cada produto.",
- "atualizado": "15/12/2026",
+ "atualizado": "16/12/2026",
  "tv": "V01",
  "rotuloTotal": "Varanda completa",
  "vistas": [
@@ -337,7 +337,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2p723iP",
    "foto": "img/produtos/V01.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "V02",
@@ -353,7 +353,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2hF5hcd",
    "foto": "img/produtos/V02.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "V03",
@@ -369,7 +369,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/11L1KRE",
    "foto": "img/produtos/V03.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "V04",
@@ -385,7 +385,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2JRPJ51",
    "foto": "img/produtos/V04.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "V05",
@@ -401,7 +401,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1xvpjLu",
    "foto": "img/produtos/V05.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "V06",
@@ -417,7 +417,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2y2T31j",
    "foto": "img/produtos/V06.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "V07",
@@ -449,7 +449,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2REXKJp",
    "foto": "img/produtos/V08.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "V09",
@@ -465,7 +465,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1E2HWQi",
    "foto": "img/produtos/V09.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "V10",
@@ -481,7 +481,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/22GvUwR",
    "foto": "img/produtos/V10.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   }
  ],
  "vizinhos": [
@@ -502,7 +502,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L02",
@@ -521,7 +521,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L05",
@@ -558,7 +558,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L07",
@@ -566,7 +566,7 @@ window.AMBIENTE = {
    "titulo": "Smart TV 4K 43\" LG NANO UHD AI NU850 2026 - 43NU850BPSA",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2099.0,
+   "preco": 2013.94,
    "precoOriginal": 2549.0,
    "nota": 4.9,
    "avaliacoes": null,
@@ -577,7 +577,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L09",
@@ -596,7 +596,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L12",
@@ -633,7 +633,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L15",
@@ -652,7 +652,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "L21",
@@ -679,8 +679,8 @@ window.AMBIENTE = {
    "titulo": "Geladeira Consul Frost Free 377 Litros Duplex Inox CRM44MK",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 2699.0,
-   "precoOriginal": 2999.0,
+   "preco": 3393.25,
+   "precoOriginal": null,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
@@ -690,7 +690,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "K17",
@@ -698,7 +698,7 @@ window.AMBIENTE = {
    "titulo": "Cesto de Roupa Bambu Retangular de 72L com Tampa e Forro de Linho",
    "categoria": "Utilidades",
    "loja": "Mercado Livre",
-   "preco": 55.99,
+   "preco": 77.76,
    "precoOriginal": null,
    "nota": 4.9,
    "avaliacoes": null,
@@ -709,7 +709,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   }
  ]
 };

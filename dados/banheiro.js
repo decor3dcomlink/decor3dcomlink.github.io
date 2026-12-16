@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "banheiro",
  "titulo": "Banheiro · Apê Freijó",
  "descricao": "Banheiro do Apê Freijó (2,08 × 1,34 m): box de correr de parede a parede, metais pretos, madeira freijó e toalhas em greige e taupe. Toque nos pontos para ver cada produto.",
- "atualizado": "15/12/2026",
+ "atualizado": "16/12/2026",
  "tv": "B05",
  "rotuloTotal": "Banheiro completo",
  "vistas": [
@@ -516,7 +516,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2qvduXj",
    "foto": "img/produtos/B01.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "B02",
@@ -532,7 +532,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2cLKZD4",
    "foto": "img/produtos/B02.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "B03",
@@ -548,7 +548,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/27XVM1h",
    "foto": "img/produtos/B03.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "B04",
@@ -564,7 +564,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/293Sezn",
    "foto": "img/produtos/B04.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "B05",
@@ -572,15 +572,15 @@ window.AMBIENTE = {
    "titulo": "Chuveiro Eletrônico Lorenzetti Acqua Duo Ultra Preto Fosco 7800w 220v 7.8 Kw",
    "categoria": "Box e chuveiro",
    "loja": "Mercado Livre",
-   "preco": 689.9,
-   "precoOriginal": null,
+   "preco": 634.71,
+   "precoOriginal": 689.0,
    "nota": 4.8,
    "avaliacoes": 45218,
    "qtd": 1,
    "link": "https://meli.la/1avMGNd",
    "foto": "img/produtos/B05.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "B06",
@@ -596,7 +596,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1gWzMd9",
    "foto": "img/produtos/B06.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "B07",
@@ -612,7 +612,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2L98xqX",
    "foto": "img/produtos/B07.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "B08",
@@ -628,7 +628,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Doh7qt",
    "foto": "img/produtos/B08.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "B09",
@@ -651,15 +651,15 @@ window.AMBIENTE = {
    "titulo": "Jogo De Toalhas Buddemeyer Brisa Banho 5 Peças Cor 005 - 1720 Bege /1778 Marrom",
    "categoria": "Têxteis",
    "loja": "Mercado Livre",
-   "preco": 179.9,
-   "precoOriginal": null,
+   "preco": 169.9,
+   "precoOriginal": 259.0,
    "nota": 4.7,
    "avaliacoes": 16093,
    "qtd": 1,
    "link": "https://meli.la/2wetjXS",
    "foto": "img/produtos/B10.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "B11",
@@ -675,7 +675,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2o3bGEU",
    "foto": "img/produtos/B11.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "B12",
@@ -691,7 +691,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1ySRWfW",
    "foto": "img/produtos/B12.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "B13",
@@ -707,7 +707,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2b2H1hf",
    "foto": "img/produtos/B13.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "B14",
@@ -753,7 +753,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2gtWYMU",
    "foto": "img/produtos/B16.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   },
   {
    "id": "B17",
@@ -769,7 +769,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1DNTuV2",
    "foto": "img/produtos/B17.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "16/12/2026"
   }
  ]
 };
