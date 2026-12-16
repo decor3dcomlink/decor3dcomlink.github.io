@@ -315,6 +315,7 @@ function temWebGL() {
 // fotos fixas: a 1ª vista é a "Foto ampla" quando a página tem os 2 modos; as outras ficam em "Mais vistas"
 const doisModos = A.inicio === "foto" && !!$("modos");
 function mostrarFotos(id) {
+  sairTelaCheia();
   tour = null;
   if ($("tour")) $("tour").hidden = true;
   if (setasEl) setasEl.hidden = true;
@@ -346,18 +347,58 @@ async function entrarNaSala() {
   marcarModo("tour");
 }
 
+// ---------- 360° em tela cheia (só nas páginas de 2 modos) ----------
+// ao entrar no 360° o palco cobre a tela; "Voltar" ou o voltar do celular sai e mostra a foto ampla
+const palcoEl = cenaEl.closest(".palco");
+let telaCheia = false;
+let empurrouHistorico = false;
+function entrarTelaCheia({ historico = true } = {}) {
+  if (telaCheia || !palcoEl) return;
+  telaCheia = true;
+  palcoEl.classList.add("tela-cheia");
+  document.body.classList.add("tela-cheia");
+  if (historico) { history.pushState({ tela360: 1 }, "", location.href); empurrouHistorico = true; }
+  tour?.remontar();
+}
+function sairTelaCheia() {
+  if (!telaCheia) return;
+  telaCheia = false;
+  palcoEl.classList.remove("tela-cheia");
+  document.body.classList.remove("tela-cheia");
+}
+function voltarDo360() {
+  if (empurrouHistorico) { empurrouHistorico = false; history.back(); }   // o popstate mostra a foto ampla
+  else mostrarFotos(A.vistas[0].id);
+}
+window.addEventListener("popstate", () => {
+  if (!telaCheia) return;
+  empurrouHistorico = false;
+  if (ficha.open) ficha.close();
+  mostrarFotos(A.vistas[0].id);
+  ga("sair_360", { como: "voltar_celular" });
+});
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && telaCheia && !ficha.open) { voltarDo360(); ga("sair_360", { como: "esc" }); } });
+
 const podeTour = !!A.tour?.pontos?.length && params.get("modo") !== "foto" && temWebGL();
 if (doisModos) {
   // Sala Oliva: abre na foto ampla; o tour 360° só carrega quando a pessoa pede ("Entrar na sala")
   $("modos").hidden = false;
   $("modo-tour").hidden = !podeTour;
   $("modo-foto").addEventListener("click", () => { mostrarFotos(A.vistas[0].id); ga("trocar_modo", { modo: "foto" }); });
+  // botão "Voltar" que só aparece no 360° em tela cheia
+  const sair = document.createElement("button");
+  sair.type = "button";
+  sair.className = "sair-360";
+  sair.innerHTML = '<span aria-hidden="true">&larr;</span> Voltar';
+  sair.setAttribute("aria-label", "Sair do 360° e voltar para a foto");
+  sair.addEventListener("click", () => { voltarDo360(); ga("sair_360", { como: "botao" }); });
+  palcoEl.querySelector(".controles").prepend(sair);
   $("modo-tour").addEventListener("click", async () => {
     ga("trocar_modo", { modo: "tour" });
-    try { await entrarNaSala(); }
-    catch (e) { console.warn("Tour 360° indisponível:", e); ga("tour_indisponivel", { motivo: String(e.message || e).slice(0, 90) }); mostrarFotos(); $("modo-tour").hidden = true; }
+    try { entrarTelaCheia(); await entrarNaSala(); }
+    catch (e) { console.warn("Tour 360° indisponível:", e); ga("tour_indisponivel", { motivo: String(e.message || e).slice(0, 90) }); if (empurrouHistorico) { empurrouHistorico = false; history.back(); } mostrarFotos(); $("modo-tour").hidden = true; }
   });
-  if (podeTour && params.get("modo") === "tour") await entrarNaSala().catch(() => mostrarFotos());
+  if (podeTour && params.get("modo") === "tour") { entrarTelaCheia({ historico: false }); await entrarNaSala().catch(() => mostrarFotos()); }
   else mostrarFotos(params.get("v") || undefined);
 } else {
   try {
