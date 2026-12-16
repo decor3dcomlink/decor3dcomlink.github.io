@@ -32,8 +32,9 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="icon" href="img/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="stylesheet" href="estilo.css?v=202612160558">
-<!-- Meta Pixel Code -->
+<!-- Meta Pixel Code; respeita o mesmo ?eu=1 do Analytics -->
 <script>
+(function(){try{if(localStorage.getItem("semAnalytics"))return}catch(x){}
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -44,6 +45,7 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1566156908951519');
 fbq('track', 'PageView');
+})();
 </script>
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1566156908951519&ev=PageView&noscript=1"
@@ -131,6 +133,6 @@ src="https://www.facebook.com/tr?id=1566156908951519&ev=PageView&noscript=1"
 
 <script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
 <script src="dados/banheiro.js?v=202612160558"></script>
-<script type="module" src="app.js?v=202612160558"></script>
+<script type="module" src="app.js?v=202612161625"></script>
 </body>
 </html>

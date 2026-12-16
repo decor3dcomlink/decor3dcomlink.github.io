@@ -440,7 +440,18 @@ document.addEventListener("click", (e) => {
 
 // ---------- Analytics: clique no botão da loja (link de afiliado) ----------
 $("ficha-link").addEventListener("click", () => {
-  if (!atual || typeof window.gtag !== "function") return;
+  if (!atual) return;
+  // Meta Pixel: o clique na loja vira "Lead" (evento padrão, usado para otimizar anúncios)
+  try {
+    window.fbq?.("track", "Lead", {
+      content_ids: [String(atual.id)],
+      content_name: atual.nome,
+      content_category: lojaDe(atual),
+      value: atual.preco,
+      currency: "BRL",
+    });
+  } catch {}
+  if (typeof window.gtag !== "function") return;
   window.gtag("event", "clique_produto", {
     produto_id: atual.id,
     produto_nome: atual.nome,
