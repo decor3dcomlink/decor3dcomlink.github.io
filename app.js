@@ -15,6 +15,12 @@ const lojaDe = (p) => /shopee/i.test(p.loja) ? "Shopee" : "Mercado Livre";
 // selo colorido da loja (mesmas cores do botão da ficha)
 const selo = (p) => `<span class="selo-loja ${/shopee/i.test(p.loja) ? "shopee" : "ml"}">${lojaDe(p)}</span>`;
 
+// ---------- Minha lista: estado (salvo no aparelho, vale para todos os cômodos) ----------
+const CHAVE_LISTA = "minhaLista";
+let minhaLista = [];
+let dlgLista = null;   // janela "Minha lista" (criada no fim do arquivo)
+try { minhaLista = JSON.parse(localStorage.getItem(CHAVE_LISTA) || "[]"); if (!Array.isArray(minhaLista)) minhaLista = []; } catch { minhaLista = []; }
+
 // ---------- textos ----------
 $("titulo").textContent = A.titulo;
 $("descricao").textContent = A.descricao;
@@ -29,7 +35,7 @@ if (A.rotuloSem && $("rotulo-sem")) $("rotulo-sem").textContent = A.rotuloSem;
 // linha curta abaixo dos totais: quantos itens em cada loja (só nas páginas que têm o elemento)
 if ($("total-lojas")) {
   const nSh = A.produtos.filter((p) => /shopee/i.test(p.loja)).length;
-  $("total-lojas").textContent = `${A.produtos.length - nSh} no Mercado Livre · ${nSh} na Shopee · sem frete`;
+  $("total-lojas").textContent = `${A.produtos.length - nSh} no Mercado Livre · ${nSh} na Shopee · preços sem frete`;
 }
 
 // ---------- abas (pontos de vista do tour, ou fotos fixas) ----------
@@ -112,7 +118,16 @@ for (const c of cats) {
       <span><span class="item-nome">${p.nome}</span><br><span class="item-info">${selo(p)}${p.nota ? ` ★ ${String(p.nota).replace(".", ",")}` : ""}</span>${p.escolha ? `<br><span class="item-escolha">${p.escolha}</span>` : ""}</span>
       <span class="item-preco">${qtd(p) > 1 ? `<small>${qtd(p)} × </small>` : ""}${brl(p.preco)}${p.precoOriginal ? `<small><s>${brl(p.precoOriginal)}</s></small>` : ""}${p.avista ? "<small>à vista</small>" : ""}</span>`;
     b.addEventListener("click", () => abrir(p.id, { origem: "lista" }));
-    sec.appendChild(b);
+    // linha = botão do item + botão "+" da Minha lista (botão não pode ficar dentro de botão)
+    const linha = document.createElement("div");
+    linha.className = "item-linha";
+    const mais = document.createElement("button");
+    mais.type = "button";
+    mais.className = "item-add";
+    mais.dataset.id = p.id;
+    mais.addEventListener("click", () => alternarNaLista(p.id, "lista"));
+    linha.append(b, mais);
+    sec.appendChild(linha);
   }
   $("categorias").appendChild(sec);
 }
@@ -180,6 +195,17 @@ function abrir(id, { semHistorico = false, origem = "ponto" } = {}) {
   const b3d = $("ficha-3d");
   b3d.hidden = !p.modelo3d;
   b3d.textContent = "Girar em 3D";
+  // botão "Adicionar à minha lista", logo abaixo do botão da loja
+  let bl = $("ficha-lista");
+  if (!bl) {
+    bl = document.createElement("button");
+    bl.type = "button";
+    bl.id = "ficha-lista";
+    bl.className = "botao-lista";
+    bl.addEventListener("click", () => atual && alternarNaLista(atual.id, "ficha"));
+    link.after(bl);
+  }
+  marcarBotoesLista();
   if (!ficha.open) ficha.showModal();
   tour?.olharPara(id);
   destacar(id);
@@ -380,6 +406,8 @@ window.addEventListener("popstate", () => {
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && telaCheia && !ficha.open) { voltarDo360(); ga("sair_360", { como: "esc" }); } });
 
 const podeTour = !!A.tour?.pontos?.length && params.get("modo") !== "foto" && temWebGL();
+// (16/12) sem await no nível de cima: o tour carrega em paralelo e o resto (Minha lista, eventos) já funciona
+(async () => {
 if (doisModos) {
   // Sala Oliva: abre na foto ampla; o tour 360° só carrega quando a pessoa pede ("Entrar na sala")
   $("modos").hidden = false;
@@ -413,6 +441,7 @@ if (doisModos) {
   }
 }
 if (porId[inicial]) abrir(inicial, { semHistorico: true, origem: "link_direto" });
+})();
 
 // Botão "Ver todos os produtos" (páginas antigas): desce a página até a lista.
 document.getElementById("ver-produtos")?.addEventListener("click", () => {
@@ -421,7 +450,8 @@ document.getElementById("ver-produtos")?.addEventListener("click", () => {
 
 // ---------- lista à vista: some a barra fixa e conta "ver_lista" uma vez ----------
 let listaVisivel = false;
-function atualizarBarra() { barra?.classList.toggle("some", listaVisivel || ficha.open); }
+// com itens na Minha lista a barra fica sempre à vista (é o caminho para o total)
+function atualizarBarra() { barra?.classList.toggle("some", (listaVisivel && !minhaLista.length) || ficha.open || !!dlgLista?.open); }
 if ($("lista") && "IntersectionObserver" in window) {
   let contou = false;
   new IntersectionObserver((e) => {
@@ -430,7 +460,10 @@ if ($("lista") && "IntersectionObserver" in window) {
     if (listaVisivel && !contou) { contou = true; ga("ver_lista"); }
   }, { rootMargin: "0px 0px -40% 0px" }).observe($("lista"));
 }
-barra?.addEventListener("click", () => ga("clique_barra_lista"));
+barra?.addEventListener("click", (e) => {
+  if (minhaLista.length) { e.preventDefault(); abrirMinhaLista("barra"); return; }
+  ga("clique_barra_lista");
+});
 
 // ---------- ir para outro cômodo ("Continue o passeio" e botão da ficha) ----------
 document.addEventListener("click", (e) => {
@@ -467,3 +500,171 @@ $("ficha-link").addEventListener("click", () => {
     transport_type: "beacon",
   });
 });
+
+// ---------- Minha lista: a pessoa escolhe as peças e vê o total só do que escolheu ----------
+// Vale para todos os cômodos (fica salva no aparelho). Cada peça da lista mantém o próprio botão da loja
+// (link de afiliado), separado por loja; o total do ambiente inteiro saiu da página (assustava).
+const chaveItem = (it) => `${it.amb}:${it.id}`;
+function naLista(id) { return minhaLista.some((it) => it.amb === A.id && it.id === id); }   // function: abrir() usa antes desta linha (link direto)
+const totalLista = () => minhaLista.reduce((s, it) => s + (it.preco || 0) * (it.qtd || 1), 0);
+const nPecas = () => minhaLista.length;
+const pecas = (n) => `${n} ${n === 1 ? "peça" : "peças"}`;
+function salvarLista() { try { localStorage.setItem(CHAVE_LISTA, JSON.stringify(minhaLista)); } catch {} }
+
+// preço e link mais novos (vêm desta página) para os itens deste cômodo
+for (const it of minhaLista) {
+  const p = it.amb === A.id && porId[it.id];
+  if (p) Object.assign(it, { nome: p.nome, preco: p.preco, qtd: qtd(p), foto: p.foto, link: p.link, loja: p.loja });
+}
+salvarLista();
+
+function alternarNaLista(id, local) {
+  const p = porId[id];
+  if (!p) return;
+  if (naLista(id)) {
+    minhaLista = minhaLista.filter((it) => !(it.amb === A.id && it.id === id));
+    ga("lista_remover", { produto_id: id, produto_nome: p.nome, local });
+  } else {
+    minhaLista.push({ amb: A.id, ambNome: A.titulo.split(" · ")[0], ambTitulo: A.titulo, pagina: location.pathname.split("/").pop() || "index.html",
+      id, nome: p.nome, preco: p.preco, qtd: qtd(p), foto: p.foto, link: p.link, loja: p.loja });
+    ga("lista_adicionar", { produto_id: id, produto_nome: p.nome, loja: lojaDe(p), local, value: (p.preco || 0) * qtd(p), currency: "BRL" });
+    avisar(`Adicionado à sua lista · ${pecas(nPecas())}`);
+  }
+  salvarLista();
+  atualizarLista();
+}
+
+function marcarBotoesLista() {
+  for (const b of document.querySelectorAll(".item-add")) {
+    const tem = naLista(b.dataset.id);
+    b.classList.toggle("tem", tem);
+    b.textContent = tem ? "✓" : "+";
+    b.setAttribute("aria-label", (tem ? "Tirar da minha lista: " : "Adicionar à minha lista: ") + (porId[b.dataset.id]?.nome || ""));
+    b.setAttribute("aria-pressed", tem);
+  }
+  const bl = $("ficha-lista");
+  if (bl && atual) {
+    const tem = naLista(atual.id);
+    bl.classList.toggle("tem", tem);
+    bl.textContent = tem ? "✓ Na sua lista · Tirar" : "+ Adicionar à minha lista";
+  }
+}
+
+// caixa no lugar do antigo total do ambiente: explica a lista e mostra o total escolhido
+const caixaTotal = document.querySelector(".lista .total");
+if (caixaTotal) {
+  caixaTotal.className = "minha-lista-resumo";
+  caixaTotal.setAttribute("aria-live", "polite");
+}
+const textoBarra = barra?.innerHTML;
+
+function atualizarLista() {
+  marcarBotoesLista();
+  const n = nPecas(), tot = brl(totalLista());
+  if (caixaTotal) {
+    caixaTotal.innerHTML = n
+      ? `<div><span class="total-rotulo">Sua lista</span><strong>${pecas(n)} · ${tot}</strong></div><button type="button" class="resumo-ver">Ver minha lista</button>`
+      : `<p>Toque no <span class="resumo-mais" aria-hidden="true">+</span> para juntar as peças que você quer e ver o total só delas. Para comprar, toque na peça.</p>`;
+    caixaTotal.querySelector(".resumo-ver")?.addEventListener("click", () => abrirMinhaLista("resumo"));
+  }
+  if (barra) {
+    barra.innerHTML = n ? `<span><strong>Minha lista (${n})</strong> · ${tot}</span><span>Abrir</span>` : textoBarra;
+    barra.classList.toggle("com-itens", n > 0);
+  }
+  if (dlgLista?.open) desenharMinhaLista();
+  atualizarBarra();
+}
+
+// aviso curto no rodapé ("Adicionado à sua lista")
+let avisoT = null;
+function avisar(txt) {
+  let el = $("aviso-lista");
+  if (!el) { el = document.createElement("div"); el.id = "aviso-lista"; el.className = "aviso-lista"; el.setAttribute("role", "status"); document.body.appendChild(el); }
+  el.textContent = txt;
+  el.classList.add("ve");
+  clearTimeout(avisoT);
+  avisoT = setTimeout(() => el.classList.remove("ve"), 1800);
+}
+
+// janela "Minha lista"
+dlgLista = document.createElement("dialog");
+dlgLista.className = "ficha minha-lista";
+dlgLista.id = "minha-lista";
+dlgLista.setAttribute("aria-labelledby", "ml-titulo");
+document.body.appendChild(dlgLista);
+dlgLista.addEventListener("click", (e) => { if (e.target === dlgLista) dlgLista.close(); });
+dlgLista.addEventListener("close", atualizarBarra);
+
+function desenharMinhaLista() {
+  const n = nPecas();
+  const porLoja = { Shopee: [], "Mercado Livre": [] };
+  for (const it of minhaLista) porLoja[lojaDe(it)].push(it);
+  const linha = (it) => `
+    <div class="ml-item">
+      <img src="${it.foto}" alt="" width="56" height="56" loading="lazy">
+      <div class="ml-info"><span class="item-nome">${it.nome}</span>
+        <small>${it.amb !== A.id ? `${it.ambNome} · ` : ""}${(it.qtd || 1) > 1 ? `${it.qtd} × ${brl(it.preco)} = ` : ""}<strong>${brl((it.preco || 0) * (it.qtd || 1))}</strong></small>
+        <a class="ml-comprar ${/shopee/i.test(it.loja) ? "shopee" : "ml"}" href="${it.link}" target="_blank" rel="sponsored nofollow noopener" data-chave="${chaveItem(it)}">Ver ${/shopee/i.test(it.loja) ? "na Shopee" : "no Mercado Livre"} &rarr;</a>
+      </div>
+      <button type="button" class="ml-tirar" data-chave="${chaveItem(it)}" aria-label="Tirar ${it.nome.replace(/"/g, "")} da lista">&times;</button>
+    </div>`;
+  const blocos = Object.entries(porLoja).filter(([, l]) => l.length)
+    .map(([loja, l]) => `<h3>${pecas(l.length)} ${loja === "Shopee" ? "na Shopee" : "no Mercado Livre"}</h3>${l.map(linha).join("")}`).join("");
+  dlgLista.innerHTML = `
+    <form method="dialog"><button class="fechar" aria-label="Fechar">&times;</button></form>
+    <div class="ficha-corpo">
+      <h2 id="ml-titulo">Minha lista</h2>
+      ${n ? `<p class="ml-total">${pecas(n)} · <strong>${brl(totalLista())}</strong></p>
+      <p class="ml-dica">Cada peça abre na própria loja. Preços podem mudar: confira na loja.${porLoja.Shopee.length ? " Itens da Shopee têm frete à parte." : ""}</p>
+      ${blocos}
+      <div class="ml-acoes">
+        <a class="ml-whats" href="https://wa.me/?text=${encodeURIComponent(textoWhats())}" target="_blank" rel="noopener">Enviar a lista pelo WhatsApp</a>
+        <button type="button" class="ml-limpar">Limpar a lista</button>
+      </div>
+      <p class="ficha-afiliado">Links de afiliado: você paga o mesmo e o perfil ganha uma pequena comissão.</p>`
+      : `<p class="ml-dica">Sua lista está vazia. Toque no + das peças que você quer.</p>`}
+    </div>`;
+}
+
+function textoWhats() {
+  const linhas = minhaLista.map((it) => `• ${it.nome}${(it.qtd || 1) > 1 ? ` (${it.qtd}×)` : ""} · ${brl((it.preco || 0) * (it.qtd || 1))}\n${it.link}`);
+  return `Minha lista do Decor 3D com Link (${pecas(nPecas())} · ${brl(totalLista())}):\n\n${linhas.join("\n\n")}\n\nVer os ambientes: https://decor3dcomlink.github.io/`;
+}
+
+function abrirMinhaLista(local) {
+  desenharMinhaLista();
+  if (ficha.open) ficha.close();
+  if (!dlgLista.open) dlgLista.showModal();
+  atualizarBarra();
+  ga("lista_abrir", { local, itens: nPecas(), value: totalLista(), currency: "BRL" });
+}
+
+dlgLista.addEventListener("click", (e) => {
+  const tirar = e.target.closest?.(".ml-tirar");
+  if (tirar) {
+    const it = minhaLista.find((x) => chaveItem(x) === tirar.dataset.chave);
+    minhaLista = minhaLista.filter((x) => chaveItem(x) !== tirar.dataset.chave);
+    salvarLista(); atualizarLista(); desenharMinhaLista();
+    if (it) ga("lista_remover", { produto_id: it.id, produto_nome: it.nome, local: "minha_lista" });
+    return;
+  }
+  if (e.target.closest?.(".ml-limpar")) {
+    if (!confirm("Tirar todas as peças da sua lista?")) return;
+    minhaLista = []; salvarLista(); atualizarLista(); desenharMinhaLista();
+    ga("lista_limpar");
+    return;
+  }
+  if (e.target.closest?.(".ml-whats")) { ga("lista_whatsapp", { itens: nPecas(), value: totalLista(), currency: "BRL" }); return; }
+  const comprar = e.target.closest?.(".ml-comprar");
+  if (comprar) {
+    const it = minhaLista.find((x) => chaveItem(x) === comprar.dataset.chave);
+    if (!it) return;
+    try { window.fbq?.("track", "Lead", { content_ids: [String(it.id)], content_name: it.nome, content_category: lojaDe(it), value: it.preco, currency: "BRL" }); } catch {}
+    try {
+      window.gtag?.("event", "clique_produto", { produto_id: it.id, produto_nome: it.nome, ambiente: it.ambTitulo || it.ambNome, loja: lojaDe(it),
+        origem: "minha_lista", tipo: A.tipo || "ape", value: it.preco, currency: "BRL", transport_type: "beacon" });
+    } catch {}
+  }
+});
+
+atualizarLista();

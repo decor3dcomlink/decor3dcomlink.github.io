@@ -380,3 +380,46 @@ body.tela-cheia { overflow: hidden; }
 .palco.tela-cheia .cena.modo-tour { flex: 1; height: auto; min-height: 0; margin: 0; }
 .palco.tela-cheia .zoom { top: auto; bottom: 10px; left: auto; right: 10px; flex-direction: column; }
 .palco.tela-cheia .dica-arraste { top: 14px; }
+
+/* ---------- Minha lista (16/12): + em cada peça, total só do que a pessoa escolheu ---------- */
+.item-linha { display: grid; grid-template-columns: minmax(0, 1fr) 44px; gap: 6px; align-items: center; border-bottom: 1px solid var(--linha); }
+.item-linha .item { border-bottom: 0; min-width: 0; }
+.item-add { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--grafite); background: var(--papel); color: var(--grafite);
+  font: 600 22px/1 var(--sans); cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0; }
+.item-add.tem { background: var(--grafite); color: var(--fundo); font-size: 18px; }
+.botao-lista { display: block; width: 100%; padding: 13px; border-radius: 12px; font: 700 15px var(--sans); cursor: pointer;
+  background: transparent; border: 1.5px solid var(--grafite); color: var(--grafite); }
+.botao-lista.tem { background: var(--fundo); border-color: var(--linha); color: var(--suave); }
+.minha-lista-resumo { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: var(--fundo);
+  border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; min-height: 52px; }
+.minha-lista-resumo p { margin: 0; font-size: 14px; color: var(--suave); }
+.minha-lista-resumo strong { font: 600 19px var(--serif); }
+.resumo-mais { display: inline-flex; width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--grafite); color: var(--grafite);
+  align-items: center; justify-content: center; font-weight: 700; line-height: 1; vertical-align: -5px; }
+.resumo-ver { flex: none; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 0; background: var(--grafite); color: var(--fundo);
+  font: 600 14px var(--sans); cursor: pointer; }
+.barra-lista.com-itens { background: var(--grafite); }
+.aviso-lista { position: fixed; left: 50%; bottom: calc(76px + env(safe-area-inset-bottom)); transform: translate(-50%, 12px); z-index: 20;
+  background: var(--grafite); color: var(--fundo); padding: 10px 16px; border-radius: 999px; font: 600 14px var(--sans);
+  opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; white-space: nowrap; }
+.aviso-lista.ve { opacity: 1; transform: translate(-50%, 0); }
+.minha-lista .ficha-corpo { padding-top: 22px; }
+.minha-lista h2 { margin-right: 44px; }
+.minha-lista h3 { font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--suave); margin: 18px 0 4px; }
+.ml-total { font-size: 16px; margin: 0 0 4px; }
+.ml-total strong { font: 600 26px var(--serif); }
+.ml-dica { color: var(--suave); font-size: 13.5px; margin: 0 0 6px; }
+.ml-item { display: grid; grid-template-columns: 56px minmax(0, 1fr) 44px; gap: 10px; align-items: start; padding: 10px 0; border-bottom: 1px solid var(--linha); }
+.ml-item img { width: 56px; height: 56px; object-fit: contain; background: #fff; border: 1px solid var(--linha); border-radius: 10px; }
+.ml-info { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.ml-info small { color: var(--suave); font-size: 13px; }
+.ml-info small strong { color: var(--texto); font-size: 14px; }
+.ml-comprar { display: block; text-align: center; min-height: 44px; margin-top: 6px; padding: 12px 14px; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; }
+.ml-comprar.shopee { background: var(--shopee); color: #fff; }
+.ml-comprar.ml { background: var(--ml); color: #2D3277; }
+.ml-tirar { width: 44px; height: 44px; border: 0; background: none; font-size: 24px; color: var(--suave); cursor: pointer; }
+.ml-acoes { display: flex; flex-direction: column; gap: 8px; margin: 18px 0 8px; }
+.ml-whats { display: block; text-align: center; padding: 12px; border-radius: 12px; background: transparent; color: #1F7A44; border: 1.5px solid #1F7A44; font-weight: 700; text-decoration: none; }
+.ml-limpar { padding: 11px; border-radius: 12px; border: 1px solid var(--linha); background: transparent; color: var(--suave); font: 600 14px var(--sans); cursor: pointer; }
+/* o total antigo do ambiente não pisca antes do JS trocar a caixa pela Minha lista */
+.lista .total { visibility: hidden; }
