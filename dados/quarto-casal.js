@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "quarto-casal",
  "titulo": "Quarto de casal · Apê Freijó",
  "descricao": "Quarto de casal do Apê Freijó, um apartamento de 2 quartos (45 m²): madeira clara, off-white e tons de caramelo, com cama queen, guarda-roupa com espelho e ar-condicionado. Toque nos pontos para ver cada produto.",
- "atualizado": "16/12/2026",
+ "atualizado": "17/12/2026",
  "tv": "Q19",
  "rotuloTotal": "Quarto completo",
  "vistas": [
@@ -650,7 +650,7 @@ window.AMBIENTE = {
    "titulo": "Base Box Baú Queen 158x198 B&G Courino Linho Bege com Pistão a Gás",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1336.14,
+   "preco": 1299.0,
    "precoOriginal": 1452.0,
    "nota": 4.6,
    "avaliacoes": null,
@@ -658,7 +658,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Pyi67i",
    "foto": "img/produtos/Q01.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q02",
@@ -674,7 +674,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2DVC1qg",
    "foto": "img/produtos/Q02.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q03",
@@ -682,14 +682,15 @@ window.AMBIENTE = {
    "titulo": "Cabeceira Cama Box Queen 160 cm Orgânica Tecido Bouclé",
    "categoria": "Móveis",
    "loja": "Shopee",
-   "preco": 163.4,
-   "precoOriginal": null,
+   "preco": 172.0,
+   "precoOriginal": 197.0,
    "nota": 5,
    "avaliacoes": 2600,
    "qtd": 1,
    "link": "https://s.shopee.com.br/3qPKW5BqXx",
    "foto": "img/produtos/Q03.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q04",
@@ -697,14 +698,15 @@ window.AMBIENTE = {
    "titulo": "KIT 2 Mesas De Cabeceira Roma Pés Palito Retrô 2 Gavetas",
    "categoria": "Móveis",
    "loja": "Shopee",
-   "preco": 256.41,
-   "precoOriginal": null,
+   "preco": 269.9,
+   "precoOriginal": 299.9,
    "nota": 4.9,
    "avaliacoes": 374,
    "qtd": 1,
    "link": "https://s.shopee.com.br/3LT3vADkYs",
    "foto": "img/produtos/Q04.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q05",
@@ -736,7 +738,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1WVUdcA",
    "foto": "img/produtos/Q06.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q07",
@@ -751,7 +753,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://s.shopee.com.br/3VmU7TD7Dv",
    "foto": "img/produtos/Q07.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q08",
@@ -767,7 +770,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1pis6yy",
    "foto": "img/produtos/Q08.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q09",
@@ -775,7 +778,7 @@ window.AMBIENTE = {
    "titulo": "Kit 2 Travesseiros Antiestresse Carbono 50x70cm Camesa",
    "categoria": "Roupa de cama",
    "loja": "Mercado Livre",
-   "preco": 112.47,
+   "preco": 112.66,
    "precoOriginal": 189.0,
    "nota": 4.7,
    "avaliacoes": 565,
@@ -783,7 +786,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1zpQWtP",
    "foto": "img/produtos/Q09.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q10",
@@ -791,15 +794,15 @@ window.AMBIENTE = {
    "titulo": "Kit 3 Capas de Almofadas Linho e Couro Sintético Bege e Marrom",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 125.0,
-   "precoOriginal": 143.0,
+   "preco": 123.0,
+   "precoOriginal": 169.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2Jm7pRA",
    "foto": "img/produtos/Q10.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q11",
@@ -807,7 +810,7 @@ window.AMBIENTE = {
    "titulo": "Tapete 100% Algodão 1,40x2,00 Sala Quarto Escritório Grosso",
    "categoria": "Decoração",
    "loja": "Shopee",
-   "preco": 98.3,
+   "preco": 98.5,
    "precoOriginal": 169.9,
    "nota": 4.9,
    "avaliacoes": 3200,
@@ -815,7 +818,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/3B9dirENtt",
    "foto": "img/produtos/Q11.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q12",
@@ -823,7 +826,7 @@ window.AMBIENTE = {
    "titulo": "Guarda Roupa Casal Fusion C/ Esp. 100% Mdf Bom Pastor Naturale/off",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1364.09,
+   "preco": 1379.08,
    "precoOriginal": 1899.0,
    "nota": 4.8,
    "avaliacoes": null,
@@ -831,7 +834,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2xefXSG",
    "foto": "img/produtos/Q12.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q13",
@@ -847,7 +850,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2TnN2D9",
    "foto": "img/produtos/Q13.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q14",
@@ -863,7 +866,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2LcsrEE",
    "foto": "img/produtos/Q14.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q16",
@@ -879,7 +882,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1d4Pxcz",
    "foto": "img/produtos/Q16.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q17",
@@ -895,7 +898,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1xytbvv",
    "foto": "img/produtos/Q17.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q18",
@@ -911,7 +914,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/11598uzQEX",
    "foto": "img/produtos/Q18.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q19",
@@ -927,7 +930,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/qliwc03ZW",
    "foto": "img/produtos/Q19.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q20",
@@ -943,7 +946,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/24AEaZt",
    "foto": "img/produtos/Q20.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q21",
@@ -959,7 +962,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1ZEWFXS",
    "foto": "img/produtos/Q21.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q22",
@@ -975,7 +978,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/gSIkJ0guV",
    "foto": "img/produtos/Q22.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q23",
@@ -991,7 +994,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/1qeG8RwFXk",
    "foto": "img/produtos/Q23.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "Q24",
@@ -1007,7 +1010,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Tg6N4o",
    "foto": "img/produtos/Q24.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   }
  ]
 };

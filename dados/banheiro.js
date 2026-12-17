@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "banheiro",
  "titulo": "Banheiro · Apê Freijó",
  "descricao": "Banheiro do Apê Freijó (2,08 × 1,34 m): box de correr de parede a parede, metais pretos, madeira freijó e toalhas em greige e taupe. Toque nos pontos para ver cada produto.",
- "atualizado": "16/12/2026",
+ "atualizado": "17/12/2026",
  "tv": "B05",
  "rotuloTotal": "Banheiro completo",
  "vistas": [
@@ -516,7 +516,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2qvduXj",
    "foto": "img/produtos/B01.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "B02",
@@ -532,7 +532,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2cLKZD4",
    "foto": "img/produtos/B02.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "B03",
@@ -548,7 +548,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/27XVM1h",
    "foto": "img/produtos/B03.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "B04",
@@ -564,7 +564,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/293Sezn",
    "foto": "img/produtos/B04.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "B05",
@@ -572,15 +572,15 @@ window.AMBIENTE = {
    "titulo": "Chuveiro Eletrônico Lorenzetti Acqua Duo Ultra Preto Fosco 7800w 220v 7.8 Kw",
    "categoria": "Box e chuveiro",
    "loja": "Mercado Livre",
-   "preco": 634.71,
-   "precoOriginal": 689.0,
+   "preco": 638.09,
+   "precoOriginal": 1329.0,
    "nota": 4.8,
    "avaliacoes": 45218,
    "qtd": 1,
    "link": "https://meli.la/1avMGNd",
    "foto": "img/produtos/B05.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "B06",
@@ -588,15 +588,15 @@ window.AMBIENTE = {
    "titulo": "Suporte De Canto Para Banheiro Preto Em Aço Inoxidável Lumai",
    "categoria": "Box e chuveiro",
    "loja": "Mercado Livre",
-   "preco": 75.91,
-   "precoOriginal": null,
+   "preco": 74.6,
+   "precoOriginal": 109.0,
    "nota": 4.9,
    "avaliacoes": 3471,
    "qtd": 1,
    "link": "https://meli.la/1gWzMd9",
    "foto": "img/produtos/B06.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "B07",
@@ -612,7 +612,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2L98xqX",
    "foto": "img/produtos/B07.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "B08",
@@ -628,7 +628,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Doh7qt",
    "foto": "img/produtos/B08.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "B09",
@@ -643,7 +643,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://s.shopee.com.br/907SCZOihJ",
    "foto": "img/produtos/B09.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "17/12/2026"
   },
   {
    "id": "B10",
@@ -659,7 +660,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2wetjXS",
    "foto": "img/produtos/B10.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "B11",
@@ -691,7 +692,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1ySRWfW",
    "foto": "img/produtos/B12.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "B13",
@@ -707,7 +708,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2b2H1hf",
    "foto": "img/produtos/B13.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "B14",
@@ -722,7 +723,8 @@ window.AMBIENTE = {
    "qtd": 1,
    "link": "https://s.shopee.com.br/8po20GPM2I",
    "foto": "img/produtos/B14.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "17/12/2026"
   },
   {
    "id": "B15",
@@ -730,14 +732,15 @@ window.AMBIENTE = {
    "titulo": "Bonsai Artificial Plástico Realista Natural Pinho Bonsai para Decorações",
    "categoria": "Decoração",
    "loja": "Shopee",
-   "preco": 18.99,
-   "precoOriginal": 99.9,
+   "preco": 17.98,
+   "precoOriginal": 49.99,
    "nota": 4.8,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://s.shopee.com.br/8fUbnxPzNH",
    "foto": "img/produtos/B15.webp",
-   "modelo3d": null
+   "modelo3d": null,
+   "conferido": "17/12/2026"
   },
   {
    "id": "B16",
@@ -753,7 +756,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2gtWYMU",
    "foto": "img/produtos/B16.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "B17",
@@ -769,7 +772,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1DNTuV2",
    "foto": "img/produtos/B17.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   }
  ]
 };

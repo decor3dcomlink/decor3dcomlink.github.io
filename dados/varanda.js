@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "varanda",
  "titulo": "Varanda · Apê Freijó",
  "descricao": "Varanda do Apê Freijó (3,6 × 1 m): deck de madeira, mesinha bistrô para dois, plantas e varal de luzes. Toque nos pontos para ver cada produto.",
- "atualizado": "16/12/2026",
+ "atualizado": "17/12/2026",
  "tv": "V01",
  "rotuloTotal": "Varanda completa",
  "vistas": [
@@ -337,7 +337,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2p723iP",
    "foto": "img/produtos/V01.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "V02",
@@ -353,7 +353,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2hF5hcd",
    "foto": "img/produtos/V02.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "V03",
@@ -369,7 +369,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/11L1KRE",
    "foto": "img/produtos/V03.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "V04",
@@ -385,7 +385,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2JRPJ51",
    "foto": "img/produtos/V04.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "V05",
@@ -401,7 +401,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1xvpjLu",
    "foto": "img/produtos/V05.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "V06",
@@ -417,7 +417,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2y2T31j",
    "foto": "img/produtos/V06.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "V07",
@@ -433,7 +433,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1FhZXm9",
    "foto": "img/produtos/V07.webp",
    "modelo3d": null,
-   "conferido": "15/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "V08",
@@ -449,7 +449,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2REXKJp",
    "foto": "img/produtos/V08.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "V09",
@@ -465,7 +465,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1E2HWQi",
    "foto": "img/produtos/V09.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "V10",
@@ -481,7 +481,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/22GvUwR",
    "foto": "img/produtos/V10.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   }
  ],
  "vizinhos": [
@@ -502,7 +502,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "L02",
@@ -510,7 +510,7 @@ window.AMBIENTE = {
    "titulo": "Kit 3 Capas de Almofada Linho e Couro Caramelo 45x45cm 30x50cm",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 127.92,
+   "preco": 120.0,
    "precoOriginal": 159.0,
    "nota": 4.9,
    "avaliacoes": null,
@@ -521,7 +521,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "L05",
@@ -529,8 +529,8 @@ window.AMBIENTE = {
    "titulo": "Tapete Grosso 1,40x2,00m com Toque Macio e Confortável",
    "categoria": "Decoração",
    "loja": "Shopee",
-   "preco": 93.39,
-   "precoOriginal": null,
+   "preco": 98.5,
+   "precoOriginal": 169.9,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
@@ -539,7 +539,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "17/12/2026"
   },
   {
    "id": "L06",
@@ -547,8 +548,8 @@ window.AMBIENTE = {
    "titulo": "Rack Suspenso Pequeno Quarto Painel Parede Sala Tv Estante Cor Freijó Com Off White",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 329.0,
-   "precoOriginal": null,
+   "preco": 313.25,
+   "precoOriginal": 389.0,
    "nota": 4.7,
    "avaliacoes": null,
    "qtd": 1,
@@ -558,7 +559,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "L07",
@@ -566,7 +567,7 @@ window.AMBIENTE = {
    "titulo": "Smart TV 4K 43\" LG NANO UHD AI NU850 2026 - 43NU850BPSA",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2013.94,
+   "preco": 2013.99,
    "precoOriginal": 2549.0,
    "nota": 4.9,
    "avaliacoes": null,
@@ -577,7 +578,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "L09",
@@ -596,7 +597,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "L12",
@@ -633,7 +634,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "L15",
@@ -652,7 +653,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "L21",
@@ -679,8 +680,8 @@ window.AMBIENTE = {
    "titulo": "Geladeira Consul Frost Free 377 Litros Duplex Inox CRM44MK",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 3393.25,
-   "precoOriginal": null,
+   "preco": 2499.0,
+   "precoOriginal": 2999.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
@@ -690,7 +691,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   },
   {
    "id": "K17",
@@ -698,8 +699,8 @@ window.AMBIENTE = {
    "titulo": "Cesto de Roupa Bambu Retangular de 72L com Tampa e Forro de Linho",
    "categoria": "Utilidades",
    "loja": "Mercado Livre",
-   "preco": 77.76,
-   "precoOriginal": null,
+   "preco": 57.99,
+   "precoOriginal": 77.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
@@ -709,7 +710,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "16/12/2026"
+   "conferido": "17/12/2026"
   }
  ]
 };
