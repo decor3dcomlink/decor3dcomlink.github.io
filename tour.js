@@ -63,7 +63,10 @@ export function criarTour({ canvas, camadaPontos, camadaSetas, tour, produtos, a
     const anterior = atual;
     const velho = cubo;
     // direção de chegada: continua olhando para onde estava andando
-    const chegada = anterior ? Math.atan2(ponto.pos[1] - anterior.pos[1], ponto.pos[0] - anterior.pos[0]) : null;
+    let chegada = anterior ? Math.atan2(ponto.pos[1] - anterior.pos[1], ponto.pos[0] - anterior.pos[0]) : null;
+    // voltando "de costas" (mais de 90° da vista principal do ponto) a câmera ficaria olhando para a parede
+    // logo atrás do ponto (tela toda de uma cor): nesse caso chega olhando para a vista principal
+    if (chegada != null && ponto.olhar != null && Math.cos(chegada - ponto.olhar) < 0) chegada = null;
     atual = ponto;
     aoMudarPonto?.(ponto.id);
     montarSetas();
