@@ -224,9 +224,16 @@ h1 { font: 600 28px/1.15 var(--serif); margin: 14px 0 8px; letter-spacing: -.01e
 .topo-voltar { text-decoration: none; }
 .topo-voltar:hover { color: var(--texto); }
 .inicio { max-width: 1100px; margin: 0 auto; padding: 8px 20px 40px; }
-.inicio-hero { padding: 28px 0 8px; max-width: 680px; }
-.inicio-hero h1 { font: 600 clamp(26px, 4vw, 38px)/1.15 var(--serif); margin: 0 0 10px; }
-.inicio-hero p { color: var(--suave); margin: 0; }
+.inicio-hero { padding: 14px 0 4px; max-width: 680px; }
+.inicio-hero h1 { font: 600 clamp(24px, 4vw, 38px)/1.15 var(--serif); margin: 0 0 6px; }
+.inicio-hero p { color: var(--suave); margin: 0; font-size: 15px; }
+/* home: faixa de miniaturas na 1ª tela (UX 16/12) */
+.vitrine { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 20px; margin: 14px -20px 0; padding: 0 20px 6px;
+  scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.vitrine::-webkit-scrollbar { display: none; }
+.vitrine a { flex: 0 0 140px; scroll-snap-align: start; color: var(--texto); text-decoration: none; font-weight: 600; font-size: 14px; }
+.vitrine img { display: block; width: 140px; height: 140px; object-fit: cover; border-radius: var(--raio); background: var(--linha);
+  border: 1px solid var(--linha); margin-bottom: 6px; }
 .grupo { margin-top: 32px; }
 .grupo h2 { font: 600 22px var(--serif); margin: 0 0 4px; }
 .grupo-texto { color: var(--suave); margin: 0 0 14px; font-size: 15px; }
@@ -238,7 +245,8 @@ a.projeto:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(46, 4
 .projeto-corpo { padding: 12px 14px 14px; }
 .projeto-corpo h3 { font: 600 18px var(--serif); margin: 0 0 4px; }
 .projeto-info { color: var(--suave); font-size: 14px; margin: 0 0 8px; }
-.projeto-ver { color: var(--terracota); font-weight: 600; font-size: 14px; }
+.projeto-ver { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 999px;
+  background: var(--grafite); color: var(--fundo); font-weight: 600; font-size: 15px; }
 .projeto-selo { position: absolute; top: 10px; left: 10px; background: var(--terracota); color: #fff; font-size: 12px; font-weight: 600;
   padding: 3px 9px; border-radius: 999px; }
 .em-breve { opacity: .6; }
