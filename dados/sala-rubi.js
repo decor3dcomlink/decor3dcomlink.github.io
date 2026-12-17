@@ -1996,4 +1996,4 @@ window.AMBIENTE = {
   }
  ]
 };
-window.AMBIENTE.versao = "202612170439";
+window.AMBIENTE.versao = "202612171710";
