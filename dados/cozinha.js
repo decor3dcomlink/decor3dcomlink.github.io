@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "cozinha",
  "titulo": "Cozinha · Apê Freijó",
  "descricao": "Cozinha em linha e área de serviço do Apê Freijó: armários freijó, eletros inox, utensílios pretos com madeira, balcão de pedra com air fryer e cantinho do vinho, e lavadora com prateleiras em cima. A pedra do balcão é feita na marmoraria (fora do total). Toque nos pontos para ver cada produto.",
- "atualizado": "17/12/2026",
+ "atualizado": "18/12/2026",
  "tv": "K01",
  "rotuloTotal": "Cozinha completa",
  "vistas": [
@@ -807,7 +807,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1wLKwKw",
    "foto": "img/produtos/K01.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K02",
@@ -823,7 +823,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2iHJh3V",
    "foto": "img/produtos/K02.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K03",
@@ -839,7 +839,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2QbcdKg",
    "foto": "img/produtos/K03.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K04",
@@ -855,7 +855,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2VFP1Kn",
    "foto": "img/produtos/K04.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K05",
@@ -871,7 +871,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2ctp3sD",
    "foto": "img/produtos/K05.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K06",
@@ -903,7 +903,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1xvpjLu",
    "foto": "img/produtos/K07.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K08",
@@ -919,7 +919,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Y4q6B2",
    "foto": "img/produtos/K08.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K09",
@@ -950,7 +950,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1Czd9hy",
    "foto": "img/produtos/K10.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K11",
@@ -958,7 +958,7 @@ window.AMBIENTE = {
    "titulo": "Lixeira Tramontina Loop de 12 litros em aço inoxidável com acabamento polido e balde interno",
    "categoria": "Utilidades",
    "loja": "Mercado Livre",
-   "preco": 162.0,
+   "preco": 169.7,
    "precoOriginal": null,
    "nota": 4.9,
    "avaliacoes": null,
@@ -966,7 +966,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1VzGq6a",
    "foto": "img/produtos/K11.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K12",
@@ -974,7 +974,7 @@ window.AMBIENTE = {
    "titulo": "Purificador de Água Natural Compacto Consul com Filtragem Classe A Branco CPC31ABONA",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 299.0,
+   "preco": 346.32,
    "precoOriginal": null,
    "nota": 4.8,
    "avaliacoes": null,
@@ -982,7 +982,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2h4q3LT",
    "foto": "img/produtos/K12.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K13",
@@ -998,7 +998,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1kPvKVt",
    "foto": "img/produtos/K13.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K14",
@@ -1014,7 +1014,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2BFRA6E",
    "foto": "img/produtos/K14.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K15",
@@ -1030,7 +1030,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1vo8rsJ",
    "foto": "img/produtos/K15.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K16",
@@ -1046,7 +1046,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2iLXzoA",
    "foto": "img/produtos/K16.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K17",
@@ -1062,7 +1062,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2frq2Jy",
    "foto": "img/produtos/K17.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K18",
@@ -1078,7 +1078,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1Gmy5qm",
    "foto": "img/produtos/K18.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K19",
@@ -1086,15 +1086,15 @@ window.AMBIENTE = {
    "titulo": "Balcao De Pia Cozinha 120 Cm Armario Sem Tampo Copa Cor Freijo/baunilha",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 379.99,
-   "precoOriginal": 573.0,
+   "preco": 389.99,
+   "precoOriginal": 625.0,
    "nota": 4.8,
    "avaliacoes": 68,
    "qtd": 1,
    "link": "https://meli.la/1KZZqKP",
    "foto": "img/produtos/K19.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K20",
@@ -1110,7 +1110,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/17epjd6",
    "foto": "img/produtos/K20.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K21",
@@ -1126,7 +1126,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1DNTuV2",
    "foto": "img/produtos/K21.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K22",
@@ -1134,15 +1134,15 @@ window.AMBIENTE = {
    "titulo": "Balcao De Pia Cozinha 120 Cm Armario Sem Tampo Copa Cor Freijo/baunilha",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 379.99,
-   "precoOriginal": 573.0,
+   "preco": 389.99,
+   "precoOriginal": 625.0,
    "nota": 4.8,
    "avaliacoes": 68,
    "qtd": 1,
    "link": "https://meli.la/1KZZqKP",
    "foto": "img/produtos/K22.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K23",
@@ -1158,7 +1158,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Fojzxf",
    "foto": "img/produtos/K23.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K24",
@@ -1174,7 +1174,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2oxyUdb",
    "foto": "img/produtos/K24.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "K25",
@@ -1190,7 +1190,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/14Kt6B5",
    "foto": "img/produtos/K25.webp",
    "modelo3d": null,
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   }
  ],
  "vizinhos": [
@@ -1211,7 +1211,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "L03",
@@ -1237,7 +1237,7 @@ window.AMBIENTE = {
    "titulo": "Tapete Grosso 1,40x2,00m com Toque Macio e Confortável",
    "categoria": "Decoração",
    "loja": "Shopee",
-   "preco": 98.5,
+   "preco": 119.0,
    "precoOriginal": 169.9,
    "nota": 4.9,
    "avaliacoes": null,
@@ -1248,7 +1248,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "L08",
@@ -1267,7 +1267,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "L09",
@@ -1286,7 +1286,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "L10",
@@ -1305,7 +1305,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "L11",
@@ -1324,7 +1324,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "L12",
@@ -1361,7 +1361,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "L15",
@@ -1380,7 +1380,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "L16",
@@ -1399,7 +1399,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "L20",
@@ -1418,7 +1418,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "L21",
@@ -1437,7 +1437,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "15/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "L22",
@@ -1456,7 +1456,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "L24",
@@ -1475,7 +1475,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "16/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "V01",
@@ -1494,7 +1494,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "V03",
@@ -1513,7 +1513,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "V04",
@@ -1532,7 +1532,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   },
   {
    "id": "V10",
@@ -1551,7 +1551,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "17/12/2026"
+   "conferido": "18/12/2026"
   }
  ]
 };
