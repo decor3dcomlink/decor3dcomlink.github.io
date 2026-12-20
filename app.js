@@ -486,6 +486,20 @@ document.addEventListener("click", (e) => {
   if (a) ga("ir_outro_comodo", { de: A.id, para: a.getAttribute("href"), local: a.id === "ficha-outro" ? "ficha" : a.closest(".proximo") ? "fim_da_pagina" : "topo" });
 });
 
+// ---------- canal de achadinhos no WhatsApp (fim da lista, antes do rodapé) ----------
+const CANAL = "https://whatsapp.com/channel/0029VbDwyVhDZ4LhzBpaMZ3F";
+(() => {
+  const ref = document.querySelector("#lista footer.aviso, footer.aviso");
+  if (!ref || document.querySelector(".canal")) return;
+  const b = document.createElement("aside");
+  b.className = "canal";
+  b.setAttribute("aria-label", "Canal de achadinhos no WhatsApp");
+  b.innerHTML = '<p><strong>Quer mais achadinhos assim?</strong> Siga nosso canal no WhatsApp: peças escolhidas com preço e link. Ninguém vê seu número.</p>'
+    + '<a class="canal-botao" href="' + CANAL + '" target="_blank" rel="noopener" aria-label="Seguir no WhatsApp (abre o WhatsApp)">Seguir no WhatsApp</a>';
+  ref.parentNode.insertBefore(b, ref);
+  b.querySelector("a").addEventListener("click", () => { ga("clique_canal", { local: "fim_da_pagina" }); try { window.fbq?.("trackCustom", "SeguirCanal"); } catch {} });
+})();
+
 // ---------- Analytics: clique no botão da loja (link de afiliado) ----------
 $("ficha-link").addEventListener("click", () => {
   if (!atual) return;

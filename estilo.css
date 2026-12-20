@@ -440,3 +440,12 @@ body.tela-cheia { overflow: hidden; }
 .ponto.fixo .rotulo { opacity: 1; font-weight: 600; font-size: 13.5px; padding: 5px 10px; pointer-events: auto; cursor: pointer; }   /* o nome também abre a ficha */
 .ponto.rotulo-esq .rotulo { left: 0; transform: none; }
 .ponto.rotulo-dir .rotulo { left: auto; right: 0; transform: none; }
+
+/* canal de achadinhos no WhatsApp */
+.canal { margin-top: 28px; padding: 16px; background: var(--papel); border: 1px solid var(--linha); border-radius: 12px; }
+.canal p { margin: 0 0 12px; font-size: 16px; line-height: 1.45; }
+.canal-botao { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 18px; border-radius: 10px;
+  background: #1A7F44; color: #fff; font-weight: 600; text-decoration: none; }
+.canal-botao:hover { background: #146536; }
+.canal-botao:focus-visible { outline: 3px solid var(--grafite); outline-offset: 2px; }
+@media (min-width: 900px) { .canal-botao { display: inline-flex; } }
