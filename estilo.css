@@ -449,3 +449,12 @@ body.tela-cheia { overflow: hidden; }
 .canal-botao:hover { background: #146536; }
 .canal-botao:focus-visible { outline: 3px solid var(--grafite); outline-offset: 2px; }
 @media (min-width: 900px) { .canal-botao { display: inline-flex; } }
+
+/* canal no topo (pílula) */
+.topo-canal { display: inline-flex; align-items: center; gap: 6px; align-self: center; min-height: 40px; padding: 0 12px;
+  border: 1px solid #1A7F44; border-radius: 999px; color: #1A7F44; background: #fff; font-size: 14px; font-weight: 600;
+  text-decoration: none; white-space: nowrap; }
+.topo-canal:hover { background: #1A7F44; color: #fff; }
+.topo-canal:focus-visible { outline: 3px solid var(--grafite); outline-offset: 2px; }
+@media (max-width: 640px) { .topo-canal-extra { display: none; } .topo-canal { min-height: 44px; } }
+@media (max-width: 380px) { .topo-canal { padding: 0 10px; gap: 4px; } }
