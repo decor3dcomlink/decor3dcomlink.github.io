@@ -82,17 +82,25 @@ function mostrarVista(id) {
   img.alt = `${A.titulo} — ${v.rotulo.toLowerCase()}`;
   pontos.innerHTML = "";
   // vista com poucos pixels no celular (foto ampla): usa os pontos afastados para o dedo, se a página tiver
-  const lista = v.pontosCelular && innerWidth < 900 ? v.pontosCelular : v.pontos;
+  const celular = v.pontosCelular && innerWidth < 900;
+  let lista = celular ? v.pontosCelular : v.pontos;
+  // (20/12) foto ampla no celular: só as peças que a página escolheu (data-celular), para os pontos não se atropelarem
+  const soEstas = pontos.dataset.celular?.split(",");
+  if (celular && soEstas) lista = Object.fromEntries(Object.entries(lista).filter(([pid]) => soEstas.includes(pid)));
+  // (20/12) peças com nome curto e preço já à vista (data-destaques="ID:nome,ID:nome")
+  const fixos = Object.fromEntries((pontos.dataset.destaques || "").split(",").filter(Boolean).map((t) => t.split(":")));
   for (const [pid, [x, y]] of Object.entries(lista)) {
     const p = porId[pid];
     if (!p) continue;
     const b = document.createElement("button");
     b.className = "ponto";
+    // rótulo fixo: perto da borda alinha para dentro
+    if (fixos[pid]) b.classList.add("fixo", ...(x < 0.2 ? ["rotulo-esq"] : x > 0.8 ? ["rotulo-dir"] : []));
     b.dataset.id = pid;
     b.style.left = x * 100 + "%";
     b.style.top = y * 100 + "%";
-    b.setAttribute("aria-label", `${p.nome}, ${p.precoTexto}`);
-    b.innerHTML = `<span class="rotulo">${p.nome}</span>`;
+    b.setAttribute("aria-label", fixos[pid] ? `${fixos[pid]} · ${p.precoTexto} — ${p.nome}` : `${p.nome}, ${p.precoTexto}`);
+    b.innerHTML = `<span class="rotulo">${fixos[pid] ? `${fixos[pid]} · ${p.precoTexto.replace(/,00$/, "")}` : p.nome}</span>`;
     b.addEventListener("click", () => abrir(pid));
     pontos.appendChild(b);
   }
@@ -448,16 +456,23 @@ document.getElementById("ver-produtos")?.addEventListener("click", () => {
   document.getElementById("lista")?.scrollIntoView({ behavior: "smooth", block: "start" });
 });
 
+// ---------- tempo na página (20/12) ----------
+// o GA4 perde o tempo de quem fecha o navegador do Instagram; estes eventos marcam quem ficou 10 s e 30 s com a página aberta
+for (const s of [10, 30]) setTimeout(() => { if (document.visibilityState === "visible") ga(`ficou_${s}s`); }, s * 1000);
+
 // ---------- lista à vista: some a barra fixa e conta "ver_lista" uma vez ----------
 let listaVisivel = false;
 // com itens na Minha lista a barra fica sempre à vista (é o caminho para o total)
 function atualizarBarra() { barra?.classList.toggle("some", (listaVisivel && !minhaLista.length) || ficha.open || !!dlgLista?.open); }
 if ($("lista") && "IntersectionObserver" in window) {
-  let contou = false;
+  // (20/12) ver_lista só conta depois que a pessoa rolar (com a foto mais alta, a lista já pode nascer à vista)
+  let contou = false, rolou = false;
+  const contarLista = () => { if (listaVisivel && rolou && !contou) { contou = true; ga("ver_lista"); } };
+  addEventListener("scroll", () => { rolou = true; contarLista(); }, { passive: true });
   new IntersectionObserver((e) => {
     listaVisivel = e[0].isIntersecting;
     atualizarBarra();
-    if (listaVisivel && !contou) { contou = true; ga("ver_lista"); }
+    contarLista();
   }, { rootMargin: "0px 0px -40% 0px" }).observe($("lista"));
 }
 barra?.addEventListener("click", (e) => {

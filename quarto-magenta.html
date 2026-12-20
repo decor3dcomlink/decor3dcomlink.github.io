@@ -32,7 +32,7 @@
 <link rel="preload" as="image" href="img/quarto-magenta-d-1080.webp" imagesrcset="img/quarto-magenta-d-1080.webp 1080w, img/quarto-magenta-d-1920.webp 1920w" imagesizes="(min-width: 900px) 60vw, 100vw" fetchpriority="high">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="icon" href="img/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="stylesheet" href="estilo.css?v=202612162343">
+<link rel="stylesheet" href="estilo.css?v=202612201900">
 <!-- Meta Pixel Code; respeita o mesmo ?eu=1 do Analytics -->
 <script>
 (function(){try{if(localStorage.getItem("semAnalytics"))return}catch(x){}
@@ -61,7 +61,7 @@ src="https://www.facebook.com/tr?id=1566156908951519&ev=PageView&noscript=1"
 </header>
 
 <main class="layout">
-  <section class="palco" aria-label="Imagem do quarto">
+  <section class="palco palco-guia" aria-label="Imagem do quarto">
     <div class="modos" id="modos" role="group" aria-label="Como ver o quarto" hidden>
       <button type="button" id="modo-foto" aria-pressed="true"><span class="modo-icone" aria-hidden="true">&#9635;</span>Foto ampla</button>
       <button type="button" id="modo-tour" aria-pressed="false"><span class="modo-icone" aria-hidden="true">&#8634;</span>Entrar no quarto 360°</button>
@@ -79,14 +79,14 @@ src="https://www.facebook.com/tr?id=1566156908951519&ev=PageView&noscript=1"
     <div class="cena" id="cena">
       <canvas class="tour" id="tour" role="img" aria-label="Tour 360° do cômodo: arraste para olhar em volta e toque nos pontos dourados" hidden></canvas>
       <img id="cena-img" alt="" decoding="async">
-      <div class="pontos" id="pontos"></div>
+      <div class="pontos" id="pontos" data-destaques="M20:PS5,M31:Neon,M01:Cama,M49:Quadro GTA" data-celular="M01,M03,M15,M17,M18,M20,M27,M31,M32,M36C,M44,M49"></div>
       <div class="zoom" id="zoom" hidden>
         <button type="button" id="zoom-mais" aria-label="Aproximar">+</button>
         <button type="button" id="zoom-menos" aria-label="Afastar">&minus;</button>
       </div>
       <div class="dica-arraste" id="dica-arraste" hidden><span aria-hidden="true">&#8596;</span> Arraste para olhar · pinça ou roda para aproximar</div>
     </div>
-    <p class="dica" id="dica">Toque nos pontos <span class="dica-ponto" aria-hidden="true"></span> para ver cada produto</p>
+    <p class="dica" id="dica">Toque no ponto <span class="dica-ponto" aria-hidden="true"></span> e veja o preço e o link</p>
   </section>
 
   <section class="lista" id="lista" aria-labelledby="titulo">
@@ -139,6 +139,6 @@ src="https://www.facebook.com/tr?id=1566156908951519&ev=PageView&noscript=1"
 
 <script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
 <script src="dados/quarto-magenta.js?v=202612152240"></script>
-<script type="module" src="app.js?v=202612162343"></script>
+<script type="module" src="app.js?v=202612201900"></script>
 </body>
 </html>

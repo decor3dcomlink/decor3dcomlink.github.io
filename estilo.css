@@ -423,3 +423,20 @@ body.tela-cheia { overflow: hidden; }
 .ml-limpar { padding: 11px; border-radius: 12px; border: 1px solid var(--linha); background: transparent; color: var(--suave); font: 600 14px var(--sans); cursor: pointer; }
 /* o total antigo do ambiente não pisca antes do JS trocar a caixa pela Minha lista */
 .lista .total { visibility: hidden; }
+
+/* (20/12, UX do tráfego pago) página com frase-guia (.palco-guia, Quarto Magenta): no celular a frase vem antes da foto,
+   e os botões de vista/pontos vão para baixo dela; a foto sobe ~100 px. No 360° em tela cheia nada muda. */
+@media (max-width: 899px) {
+  .palco-guia:not(.tela-cheia) { display: flex; flex-direction: column; }
+  .palco-guia:not(.tela-cheia) .modos { order: 0; }
+  .palco-guia:not(.tela-cheia) .dica { order: 1; margin: 0 0 8px; font-size: 16px; font-weight: 600; color: var(--texto); }
+  .palco-guia:not(.tela-cheia) .cena { order: 2; }
+  .palco-guia:not(.tela-cheia) .controles { order: 3; margin: 10px 0 0; }
+  /* vista em pé: a 1ª linha de botões (Mais vistas) fica acima da barra fixa */
+  .palco-guia .cena:not(.modo-tour) img:not(.deitada) { max-height: calc(100svh - 300px); }
+}
+/* peças com nome e preço já à vista (data-destaques), sem precisar tocar */
+.ponto.fixo { z-index: 1; }
+.ponto.fixo .rotulo { opacity: 1; font-weight: 600; font-size: 13.5px; padding: 5px 10px; pointer-events: auto; cursor: pointer; }   /* o nome também abre a ficha */
+.ponto.rotulo-esq .rotulo { left: 0; transform: none; }
+.ponto.rotulo-dir .rotulo { left: auto; right: 0; transform: none; }
