@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "quarto-solteiro",
  "titulo": "Quarto de solteiro · Apê Freijó",
  "descricao": "Segundo quarto do Apê Freijó (2,25 × 3,09 m): cama de solteiro que vira sofá, escrivaninha embaixo da janela, guarda-roupa ripado e toques de verde-sálvia. Toque nos pontos para ver cada produto.",
- "atualizado": "18/12/2026",
+ "atualizado": "21/12/2026",
  "tv": "T20",
  "rotuloTotal": "Quarto completo",
  "vistas": [
@@ -573,7 +573,7 @@ window.AMBIENTE = {
    "titulo": "Cama Box Baú Solteiro 88x188 Reforçado Toque De Classe Bege",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 729.05,
+   "preco": 759.05,
    "precoOriginal": 799.0,
    "nota": 4.4,
    "avaliacoes": null,
@@ -581,7 +581,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/25PMc9n",
    "foto": "img/produtos/T01.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T02",
@@ -597,7 +597,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1JW3PRE",
    "foto": "img/produtos/T02.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T03",
@@ -613,7 +613,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/9V3i2Zs6zZ",
    "foto": "img/produtos/T03.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T04",
@@ -629,7 +629,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1JvYtWw",
    "foto": "img/produtos/T04.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T05",
@@ -645,7 +645,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/9fN8EsrTec",
    "foto": "img/produtos/T05.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T06",
@@ -661,7 +661,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2zSjgTi",
    "foto": "img/produtos/T06.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T07",
@@ -692,7 +692,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/9pgYRBqqJf",
    "foto": "img/produtos/T08.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T09",
@@ -708,7 +708,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/70MSN3RI9p",
    "foto": "img/produtos/T09.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T10",
@@ -724,7 +724,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/9zzydUqCyi",
    "foto": "img/produtos/T10.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T11",
@@ -756,7 +756,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/4qHsUAIy1J",
    "foto": "img/produtos/T12.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T13",
@@ -772,7 +772,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2TnN2D9",
    "foto": "img/produtos/T13.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T14",
@@ -788,7 +788,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/AAJOpnpZdl",
    "foto": "img/produtos/T14.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T15",
@@ -804,7 +804,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/197pmCZ",
    "foto": "img/produtos/T15.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T16",
@@ -820,7 +820,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/2gDNu2ZJrw",
    "foto": "img/produtos/T16.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T17",
@@ -836,7 +836,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/2qWo6LYgWz",
    "foto": "img/produtos/T17.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T18",
@@ -852,7 +852,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/29gNGuD",
    "foto": "img/produtos/T18.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T19",
@@ -868,7 +868,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2aC3eZX",
    "foto": "img/produtos/T19.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "T20",
@@ -884,7 +884,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Tg6N4o",
    "foto": "img/produtos/T20.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   }
  ]
 };

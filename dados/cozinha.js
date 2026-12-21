@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "cozinha",
  "titulo": "Cozinha · Apê Freijó",
  "descricao": "Cozinha em linha e área de serviço do Apê Freijó: armários freijó, eletros inox, utensílios pretos com madeira, balcão de pedra com air fryer e cantinho do vinho, e lavadora com prateleiras em cima. A pedra do balcão é feita na marmoraria (fora do total). Toque nos pontos para ver cada produto.",
- "atualizado": "18/12/2026",
+ "atualizado": "21/12/2026",
  "tv": "K01",
  "rotuloTotal": "Cozinha completa",
  "vistas": [
@@ -815,7 +815,7 @@ window.AMBIENTE = {
    "titulo": "Fogão Consul 4 Bocas Inox Mesa de Vidro CFO4VAR",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 1473.53,
+   "preco": 1505.56,
    "precoOriginal": 1601.0,
    "nota": 4.8,
    "avaliacoes": null,
@@ -823,7 +823,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2iHJh3V",
    "foto": "img/produtos/K02.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K03",
@@ -839,7 +839,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2QbcdKg",
    "foto": "img/produtos/K03.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K04",
@@ -855,7 +855,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2VFP1Kn",
    "foto": "img/produtos/K04.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K05",
@@ -871,7 +871,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2ctp3sD",
    "foto": "img/produtos/K05.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K06",
@@ -879,7 +879,7 @@ window.AMBIENTE = {
    "titulo": "Máquina De Lavar Branca Consul 12kg Com Dosagem Econômica E Cor Branco 110v",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 1539.0,
+   "preco": 1524.73,
    "precoOriginal": 1710.0,
    "nota": 4.9,
    "avaliacoes": null,
@@ -887,7 +887,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2vXoiT1",
    "foto": "img/produtos/K06.webp",
    "modelo3d": null,
-   "conferido": "16/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K07",
@@ -903,7 +903,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1xvpjLu",
    "foto": "img/produtos/K07.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K08",
@@ -919,7 +919,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Y4q6B2",
    "foto": "img/produtos/K08.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K09",
@@ -942,15 +942,15 @@ window.AMBIENTE = {
    "titulo": "Kit 12 Utensílios De Cozinha Em Silicone Premium Com Cabo De Madeira Aristus Cor Preto",
    "categoria": "Utilidades",
    "loja": "Mercado Livre",
-   "preco": 38.99,
-   "precoOriginal": null,
+   "preco": 43.67,
+   "precoOriginal": 45.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/1Czd9hy",
    "foto": "img/produtos/K10.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K11",
@@ -966,7 +966,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1VzGq6a",
    "foto": "img/produtos/K11.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K12",
@@ -974,15 +974,15 @@ window.AMBIENTE = {
    "titulo": "Purificador de Água Natural Compacto Consul com Filtragem Classe A Branco CPC31ABONA",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 346.32,
-   "precoOriginal": null,
+   "preco": 299.0,
+   "precoOriginal": 349.0,
    "nota": 4.8,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2h4q3LT",
    "foto": "img/produtos/K12.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K13",
@@ -998,7 +998,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1kPvKVt",
    "foto": "img/produtos/K13.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K14",
@@ -1014,7 +1014,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2BFRA6E",
    "foto": "img/produtos/K14.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K15",
@@ -1046,7 +1046,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2iLXzoA",
    "foto": "img/produtos/K16.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K17",
@@ -1062,7 +1062,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2frq2Jy",
    "foto": "img/produtos/K17.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K18",
@@ -1078,7 +1078,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1Gmy5qm",
    "foto": "img/produtos/K18.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K19",
@@ -1094,7 +1094,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1KZZqKP",
    "foto": "img/produtos/K19.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K20",
@@ -1110,7 +1110,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/17epjd6",
    "foto": "img/produtos/K20.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K21",
@@ -1126,7 +1126,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1DNTuV2",
    "foto": "img/produtos/K21.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K22",
@@ -1142,7 +1142,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1KZZqKP",
    "foto": "img/produtos/K22.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K23",
@@ -1158,7 +1158,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Fojzxf",
    "foto": "img/produtos/K23.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K24",
@@ -1174,7 +1174,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2oxyUdb",
    "foto": "img/produtos/K24.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "K25",
@@ -1190,7 +1190,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/14Kt6B5",
    "foto": "img/produtos/K25.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   }
  ],
  "vizinhos": [
@@ -1211,7 +1211,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "L03",
@@ -1219,8 +1219,8 @@ window.AMBIENTE = {
    "titulo": "Manta Para Sofá Tricot 2,45x2,20 Gigante Grossa 100% Algodão",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 125.03,
-   "precoOriginal": null,
+   "preco": 125.99,
+   "precoOriginal": 250.0,
    "nota": 4.8,
    "avaliacoes": null,
    "qtd": 1,
@@ -1229,7 +1229,8 @@ window.AMBIENTE = {
    "modelo3d": null,
    "de": "Da sala",
    "pagina": "sala.html",
-   "chamada": "Ver a sala completa"
+   "chamada": "Ver a sala completa",
+   "conferido": "21/12/2026"
   },
   {
    "id": "L05",
@@ -1248,7 +1249,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "L08",
@@ -1267,7 +1268,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "L09",
@@ -1275,7 +1276,7 @@ window.AMBIENTE = {
    "titulo": "Kit 4 Cadeira De Jantar Manuela Madeira Estofada Di Franco",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1436.33,
+   "preco": 1595.92,
    "precoOriginal": 1921.0,
    "nota": 4.8,
    "avaliacoes": null,
@@ -1286,7 +1287,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "L10",
@@ -1305,7 +1306,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "L11",
@@ -1324,7 +1325,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "L12",
@@ -1361,7 +1362,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "L15",
@@ -1380,7 +1381,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "L16",
@@ -1399,7 +1400,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "L20",
@@ -1407,7 +1408,7 @@ window.AMBIENTE = {
    "titulo": "Ar-condicionado Samsung Inverter Windfree Ai Pro 12.000 Btus Frio Ar60h12d1awnaz",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2599.0,
+   "preco": 2468.99,
    "precoOriginal": null,
    "nota": 5,
    "avaliacoes": null,
@@ -1418,7 +1419,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "L21",
@@ -1437,7 +1438,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "L22",
@@ -1456,7 +1457,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "L24",
@@ -1475,7 +1476,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "V01",
@@ -1494,7 +1495,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "V03",
@@ -1513,7 +1514,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "V04",
@@ -1532,7 +1533,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   },
   {
    "id": "V10",
@@ -1551,7 +1552,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "18/12/2026"
+   "conferido": "21/12/2026"
   }
  ]
 };
