@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "quarto-casal",
  "titulo": "Quarto de casal · Apê Freijó",
  "descricao": "Quarto de casal do Apê Freijó, um apartamento de 2 quartos (45 m²): madeira clara, off-white e tons de caramelo, com cama queen, guarda-roupa com espelho e ar-condicionado. Toque nos pontos para ver cada produto.",
- "atualizado": "21/12/2026",
+ "atualizado": "22/12/2026",
  "tv": "Q19",
  "rotuloTotal": "Quarto completo",
  "vistas": [
@@ -650,7 +650,7 @@ window.AMBIENTE = {
    "titulo": "Base Box Baú Queen 158x198 B&G Courino Linho Bege com Pistão a Gás",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1126.78,
+   "preco": 1138.76,
    "precoOriginal": 1452.0,
    "nota": 4.6,
    "avaliacoes": null,
@@ -658,7 +658,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Pyi67i",
    "foto": "img/produtos/Q01.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q02",
@@ -674,7 +674,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2DVC1qg",
    "foto": "img/produtos/Q02.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q03",
@@ -690,7 +690,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/3qPKW5BqXx",
    "foto": "img/produtos/Q03.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q04",
@@ -706,7 +706,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/3LT3vADkYs",
    "foto": "img/produtos/Q04.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q05",
@@ -722,7 +722,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2chCzQ2",
    "foto": "img/produtos/Q05.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q06",
@@ -738,7 +738,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1WVUdcA",
    "foto": "img/produtos/Q06.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q07",
@@ -754,7 +754,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/3VmU7TD7Dv",
    "foto": "img/produtos/Q07.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q08",
@@ -770,7 +770,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1pis6yy",
    "foto": "img/produtos/Q08.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q09",
@@ -786,7 +786,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1zpQWtP",
    "foto": "img/produtos/Q09.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q10",
@@ -802,7 +802,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Jm7pRA",
    "foto": "img/produtos/Q10.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q11",
@@ -810,7 +810,7 @@ window.AMBIENTE = {
    "titulo": "Tapete 100% Algodão 1,40x2,00 Sala Quarto Escritório Grosso",
    "categoria": "Decoração",
    "loja": "Shopee",
-   "preco": 119.0,
+   "preco": 118.99,
    "precoOriginal": 169.9,
    "nota": 4.9,
    "avaliacoes": 3200,
@@ -818,7 +818,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/3B9dirENtt",
    "foto": "img/produtos/Q11.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q12",
@@ -834,7 +834,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2xefXSG",
    "foto": "img/produtos/Q12.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q13",
@@ -850,7 +850,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2TnN2D9",
    "foto": "img/produtos/Q13.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q14",
@@ -882,7 +882,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1d4Pxcz",
    "foto": "img/produtos/Q16.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q17",
@@ -898,7 +898,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1xytbvv",
    "foto": "img/produtos/Q17.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q18",
@@ -914,7 +914,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/11598uzQEX",
    "foto": "img/produtos/Q18.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q19",
@@ -930,7 +930,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/qliwc03ZW",
    "foto": "img/produtos/Q19.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q20",
@@ -946,7 +946,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/24AEaZt",
    "foto": "img/produtos/Q20.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q21",
@@ -962,7 +962,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1ZEWFXS",
    "foto": "img/produtos/Q21.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q22",
@@ -978,7 +978,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/gSIkJ0guV",
    "foto": "img/produtos/Q22.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q23",
@@ -994,7 +994,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/1qeG8RwFXk",
    "foto": "img/produtos/Q23.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   },
   {
    "id": "Q24",
@@ -1010,7 +1010,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Tg6N4o",
    "foto": "img/produtos/Q24.webp",
    "modelo3d": null,
-   "conferido": "21/12/2026"
+   "conferido": "22/12/2026"
   }
  ]
 };
