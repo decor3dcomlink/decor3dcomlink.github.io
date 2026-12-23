@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "sala",
  "titulo": "Sala · Apê Freijó",
  "descricao": "Sala do Apê Freijó com estar, jantar para 4 e um home office no corredor: sofá de linho, madeira freijó, tons de areia e caramelo. Toque nos pontos para ver cada produto.",
- "atualizado": "22/12/2026",
+ "atualizado": "23/12/2026",
  "tv": "L20",
  "rotuloTotal": "Sala completa",
  "vistas": [
@@ -717,7 +717,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1W51wV9",
    "foto": "img/produtos/L01.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L02",
@@ -733,7 +733,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1Xnepi3",
    "foto": "img/produtos/L02.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L03",
@@ -749,7 +749,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2fjBUqF",
    "foto": "img/produtos/L03.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L04",
@@ -765,7 +765,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1CbgG16",
    "foto": "img/produtos/L04.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L05",
@@ -781,7 +781,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/20xjDdUQfH",
    "foto": "img/produtos/L05.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L06",
@@ -789,7 +789,7 @@ window.AMBIENTE = {
    "titulo": "Rack Suspenso Pequeno Quarto Painel Parede Sala Tv Estante Cor Freijó Com Off White",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 313.25,
+   "preco": 329.0,
    "precoOriginal": 389.0,
    "nota": 4.7,
    "avaliacoes": null,
@@ -797,7 +797,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2k9biUB",
    "foto": "img/produtos/L06.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L07",
@@ -813,7 +813,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1U5GR6g",
    "foto": "img/produtos/L07.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L08",
@@ -829,7 +829,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2seNNPF",
    "foto": "img/produtos/L08.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L09",
@@ -845,7 +845,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1AVuiXk",
    "foto": "img/produtos/L09.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L10",
@@ -861,7 +861,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/W8vQsa8i0",
    "foto": "img/produtos/L10.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L11",
@@ -877,7 +877,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/LpVEZam2z",
    "foto": "img/produtos/L11.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L12",
@@ -908,7 +908,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1k792Eh",
    "foto": "img/produtos/L13.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L14",
@@ -924,7 +924,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/1Cepxc2ix",
    "foto": "img/produtos/L14.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L15",
@@ -940,7 +940,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2tVtWfe",
    "foto": "img/produtos/L15.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L16",
@@ -956,7 +956,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1B7LoYT",
    "foto": "img/produtos/L16.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L17",
@@ -972,7 +972,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2J833B4",
    "foto": "img/produtos/L17.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L18",
@@ -988,7 +988,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/6AnIBKzfuT",
    "foto": "img/produtos/L18.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L19",
@@ -1004,7 +1004,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2fpY5MU",
    "foto": "img/produtos/L19.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L20",
@@ -1012,15 +1012,15 @@ window.AMBIENTE = {
    "titulo": "Ar-condicionado Samsung Inverter Windfree Ai Pro 12.000 Btus Frio Ar60h12d1awnaz",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2468.99,
-   "precoOriginal": null,
+   "preco": 2549.0,
+   "precoOriginal": 3678.0,
    "nota": 5,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/23XYaPm",
    "foto": "img/produtos/L20.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L21",
@@ -1036,7 +1036,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1hz8CWC",
    "foto": "img/produtos/L21.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L22",
@@ -1052,7 +1052,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1DNTuV2",
    "foto": "img/produtos/L22.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L23",
@@ -1068,7 +1068,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2TyeeDs",
    "foto": "img/produtos/L23.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L24",
@@ -1084,7 +1084,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/347XtKh",
    "foto": "img/produtos/L24.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "L25",
@@ -1100,7 +1100,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2rADyXM",
    "foto": "img/produtos/L25.webp",
    "modelo3d": null,
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   }
  ],
  "vizinhos": [
@@ -1159,7 +1159,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "K04",
@@ -1178,7 +1178,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "K05",
@@ -1197,7 +1197,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "K06",
@@ -1235,7 +1235,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "K17",
@@ -1254,7 +1254,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "K18",
@@ -1273,7 +1273,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "K19",
@@ -1292,7 +1292,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "K20",
@@ -1311,7 +1311,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "K21",
@@ -1330,7 +1330,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "K22",
@@ -1349,7 +1349,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "K23",
@@ -1357,7 +1357,7 @@ window.AMBIENTE = {
    "titulo": "Fritadeira sem óleo air fryer 4L Mondial 1500W AFN-40-BFT",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 242.91,
+   "preco": 271.02,
    "precoOriginal": 716.0,
    "nota": 4.9,
    "avaliacoes": 97138,
@@ -1368,7 +1368,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "21/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "K25",
@@ -1387,7 +1387,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "V03",
@@ -1406,7 +1406,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "V05",
@@ -1425,7 +1425,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   },
   {
    "id": "V10",
@@ -1444,7 +1444,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "22/12/2026"
+   "conferido": "23/12/2026"
   }
  ]
 };
