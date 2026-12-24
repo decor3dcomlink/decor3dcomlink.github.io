@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "varanda",
  "titulo": "Varanda · Apê Freijó",
  "descricao": "Varanda do Apê Freijó (3,6 × 1 m): deck de madeira, mesinha bistrô para dois, plantas e varal de luzes. Toque nos pontos para ver cada produto.",
- "atualizado": "23/12/2026",
+ "atualizado": "24/12/2026",
  "tv": "V01",
  "rotuloTotal": "Varanda completa",
  "vistas": [
@@ -337,7 +337,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2p723iP",
    "foto": "img/produtos/V01.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "V02",
@@ -345,15 +345,15 @@ window.AMBIENTE = {
    "titulo": "Planta Artificial Palmeira 1 Metro Grande Em Vaso Decoração",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 74.0,
-   "precoOriginal": null,
+   "preco": 74.29,
+   "precoOriginal": 108.0,
    "nota": 4.4,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2hF5hcd",
    "foto": "img/produtos/V02.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "V03",
@@ -369,7 +369,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/11L1KRE",
    "foto": "img/produtos/V03.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "V04",
@@ -385,7 +385,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2JRPJ51",
    "foto": "img/produtos/V04.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "V05",
@@ -401,7 +401,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1xvpjLu",
    "foto": "img/produtos/V05.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "V06",
@@ -417,7 +417,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2y2T31j",
    "foto": "img/produtos/V06.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "V07",
@@ -433,7 +433,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1FhZXm9",
    "foto": "img/produtos/V07.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "V08",
@@ -449,7 +449,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2REXKJp",
    "foto": "img/produtos/V08.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "V09",
@@ -457,7 +457,7 @@ window.AMBIENTE = {
    "titulo": "2 Mini Luminária Lanterna Decorativa Vela Fio Led Bambu",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 74.95,
+   "preco": 78.9,
    "precoOriginal": null,
    "nota": 4.5,
    "avaliacoes": null,
@@ -465,7 +465,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1E2HWQi",
    "foto": "img/produtos/V09.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "V10",
@@ -473,7 +473,7 @@ window.AMBIENTE = {
    "titulo": "Kit 4 Pendentes Samambaia Artificial Realista de Plástico Verde",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 39.89,
+   "preco": 43.9,
    "precoOriginal": 54.0,
    "nota": 4.7,
    "avaliacoes": null,
@@ -481,7 +481,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/22GvUwR",
    "foto": "img/produtos/V10.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   }
  ],
  "vizinhos": [
@@ -491,8 +491,8 @@ window.AMBIENTE = {
    "titulo": "Sofá Beny 1,80 Linho Cru Pés Em Madeira Cor Bege",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1078.38,
-   "precoOriginal": null,
+   "preco": 916.62,
+   "precoOriginal": 1078.0,
    "nota": 4.7,
    "avaliacoes": null,
    "qtd": 1,
@@ -502,7 +502,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "L02",
@@ -521,7 +521,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "L05",
@@ -529,7 +529,7 @@ window.AMBIENTE = {
    "titulo": "Tapete Grosso 1,40x2,00m com Toque Macio e Confortável",
    "categoria": "Decoração",
    "loja": "Shopee",
-   "preco": 118.99,
+   "preco": 114.89,
    "precoOriginal": 169.9,
    "nota": 4.9,
    "avaliacoes": null,
@@ -540,7 +540,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "L06",
@@ -548,7 +548,7 @@ window.AMBIENTE = {
    "titulo": "Rack Suspenso Pequeno Quarto Painel Parede Sala Tv Estante Cor Freijó Com Off White",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 329.0,
+   "preco": 345.8,
    "precoOriginal": 389.0,
    "nota": 4.7,
    "avaliacoes": null,
@@ -559,7 +559,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "L07",
@@ -567,7 +567,7 @@ window.AMBIENTE = {
    "titulo": "Smart TV 4K 43\" LG NANO UHD AI NU850 2026 - 43NU850BPSA",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2013.99,
+   "preco": 2248.29,
    "precoOriginal": 2549.0,
    "nota": 4.9,
    "avaliacoes": null,
@@ -578,7 +578,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "L09",
@@ -586,7 +586,7 @@ window.AMBIENTE = {
    "titulo": "Kit 4 Cadeira De Jantar Manuela Madeira Estofada Di Franco",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1436.33,
+   "preco": 1595.92,
    "precoOriginal": 1921.0,
    "nota": 4.8,
    "avaliacoes": null,
@@ -597,7 +597,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "L12",
@@ -634,7 +634,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "L15",
@@ -653,7 +653,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "L21",
@@ -672,7 +672,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "K01",
@@ -710,7 +710,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   }
  ]
 };

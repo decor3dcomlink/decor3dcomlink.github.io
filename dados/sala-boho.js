@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "sala-boho",
  "titulo": "Sala Sálvia",
  "descricao": "Sala de TV boho minimalista, pequena e aconchegante: verde sálvia, madeira clara e fibras naturais. Arraste para olhar em volta, toque nas setas para andar e nos pontos para ver cada produto.",
- "atualizado": "23/12/2026",
+ "atualizado": "24/12/2026",
  "vistas": [
   {
    "id": "a",
@@ -616,7 +616,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/40ijAGyu0Y",
    "foto": "img/produtos/S01.webp",
    "modelo3d": "modelos/S01.glb",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S02",
@@ -631,7 +631,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/4B29MZyGfb",
    "foto": "img/produtos/S02.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S03",
@@ -646,7 +646,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1wcdw91",
    "foto": "img/produtos/S03.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S04",
@@ -661,7 +661,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/50bGM6v5ym",
    "foto": "img/produtos/S04.webp",
    "modelo3d": "modelos/S04.glb",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S05",
@@ -676,7 +676,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/5AugYPuSdp",
    "foto": "img/produtos/S05.webp",
    "modelo3d": "modelos/S05.glb",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S06",
@@ -691,7 +691,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/4fyPxUwMek",
    "foto": "img/produtos/S06.webp",
    "modelo3d": "modelos/S06.glb",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S07",
@@ -706,7 +706,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2emUSQQ",
    "foto": "img/produtos/S07.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S08",
@@ -721,7 +721,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/11HUm4m",
    "foto": "img/produtos/S08.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S09",
@@ -736,7 +736,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1qgbr14",
    "foto": "img/produtos/S09.webp",
    "modelo3d": "modelos/S09.glb",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S10",
@@ -751,7 +751,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2wSZV37",
    "foto": "img/produtos/S10.webp",
    "modelo3d": "modelos/S10.glb",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S11",
@@ -759,14 +759,14 @@ window.AMBIENTE = {
    "titulo": "Amazon Echo Dot 5ª Geração Smart Speaker com Alexa Cor Branco Glacier White",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 428.0,
+   "preco": 438.0,
    "precoOriginal": null,
    "nota": 4.8,
    "avaliacoes": 198362,
    "link": "https://meli.la/2DQyT9y",
    "foto": "img/produtos/S11.webp",
    "modelo3d": "modelos/S11.glb",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S12",
@@ -774,14 +774,14 @@ window.AMBIENTE = {
    "titulo": "Fita Led Branco Quente 5m Bivolt 3000k 300 Leds Ip65 + Fonte",
    "categoria": "Iluminação",
    "loja": "Mercado Livre",
-   "preco": 28.9,
+   "preco": 29.17,
    "precoOriginal": 52.0,
    "nota": 4.7,
    "avaliacoes": 78,
    "link": "https://meli.la/2b3yy51",
    "foto": "img/produtos/S12.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S13",
@@ -796,7 +796,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/2gDLZqyhab",
    "foto": "img/produtos/S13.webp",
    "modelo3d": "modelos/S13.glb",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S14",
@@ -811,7 +811,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1qxrT6e",
    "foto": "img/produtos/S14.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S15",
@@ -826,7 +826,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1CyW8t5",
    "foto": "img/produtos/S15.webp",
    "modelo3d": "modelos/S15.glb",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S16",
@@ -841,7 +841,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1fa8EE3",
    "foto": "img/produtos/S16.webp",
    "modelo3d": "modelos/S16.glb",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S17",
@@ -856,7 +856,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2KY8bJt",
    "foto": "img/produtos/S17.webp",
    "modelo3d": "modelos/S17.glb",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S18",
@@ -871,7 +871,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/3B9cAlwnZi",
    "foto": "img/produtos/S18.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S19",
@@ -886,7 +886,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2aG5Npb",
    "foto": "img/produtos/S19.webp",
    "modelo3d": "modelos/S19.glb",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S20",
@@ -901,7 +901,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1RBBjqb",
    "foto": "img/produtos/S20.webp",
    "modelo3d": "modelos/S20.glb",
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S21",
@@ -916,7 +916,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1nkrbkj",
    "foto": "img/produtos/S21.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S22",
@@ -924,14 +924,14 @@ window.AMBIENTE = {
    "titulo": "Ventilador De Teto Inverter Legacy Led 3 Pás Branco E Pinheiro Com Controle Remoto Ventisol",
    "categoria": "Iluminação",
    "loja": "Mercado Livre",
-   "preco": 299.9,
-   "precoOriginal": 487.0,
+   "preco": 319.2,
+   "precoOriginal": 399.0,
    "nota": 4.6,
    "avaliacoes": 4885,
    "link": "https://meli.la/19ysE1t",
    "foto": "img/produtos/S22.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S23",
@@ -946,7 +946,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/5VXX48DVkr",
    "foto": "img/produtos/S23.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S24",
@@ -961,7 +961,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1aWk7FR",
    "foto": "img/produtos/S24.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   },
   {
    "id": "S25",
@@ -976,7 +976,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1pTqLDw",
    "foto": "img/produtos/S25.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "24/12/2026"
   }
  ]
 };
