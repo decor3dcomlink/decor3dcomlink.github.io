@@ -18,6 +18,7 @@
   .palco-guia .cena { min-height: calc(100svh - 190px); }
   .palco-guia .cena:not(.modo-tour) img:not(.deitada) { max-height: calc(100svh - 190px); }
 }
+.ver-ambientes a { display: inline-flex; align-items: center; min-height: 44px; color: var(--terracota); font-weight: 600; text-decoration: none; }
 .mais-achados { margin-top: 28px; }
 .mais-achados h2 { font: 600 20px var(--serif); margin: 0; }
 .mais-achados .mural { grid-template-columns: 1fr 1fr; margin-top: 12px; }
