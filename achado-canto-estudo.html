@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (Analytics); ?eu=1 desliga neste aparelho, ?eu=0 religa -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  (function () {
+    try {
+      var m = location.search.match(/[?&]eu=([01])/);
+      if (m) m[1] === "1" ? localStorage.setItem("semAnalytics", "1") : localStorage.removeItem("semAnalytics");
+      if (localStorage.getItem("semAnalytics")) return;
+    } catch (e) {}
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtm.js?id=GTM-N676WR3T";
+    document.head.appendChild(s);
+    gtag('js', new Date());
+  })();
+</script>
+<!-- Meta Pixel Code; respeita o mesmo ?eu=1 do Analytics -->
+<script>
+(function(){try{if(localStorage.getItem("semAnalytics"))return}catch(x){}
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1566156908951519');
+fbq('track', 'PageView');
+})();
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1566156908951519&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Canto de estudo completo · Decor 3D com Link</title>
+<meta name="description" content="Mesa em L, luz que dobra e cadeira que segura as costas.">
+<meta name="theme-color" content="#F1ECE4">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Canto de estudo completo">
+<meta property="og:description" content="Mesa em L, luz que dobra e cadeira que segura as costas.">
+<meta property="og:image" content="https://decor3dcomlink.github.io/img/achados/canto-estudo.jpg">
+<meta property="og:url" content="https://decor3dcomlink.github.io/achado-canto-estudo.html">
+<link rel="canonical" href="https://decor3dcomlink.github.io/achado-canto-estudo.html">
+<link rel="icon" href="img/favicon.ico" sizes="any">
+<link rel="stylesheet" href="estilo.css?v=202612261350"><link rel="stylesheet" href="achados.css?v=202612261350">
+</head>
+<body>
+
+<header class="topo">
+  <a class="marca" href="./" title="Todas as ideias"><span class="marca-icone" aria-hidden="true"></span><span id="marca-nome">Decor 3D com Link</span></a>
+  <a class="topo-nota topo-voltar" href="./">&larr; Todas as ideias</a>
+</header>
+
+<main class="layout">
+  <section class="palco palco-guia" aria-label="Canto de estudo completo">
+    <div class="modos" id="modos" role="group" aria-label="Como ver a sala" hidden>
+      <button type="button" id="modo-foto" aria-pressed="true"><span class="modo-icone" aria-hidden="true">&#9635;</span>Foto ampla</button>
+      <button type="button" id="modo-tour" aria-pressed="false"><span class="modo-icone" aria-hidden="true">&#8634;</span>Entrar na sala 360°</button>
+    </div>
+    <div class="controles">
+      <span class="vistas-rotulo" id="mais-vistas" hidden>Mais vistas</span>
+      <div class="vistas" role="tablist" id="vistas"></div>
+      <button class="alternar-pontos alternar-noite" id="alternar-noite" type="button" aria-pressed="false" hidden>
+        <span class="noite-icone" aria-hidden="true">&#9790;</span><span id="noite-texto">Ver à noite</span>
+      </button>
+      <button class="alternar-pontos" id="alternar-pontos" type="button" aria-pressed="true">
+        <span class="alternar-icone" aria-hidden="true"></span><span id="alternar-texto">Pontos</span>
+      </button>
+    </div>
+    <div class="cena" id="cena">
+      <canvas class="tour" id="tour" role="img" aria-label="Tour 360° do cômodo: arraste para olhar em volta e toque nos pontos dourados" hidden></canvas>
+      <img id="cena-img" alt="" decoding="async">
+      <div class="pontos" id="pontos"></div>
+      <div class="zoom" id="zoom" hidden>
+        <button type="button" id="zoom-mais" aria-label="Aproximar">+</button>
+        <button type="button" id="zoom-menos" aria-label="Afastar">&minus;</button>
+      </div>
+      <div class="dica-arraste" id="dica-arraste" hidden><span aria-hidden="true">&#8596;</span> Arraste para olhar · pinça ou roda para aproximar</div>
+    </div>
+    <p class="dica" id="dica">Toque nos pontos <span class="dica-ponto" aria-hidden="true"></span> para ver cada produto</p>
+  </section>
+
+  <section class="lista" id="lista" aria-labelledby="titulo">
+    <h1 id="titulo"></h1>
+    <p class="descricao" id="descricao"></p>
+
+    <div class="total">
+      <div><span class="total-rotulo" id="rotulo-total">Sala completa</span><strong id="total"></strong></div>
+      <div><span class="total-rotulo" id="rotulo-sem">Sem o sofá</span><strong id="total-sem-tv"></strong></div>
+    </div>
+    <p class="total-lojas" id="total-lojas"></p>
+
+    <div id="categorias"></div>
+
+<nav class="mais-achados" aria-label="Outras fotos"><h2>Mais ideias</h2><div class="mural"><a class="achado" href="achado-parede-tv.html"><span class="achado-foto"><img src="img/achados/parede-tv-720.webp" alt="Parede com painel ripado, TV com luz atrás, rack suspenso e esculturas" width="720" height="1080" loading="lazy"><span class="achado-n">4 produtos</span></span><strong>Parede da TV com cara de projeto</strong><small>peças a partir de R$ 33,57</small></a><a class="achado" href="achado-varanda-rede.html"><span class="achado-foto"><img src="img/achados/varanda-rede-720.webp" alt="Varanda com rede caramelo, churrasqueira elétrica, luminárias solares e vasos" width="720" height="1080" loading="lazy"><span class="achado-n">4 produtos</span></span><strong>Varanda com rede e churrasco</strong><small>peças a partir de R$ 22,99</small></a><a class="achado" href="achado-cantinho-maquiagem.html"><span class="achado-foto"><img src="img/achados/cantinho-maquiagem-720.webp" alt="Penteadeira suspensa branca com espelho de LED, organizador giratório e puff preto" width="720" height="1080" loading="lazy"><span class="achado-n">4 produtos</span></span><strong>Cantinho de maquiagem que cabe</strong><small>peças a partir de R$ 19,99</small></a><a class="achado" href="achado-quarto-infantil-nuvem.html"><span class="achado-foto"><img src="img/achados/quarto-infantil-nuvem-720.webp" alt="Quarto infantil com prateleiras de nuvem rosa, estante de livros, luz noturna e cesto de coelho" width="720" height="1080" loading="lazy"><span class="achado-n">4 produtos</span></span><strong>Quarto infantil de nuvem</strong><small>peças a partir de R$ 18,90</small></a></div></nav>
+    <footer class="aviso">
+      <p><strong>Links de afiliado.</strong> Este site participa dos programas de afiliados da Shopee e do Mercado Livre: se você comprar por estes links, recebemos uma comissão, sem custo a mais para você.</p>
+      <p>Preços consultados a partir de <span id="atualizado"></span>, sem frete, e podem mudar. A foto do ambiente é ilustrativa, criada com inteligência artificial a partir dos produtos: cor, tamanho e detalhes podem ser diferentes. Confira a foto real, as medidas e o valor na loja antes de comprar.</p>
+    </footer>
+  </section>
+</main>
+
+<!-- barra-lista -->
+<a class="barra-lista" id="barra-lista" href="#lista"><span><strong>Canto de estudo completo</strong> · 4 com link</span><span>Ver lista &darr;</span></a>
+<!-- /barra-lista -->
+<dialog class="ficha" id="ficha" aria-labelledby="ficha-nome">
+  <form method="dialog"><button class="fechar" aria-label="Fechar">&times;</button></form>
+  <div class="ficha-midia" id="ficha-midia">
+    <img id="ficha-foto" alt="">
+  </div>
+  <div class="ficha-corpo">
+    <span class="ficha-cat" id="ficha-cat"></span>
+    <h2 id="ficha-nome"></h2>
+    <p class="ficha-titulo" id="ficha-titulo"></p>
+    <p class="ficha-nota" id="ficha-nota"></p>
+    <p class="ficha-preco"><s id="ficha-original"></s> <strong id="ficha-valor"></strong></p>
+    <div class="ficha-acoes">
+      <a class="botao-loja" id="ficha-link" target="_blank" rel="sponsored nofollow noopener"></a>
+      <button class="botao-3d" id="ficha-3d" type="button">Girar em 3D</button>
+    </div>
+  </div>
+</dialog>
+
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
+<script src="dados/achado-canto-estudo.js?v=202612261350"></script>
+<script type="module" src="app.js?v=202612261350"></script>
+<script>
+// Analytics: qual foto a pessoa abre
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a.achado");
+  if (a && window.gtag) gtag("event", "abrir_foto", { foto: a.getAttribute("href"), local: a.closest(".mais-achados") ? "mais_ideias" : "mural" });
+});
+</script>
+</body>
+</html>
