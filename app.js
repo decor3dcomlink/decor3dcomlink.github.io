@@ -17,9 +17,18 @@ const selo = (p) => `<span class="selo-loja ${/shopee/i.test(p.loja) ? "shopee" 
 
 // ---------- Minha lista: estado (salvo no aparelho, vale para todos os cômodos) ----------
 const CHAVE_LISTA = "minhaLista";
+// (27/12, pedido do dono) páginas de foto: sem "Minha lista"; ponto e produto abrem direto a loja
+const DIRETO = A.tipo === "achado";
 let minhaLista = [];
 let dlgLista = null;   // janela "Minha lista" (criada no fim do arquivo)
-try { minhaLista = JSON.parse(localStorage.getItem(CHAVE_LISTA) || "[]"); if (!Array.isArray(minhaLista)) minhaLista = []; } catch { minhaLista = []; }
+if (!DIRETO) try { minhaLista = JSON.parse(localStorage.getItem(CHAVE_LISTA) || "[]"); if (!Array.isArray(minhaLista)) minhaLista = []; } catch { minhaLista = []; }
+
+// link que abre a loja em outra aba e registra o clique
+const ondeVer = (p) => lojaDe(p) === "Shopee" ? "na Shopee" : "no Mercado Livre";
+function linkLoja(a, p, origem) {
+  a.href = p.link; a.target = "_blank"; a.rel = "sponsored nofollow noopener";
+  a.addEventListener("click", () => registrarClique(p, origem));
+}
 
 // ---------- textos ----------
 $("titulo").textContent = A.titulo;
@@ -92,7 +101,8 @@ function mostrarVista(id) {
   for (const [pid, [x, y]] of Object.entries(lista)) {
     const p = porId[pid];
     if (!p) continue;
-    const b = document.createElement("button");
+    const b = document.createElement(DIRETO ? "a" : "button");
+    if (DIRETO) linkLoja(b, p, "ponto");
     b.className = "ponto";
     // rótulo fixo: perto da borda alinha para dentro
     if (fixos[pid]) b.classList.add("fixo", ...(x < 0.2 ? ["rotulo-esq"] : x > 0.8 ? ["rotulo-dir"] : []));
@@ -101,7 +111,8 @@ function mostrarVista(id) {
     b.style.top = y * 100 + "%";
     b.setAttribute("aria-label", fixos[pid] ? `${fixos[pid]} · ${p.precoTexto} — ${p.nome}` : `${p.nome}, ${p.precoTexto}`);
     b.innerHTML = `<span class="rotulo">${fixos[pid] ? `${fixos[pid]} · ${p.precoTexto.replace(/,00$/, "")}` : p.nome}</span>`;
-    b.addEventListener("click", () => abrir(pid));
+    if (DIRETO) b.setAttribute("aria-label", `${p.nome}, ${p.precoTexto}: ver ${ondeVer(p)} (abre a loja)`);
+    else b.addEventListener("click", () => abrir(pid));
     pontos.appendChild(b);
   }
   encaixarPontos();
@@ -119,12 +130,13 @@ for (const c of cats) {
   sec.className = "categoria";
   sec.innerHTML = `<h3>${c}</h3>`;
   for (const p of grupos[c]) {
-    const b = document.createElement("button");
+    const b = document.createElement(DIRETO ? "a" : "button");
     b.className = "item";
     b.innerHTML = `
       <img src="${p.foto}" alt="" loading="lazy" width="64" height="64">
-      <span><span class="item-nome">${p.nome}</span><br><span class="item-info">${selo(p)}${p.nota ? ` ★ ${String(p.nota).replace(".", ",")}` : ""}</span>${p.escolha ? `<br><span class="item-escolha">${p.escolha}</span>` : ""}</span>
+      <span><span class="item-nome">${p.nome}</span><br><span class="item-info">${selo(p)}${p.nota ? ` ★ ${String(p.nota).replace(".", ",")}` : ""}</span>${p.escolha ? `<br><span class="item-escolha">${DIRETO ? "Na loja: " : ""}${p.escolha}</span>` : ""}${DIRETO ? `<span class="item-ir">Ver ${ondeVer(p)} &rarr;</span>` : ""}</span>
       <span class="item-preco">${qtd(p) > 1 ? `<small>${qtd(p)} × </small>` : ""}${brl(p.preco)}${p.precoOriginal ? `<small><s>${brl(p.precoOriginal)}</s></small>` : ""}${p.avista ? "<small>à vista</small>" : ""}</span>`;
+    if (DIRETO) { linkLoja(b, p, "lista"); b.dataset.id = p.id; sec.appendChild(b); continue; }
     b.addEventListener("click", () => abrir(p.id, { origem: "lista" }));
     // linha = botão do item + botão "+" da Minha lista (botão não pode ficar dentro de botão)
     const linha = document.createElement("div");
@@ -150,6 +162,11 @@ let origemAtual = "ponto";
 function abrir(id, { semHistorico = false, origem = "ponto" } = {}) {
   const p = porId[id];
   if (!p) return;
+  if (DIRETO) {   // link antigo com #produto: mostra a linha do produto, sem janela
+    destacar(id);
+    document.querySelector(`.item[data-id="${CSS.escape(id)}"]`)?.scrollIntoView({ block: "center" });
+    return;
+  }
   atual = p;
   origemAtual = origem;
   $("ficha-midia").innerHTML = `<img src="${p.foto}" alt="${p.nome}">`;
@@ -513,8 +530,8 @@ const CANAL = "https://whatsapp.com/channel/0029VbDwyVhDZ4LhzBpaMZ3F";
 })();
 
 // ---------- Analytics: clique no botão da loja (link de afiliado) ----------
-$("ficha-link").addEventListener("click", () => {
-  if (!atual) return;
+$("ficha-link").addEventListener("click", () => { if (atual) registrarClique(atual, origemAtual); });
+function registrarClique(atual, origemAtual) {
   // Meta Pixel: o clique na loja vira "Lead" (evento padrão, usado para otimizar anúncios)
   try {
     window.fbq?.("track", "Lead", {
@@ -540,7 +557,7 @@ $("ficha-link").addEventListener("click", () => {
     currency: "BRL",
     transport_type: "beacon",
   });
-});
+}
 
 // ---------- Minha lista: a pessoa escolhe as peças e vê o total só do que escolheu ----------
 // Vale para todos os cômodos (fica salva no aparelho). Cada peça da lista mantém o próprio botão da loja
@@ -550,7 +567,7 @@ function naLista(id) { return minhaLista.some((it) => it.amb === A.id && it.id =
 const totalLista = () => minhaLista.reduce((s, it) => s + (it.preco || 0) * (it.qtd || 1), 0);
 const nPecas = () => minhaLista.length;
 const pecas = (n) => `${n} ${n === 1 ? "peça" : "peças"}`;
-function salvarLista() { try { localStorage.setItem(CHAVE_LISTA, JSON.stringify(minhaLista)); } catch {} }
+function salvarLista() { if (!DIRETO) try { localStorage.setItem(CHAVE_LISTA, JSON.stringify(minhaLista)); } catch {} }
 
 // preço e link mais novos (vêm desta página) para os itens deste cômodo
 for (const it of minhaLista) {
@@ -600,6 +617,11 @@ if (caixaTotal) {
 const textoBarra = barra?.innerHTML;
 
 function atualizarLista() {
+  if (DIRETO) {
+    if (caixaTotal) caixaTotal.innerHTML = "<p>Toque no produto para abrir na loja. Links de afiliado: você paga o mesmo e nós recebemos uma comissão.</p>";
+    atualizarBarra();
+    return;
+  }
   marcarBotoesLista();
   const n = nPecas(), tot = brl(totalLista());
   if (caixaTotal) {

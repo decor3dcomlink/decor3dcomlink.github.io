@@ -10,14 +10,20 @@
 .achado small { display: block; margin: 2px; color: var(--suave); font-size: 14px; }
 .achado:focus-visible { outline: 3px solid var(--salvia-escura); outline-offset: 3px; border-radius: var(--raio); }
 /* (ux-cx 26/12) sem abas nem "Ocultar pontos": a foto fica maior e os pontos nunca abrem ocultos */
+.palco-guia { overflow-x: clip; }
 .palco-guia .controles { display: none; }
 .cena.sem-pontos .pontos { opacity: 1; visibility: visible; }
 #dica { visibility: visible !important; }
 .ficha-midia { height: min(300px, 26svh); }
 @media (max-width: 899px) {
-  .palco-guia .cena { min-height: calc(100svh - 190px); }
-  .palco-guia .cena:not(.modo-tour) img:not(.deitada) { max-height: calc(100svh - 190px); }
+  .palco-guia .cena { min-height: calc(100svh - 212px); }
+  .palco-guia .cena:not(.modo-tour) img:not(.deitada) { max-height: calc(100svh - 212px); }
 }
+/* (27/12) ponto e produto abrem direto a loja */
+a.ponto, a.item { color: inherit; text-decoration: none; }
+a.item:focus-visible { outline: 3px solid var(--salvia-escura); outline-offset: 2px; }
+.dica-aviso { display: block; font-size: 14px; font-weight: 400; color: var(--suave); }
+.item-ir { display: block; margin-top: 4px; font-size: 14px; font-weight: 600; color: var(--salvia-escura); text-decoration: underline; }
 .mais-achados { margin-top: 28px; }
 .mais-achados h2 { font: 600 20px var(--serif); margin: 0; }
 .mais-achados .mural { grid-template-columns: 1fr 1fr; margin-top: 12px; }
