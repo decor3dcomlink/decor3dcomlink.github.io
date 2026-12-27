@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "titulo": "Canto de leitura",
  "descricao": "Um cantinho com luz quente para ler, tomar um café e desacelerar. Cabe num pedaço de sala. Foto ilustrativa, feita com IA.",
  "tipo": "achado",
- "atualizado": "26/12/2026",
+ "atualizado": "27/12/2026",
  "tv": "",
  "vistas": [
   {
@@ -50,7 +50,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/2gDLZqyhab",
    "foto": "img/produtos/S13.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026",
+   "conferido": "27/12/2026",
    "qtd": 1,
    "escolha": "a cúpula do anúncio é mais estreita que a da foto."
   },
@@ -68,7 +68,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/70MSN3RI9p",
    "foto": "img/produtos/T09.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026",
+   "conferido": "27/12/2026",
    "avista": true
   },
   {
@@ -84,7 +84,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/5AugYPuSdp",
    "foto": "img/produtos/S05.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026",
+   "conferido": "27/12/2026",
    "qtd": 1
   },
   {
@@ -101,7 +101,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/2qWo6LYgWz",
    "foto": "img/produtos/T17.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026"
+   "conferido": "27/12/2026"
   },
   {
    "id": "L05",
@@ -117,7 +117,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/20xjDdUQfH",
    "foto": "img/produtos/L05.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026"
+   "conferido": "27/12/2026"
   }
  ]
 };
