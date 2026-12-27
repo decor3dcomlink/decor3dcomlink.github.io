@@ -145,10 +145,17 @@ a:focus-visible{outline:3px solid #8A5A00;outline-offset:3px}.topo a:focus-visib
 (function(){
   var de=(new URLSearchParams(location.search).get("utm_content")||"direto").replace(/[^\w-]/g,"").slice(0,40);
   document.querySelectorAll("a[data-pos]").forEach(function(a){
-    a.addEventListener("click",function(){
+    a.addEventListener("click",function(ev){
       var pos=a.dataset.pos;
       try{if(window.fbq){fbq("track","Contact",{content_name:"canal_whatsapp",content_category:de});fbq("trackCustom","SeguirCanal",{origem:de,posicao:pos});}}catch(e){}
       try{gtag("event","clique_canal",{local:"entrada",posicao:pos,origem:de,transport_type:"beacon"});}catch(e){}
+      if(!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent))return;
+      ev.preventDefault();
+      var fim=false,t=setTimeout(function(){if(!fim&&!document.hidden){parar();location.href=a.href;}},2500);
+      function parar(){fim=true;clearTimeout(t);document.removeEventListener("visibilitychange",saiu);window.removeEventListener("pagehide",parar);window.removeEventListener("blur",parar);}
+      function saiu(){if(document.hidden)parar();}
+      document.addEventListener("visibilitychange",saiu);window.addEventListener("pagehide",parar);window.addEventListener("blur",parar);
+      location.href="whatsapp://channel/"+a.href.split("/").pop();
     });
   });
 })();
