@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "titulo": "Quarto aconchegante",
  "descricao": "Cama com cara de hotel: cabeceira bouclé, luz baixinha e uma peseira de tricô. Foto ilustrativa, feita com IA.",
  "tipo": "achado",
- "atualizado": "25/12/2026",
+ "atualizado": "27/12/2026",
  "tv": "",
  "vistas": [
   {
@@ -17,7 +17,7 @@ window.AMBIENTE = {
      0.62,
      0.505
     ],
-    "Q05": [
+    "N24": [
      0.155,
      0.525
     ],
@@ -55,20 +55,21 @@ window.AMBIENTE = {
    "escolha": "medida para cama queen (160 cm). Vem só a cabeceira."
   },
   {
-   "id": "Q05",
-   "nome": "Abajur cúpula de linho",
-   "titulo": "Luminária Abajur De Mesa Deli 29 Cm Com Cúpula Base Madeira",
-   "categoria": "Iluminação",
+   "id": "N24",
+   "nome": "Abajur de linho com base de madeira",
+   "titulo": "Abajur de linho com base de madeira",
+   "categoria": "Abajur",
    "loja": "Mercado Livre",
-   "preco": 77.49,
+   "preco": 72.79,
    "precoOriginal": null,
-   "nota": 4.8,
+   "nota": 4.5,
    "avaliacoes": null,
    "qtd": 1,
-   "link": "https://meli.la/2chCzQ2",
-   "foto": "img/produtos/Q05.webp",
+   "link": "https://meli.la/1vYfFbN",
+   "foto": "img/produtos/N24.webp",
    "modelo3d": null,
-   "conferido": "25/12/2026"
+   "conferido": "28/12/2026",
+   "escolha": "Confira a voltagem e se a lâmpada vem junto."
   },
   {
    "id": "Q08",
