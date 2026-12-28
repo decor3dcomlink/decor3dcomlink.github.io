@@ -540,7 +540,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "L06",

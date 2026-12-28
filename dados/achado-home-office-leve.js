@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "titulo": "Home office leve",
  "descricao": "Um cantinho de trabalho bonito que cabe em 1,20 m de parede. Foto ilustrativa, feita com IA.",
  "tipo": "achado",
- "atualizado": "27/12/2026",
+ "atualizado": "28/12/2026",
  "tv": "",
  "vistas": [
   {
@@ -83,7 +83,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/6AnIBKzfuT",
    "foto": "img/produtos/L18.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "L23",

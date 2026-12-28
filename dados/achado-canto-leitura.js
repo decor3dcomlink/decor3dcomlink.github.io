@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "titulo": "Canto de leitura",
  "descricao": "Um cantinho com luz quente para ler, tomar um café e desacelerar. Cabe num pedaço de sala. Foto ilustrativa, feita com IA.",
  "tipo": "achado",
- "atualizado": "27/12/2026",
+ "atualizado": "28/12/2026",
  "tv": "",
  "vistas": [
   {
@@ -68,7 +68,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/70MSN3RI9p",
    "foto": "img/produtos/T09.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026",
+   "conferido": "28/12/2026",
    "avista": true
   },
   {
@@ -101,7 +101,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/2qWo6LYgWz",
    "foto": "img/produtos/T17.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "L05",
@@ -117,7 +117,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/20xjDdUQfH",
    "foto": "img/produtos/L05.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   }
  ]
 };

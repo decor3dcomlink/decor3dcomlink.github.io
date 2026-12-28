@@ -1249,7 +1249,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "L08",
@@ -1306,7 +1306,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "L11",
@@ -1325,7 +1325,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "L12",

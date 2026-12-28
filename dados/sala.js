@@ -781,7 +781,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/20xjDdUQfH",
    "foto": "img/produtos/L05.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "L06",
@@ -861,7 +861,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/W8vQsa8i0",
    "foto": "img/produtos/L10.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "L11",
@@ -877,7 +877,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/LpVEZam2z",
    "foto": "img/produtos/L11.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "L12",
@@ -924,7 +924,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/1Cepxc2ix",
    "foto": "img/produtos/L14.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "L15",
@@ -988,7 +988,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/6AnIBKzfuT",
    "foto": "img/produtos/L18.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "L19",

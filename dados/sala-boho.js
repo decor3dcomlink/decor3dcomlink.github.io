@@ -616,7 +616,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/40ijAGyu0Y",
    "foto": "img/produtos/S01.webp",
    "modelo3d": "modelos/S01.glb",
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "S02",
