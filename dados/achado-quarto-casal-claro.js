@@ -64,7 +64,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/1W1pu9uGvg",
    "foto": "img/produtos/A24.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026",
+   "conferido": "28/12/2026",
    "escolha": "Preço da opção mais barata do anúncio. Confira cor e tamanho antes de comprar."
   },
   {
@@ -81,7 +81,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/2Lawtgr6Ex",
    "foto": "img/produtos/A25.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026",
+   "conferido": "28/12/2026",
    "escolha": "Preço da opção mais barata do anúncio. Confira cor e tamanho antes de comprar."
   },
   {

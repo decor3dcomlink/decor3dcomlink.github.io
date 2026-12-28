@@ -47,7 +47,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/4LM1HKFUmK",
    "foto": "img/produtos/A11.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026",
+   "conferido": "28/12/2026",
    "escolha": "Preço da opção mais barata do anúncio. Confira cor e tamanho antes de comprar."
   },
   {
@@ -64,7 +64,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/4B2b54sRlK",
    "foto": "img/produtos/A40.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026",
+   "conferido": "28/12/2026",
    "escolha": "Preço da opção mais barata do anúncio. Confira cor e tamanho antes de comprar."
   },
   {
@@ -81,7 +81,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/5VXyfWiyIZ",
    "foto": "img/produtos/A39.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "A41",

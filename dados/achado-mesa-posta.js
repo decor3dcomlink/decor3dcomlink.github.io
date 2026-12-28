@@ -35,7 +35,7 @@ window.AMBIENTE = {
    "titulo": "Jogo de 6 taças de vidro diamante",
    "categoria": "Mesa posta",
    "loja": "Shopee",
-   "preco": 36.99,
+   "preco": 29.99,
    "precoOriginal": null,
    "nota": 4.9,
    "avaliacoes": null,
@@ -43,7 +43,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/9fNXd9CJmt",
    "foto": "img/produtos/A16.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "A18",

@@ -47,7 +47,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/7Kzcqu6n30",
    "foto": "img/produtos/A43.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "A44",

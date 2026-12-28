@@ -79,7 +79,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/7fcTFUbGRq",
    "foto": "img/produtos/A27.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026",
+   "conferido": "28/12/2026",
    "escolha": "Preço da opção mais barata do anúncio. Confira cor e tamanho antes de comprar."
   },
   {
