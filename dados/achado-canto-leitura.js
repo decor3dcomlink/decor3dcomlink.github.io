@@ -50,7 +50,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/2gDLZqyhab",
    "foto": "img/produtos/S13.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026",
+   "conferido": "28/12/2026",
    "qtd": 1,
    "escolha": "a cúpula do anúncio é mais estreita que a da foto."
   },
@@ -84,7 +84,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/5AugYPuSdp",
    "foto": "img/produtos/S05.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026",
+   "conferido": "28/12/2026",
    "qtd": 1
   },
   {

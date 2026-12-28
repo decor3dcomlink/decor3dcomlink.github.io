@@ -51,7 +51,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2tVtWfe",
    "foto": "img/produtos/L15.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "L16",
@@ -67,7 +67,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1B7LoYT",
    "foto": "img/produtos/L16.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "L18",
@@ -99,7 +99,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2TyeeDs",
    "foto": "img/produtos/L23.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "L19",
@@ -107,15 +107,15 @@ window.AMBIENTE = {
    "titulo": "Dupla Vaso Decorativo Cerâmica Enfeite Sala Rack Moderno",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 78.8,
-   "precoOriginal": null,
+   "preco": 71.7,
+   "precoOriginal": 78.0,
    "nota": 4.8,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2fpY5MU",
    "foto": "img/produtos/L19.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   }
  ]
 };

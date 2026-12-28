@@ -67,7 +67,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1ySRWfW",
    "foto": "img/produtos/B12.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "B10",
@@ -83,7 +83,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2wetjXS",
    "foto": "img/produtos/B10.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "B14",
@@ -99,7 +99,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/8po20GPM2I",
    "foto": "img/produtos/B14.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "B13",
@@ -115,7 +115,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2b2H1hf",
    "foto": "img/produtos/B13.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026",
+   "conferido": "28/12/2026",
    "escolha": "a lixeira tem 5 litros, menor do que parece na foto."
   }
  ]

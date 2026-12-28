@@ -51,7 +51,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1kPvKVt",
    "foto": "img/produtos/K13.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "K15",
@@ -83,7 +83,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1Czd9hy",
    "foto": "img/produtos/K10.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026",
+   "conferido": "28/12/2026",
    "escolha": "o kit tem 12 peças; a foto mostra só algumas."
   },
   {
@@ -92,15 +92,15 @@ window.AMBIENTE = {
    "titulo": "Tapete Passadeira Cozinha Axia 1,40mx0,50cm Tear Jacquard",
    "categoria": "Têxteis",
    "loja": "Mercado Livre",
-   "preco": 59.9,
-   "precoOriginal": null,
+   "preco": 69.9,
+   "precoOriginal": 99.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2BFRA6E",
    "foto": "img/produtos/K14.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "K07",
@@ -116,7 +116,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1xvpjLu",
    "foto": "img/produtos/K07.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026",
+   "conferido": "28/12/2026",
    "escolha": "tem 60 × 20 cm e parece maior na foto. Confira o suporte no anúncio."
   }
  ]

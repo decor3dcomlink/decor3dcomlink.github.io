@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "titulo": "Quarto aconchegante",
  "descricao": "Cama com cara de hotel: cabeceira bouclé, luz baixinha e uma peseira de tricô. Foto ilustrativa, feita com IA.",
  "tipo": "achado",
- "atualizado": "27/12/2026",
+ "atualizado": "28/12/2026",
  "tv": "",
  "vistas": [
   {
@@ -43,7 +43,7 @@ window.AMBIENTE = {
    "titulo": "Cabeceira Cama Box Queen 160 cm Orgânica Tecido Bouclé",
    "categoria": "Móveis",
    "loja": "Shopee",
-   "preco": 172.0,
+   "preco": 177.0,
    "precoOriginal": 197.0,
    "nota": 5,
    "avaliacoes": 2600,
@@ -51,7 +51,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/3qPKW5BqXx",
    "foto": "img/produtos/Q03.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026",
+   "conferido": "28/12/2026",
    "escolha": "medida para cama queen (160 cm). Vem só a cabeceira."
   },
   {
@@ -85,7 +85,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1pis6yy",
    "foto": "img/produtos/Q08.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026",
+   "conferido": "28/12/2026",
    "escolha": "o marrom do anúncio é mais claro que o da foto."
   },
   {
@@ -102,7 +102,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2frq2Jy",
    "foto": "img/produtos/K17.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "Q16",
@@ -118,7 +118,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1d4Pxcz",
    "foto": "img/produtos/Q16.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   }
  ]
 };

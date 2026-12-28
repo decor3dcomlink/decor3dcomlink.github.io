@@ -597,7 +597,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1JW3PRE",
    "foto": "img/produtos/T02.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "T03",
@@ -605,7 +605,7 @@ window.AMBIENTE = {
    "titulo": "Cabeceira Cama Box Orgânica 90 cm Solteiro Tecido Bouclé KF Móveis",
    "categoria": "Móveis",
    "loja": "Shopee",
-   "preco": 135.0,
+   "preco": 142.0,
    "precoOriginal": 250.0,
    "nota": 4.9,
    "avaliacoes": null,
@@ -613,7 +613,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/9V3i2Zs6zZ",
    "foto": "img/produtos/T03.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "T04",
@@ -621,7 +621,7 @@ window.AMBIENTE = {
    "titulo": "Jogo De Lençol Solteiro Emília Enxovais 400 Fios Branco 188x88cm",
    "categoria": "Roupa de cama",
    "loja": "Mercado Livre",
-   "preco": 32.9,
+   "preco": 34.9,
    "precoOriginal": 59.0,
    "nota": 4.8,
    "avaliacoes": null,
@@ -629,7 +629,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1JvYtWw",
    "foto": "img/produtos/T04.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "T05",
@@ -645,7 +645,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/9fN8EsrTec",
    "foto": "img/produtos/T05.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "T06",
@@ -661,7 +661,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2zSjgTi",
    "foto": "img/produtos/T06.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "T07",
@@ -693,7 +693,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/9pgYRBqqJf",
    "foto": "img/produtos/T08.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "T09",
@@ -773,7 +773,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2TnN2D9",
    "foto": "img/produtos/T13.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "T14",
@@ -805,7 +805,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/197pmCZ",
    "foto": "img/produtos/T15.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "T16",
@@ -853,7 +853,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/29gNGuD",
    "foto": "img/produtos/T18.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   },
   {
    "id": "T19",
@@ -877,15 +877,15 @@ window.AMBIENTE = {
    "titulo": "Ar Condicionado Split Hi Wall Inverter R-32 Airvolution Lite Midea 9.000 BTUs Frio",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2269.0,
-   "precoOriginal": null,
+   "preco": 2155.55,
+   "precoOriginal": 2269.0,
    "nota": null,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2Tg6N4o",
    "foto": "img/produtos/T20.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   }
  ]
 };

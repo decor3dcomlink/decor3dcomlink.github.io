@@ -43,7 +43,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Fojzxf",
    "foto": "img/produtos/K23.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026",
+   "conferido": "28/12/2026",
    "escolha": "Escolha a voltagem certa (127 V ou 220 V) no anúncio."
   },
   {
@@ -69,15 +69,15 @@ window.AMBIENTE = {
    "titulo": "Lixeira Tramontina Loop de 12 litros em aço inoxidável com acabamento polido e balde interno",
    "categoria": "Utilidades",
    "loja": "Mercado Livre",
-   "preco": 165.0,
-   "precoOriginal": null,
+   "preco": 105.0,
+   "precoOriginal": 199.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/1VzGq6a",
    "foto": "img/produtos/K11.webp",
    "modelo3d": null,
-   "conferido": "27/12/2026"
+   "conferido": "28/12/2026"
   }
  ]
 };
