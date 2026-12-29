@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "titulo": "Guarda-roupa que fecha",
  "descricao": "Cabide fino, caixa para o que sobra e sapato no lugar. Foto ilustrativa, feita com IA.",
  "tipo": "achado",
- "atualizado": "26/12/2026",
+ "atualizado": "28/12/2026",
  "tv": "",
  "vistas": [
   {
@@ -39,7 +39,7 @@ window.AMBIENTE = {
    "titulo": "Kit 4 caixas organizadoras",
    "categoria": "Organização",
    "loja": "Mercado Livre",
-   "preco": 78.8,
+   "preco": 57.99,
    "precoOriginal": null,
    "nota": 4.8,
    "avaliacoes": null,
@@ -47,7 +47,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2W6RZ3M",
    "foto": "img/produtos/A13.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "A12",
@@ -55,7 +55,7 @@ window.AMBIENTE = {
    "titulo": "Kit 50 cabides de veludo",
    "categoria": "Organização",
    "loja": "Mercado Livre",
-   "preco": 69.89,
+   "preco": 73.9,
    "precoOriginal": null,
    "nota": 4.9,
    "avaliacoes": null,
@@ -63,7 +63,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/27WJpVM",
    "foto": "img/produtos/A12.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "A14",
