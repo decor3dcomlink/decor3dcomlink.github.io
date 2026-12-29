@@ -646,7 +646,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1wcdw91",
    "foto": "img/produtos/S03.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S04",
@@ -706,7 +706,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2emUSQQ",
    "foto": "img/produtos/S07.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S08",
@@ -721,7 +721,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/11HUm4m",
    "foto": "img/produtos/S08.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S09",
@@ -729,14 +729,14 @@ window.AMBIENTE = {
    "titulo": "Smart Tv Tcl 50 Polegadas Qled 4k P7l Wifi Bluetooth Google Tv Hdr10+ 60 Hz Aipq 50p7l",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2709.9,
-   "precoOriginal": 3009.0,
+   "preco": 2353.58,
+   "precoOriginal": 2999.0,
    "nota": 4.9,
    "avaliacoes": 2830,
    "link": "https://meli.la/1qgbr14",
    "foto": "img/produtos/S09.webp",
    "modelo3d": "modelos/S09.glb",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S10",
@@ -751,7 +751,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2wSZV37",
    "foto": "img/produtos/S10.webp",
    "modelo3d": "modelos/S10.glb",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S11",
@@ -759,14 +759,14 @@ window.AMBIENTE = {
    "titulo": "Amazon Echo Dot 5ª Geração Smart Speaker com Alexa Cor Branco Glacier White",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 459.0,
-   "precoOriginal": 659.0,
+   "preco": 525.69,
+   "precoOriginal": 649.0,
    "nota": 4.8,
    "avaliacoes": 198362,
    "link": "https://meli.la/2DQyT9y",
    "foto": "img/produtos/S11.webp",
    "modelo3d": "modelos/S11.glb",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S12",
@@ -781,7 +781,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2b3yy51",
    "foto": "img/produtos/S12.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S13",
@@ -811,7 +811,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1qxrT6e",
    "foto": "img/produtos/S14.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S15",
@@ -826,7 +826,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1CyW8t5",
    "foto": "img/produtos/S15.webp",
    "modelo3d": "modelos/S15.glb",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S16",
@@ -841,7 +841,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1fa8EE3",
    "foto": "img/produtos/S16.webp",
    "modelo3d": "modelos/S16.glb",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S17",
@@ -856,7 +856,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2KY8bJt",
    "foto": "img/produtos/S17.webp",
    "modelo3d": "modelos/S17.glb",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S18",
@@ -886,7 +886,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2aG5Npb",
    "foto": "img/produtos/S19.webp",
    "modelo3d": "modelos/S19.glb",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S20",
@@ -901,7 +901,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1RBBjqb",
    "foto": "img/produtos/S20.webp",
    "modelo3d": "modelos/S20.glb",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S21",
@@ -916,7 +916,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1nkrbkj",
    "foto": "img/produtos/S21.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S22",
@@ -924,14 +924,14 @@ window.AMBIENTE = {
    "titulo": "Ventilador De Teto Inverter Legacy Led 3 Pás Branco E Pinheiro Com Controle Remoto Ventisol",
    "categoria": "Iluminação",
    "loja": "Mercado Livre",
-   "preco": 319.2,
-   "precoOriginal": 399.0,
+   "preco": 309.99,
+   "precoOriginal": 487.0,
    "nota": 4.6,
    "avaliacoes": 4885,
    "link": "https://meli.la/19ysE1t",
    "foto": "img/produtos/S22.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S23",
@@ -961,7 +961,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1aWk7FR",
    "foto": "img/produtos/S24.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "S25",
@@ -976,7 +976,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1pTqLDw",
    "foto": "img/produtos/S25.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   }
  ]
 };

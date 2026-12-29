@@ -597,7 +597,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1JW3PRE",
    "foto": "img/produtos/T02.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "T03",
@@ -629,7 +629,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1JvYtWw",
    "foto": "img/produtos/T04.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "T05",
@@ -661,7 +661,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2zSjgTi",
    "foto": "img/produtos/T06.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "T07",
@@ -773,7 +773,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2TnN2D9",
    "foto": "img/produtos/T13.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "T14",
@@ -805,7 +805,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/197pmCZ",
    "foto": "img/produtos/T15.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "T16",
@@ -853,7 +853,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/29gNGuD",
    "foto": "img/produtos/T18.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "T19",

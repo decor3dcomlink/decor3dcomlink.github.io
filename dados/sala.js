@@ -717,7 +717,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1W51wV9",
    "foto": "img/produtos/L01.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L02",
@@ -733,7 +733,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1Xnepi3",
    "foto": "img/produtos/L02.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L03",
@@ -749,7 +749,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2fjBUqF",
    "foto": "img/produtos/L03.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L04",
@@ -765,7 +765,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1CbgG16",
    "foto": "img/produtos/L04.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L05",
@@ -797,7 +797,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2k9biUB",
    "foto": "img/produtos/L06.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L07",
@@ -805,7 +805,7 @@ window.AMBIENTE = {
    "titulo": "Smart TV 4K 43\" LG NANO UHD AI NU850 2026 - 43NU850BPSA",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2084.39,
+   "preco": 2023.01,
    "precoOriginal": 2549.0,
    "nota": 4.9,
    "avaliacoes": null,
@@ -813,7 +813,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1U5GR6g",
    "foto": "img/produtos/L07.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L08",
@@ -829,7 +829,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2seNNPF",
    "foto": "img/produtos/L08.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L09",
@@ -837,7 +837,7 @@ window.AMBIENTE = {
    "titulo": "Kit 4 Cadeira De Jantar Manuela Madeira Estofada Di Franco",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1436.33,
+   "preco": 1595.92,
    "precoOriginal": 1921.0,
    "nota": 4.8,
    "avaliacoes": null,
@@ -845,7 +845,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1AVuiXk",
    "foto": "img/produtos/L09.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L10",
@@ -908,7 +908,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1k792Eh",
    "foto": "img/produtos/L13.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L14",
@@ -940,7 +940,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2tVtWfe",
    "foto": "img/produtos/L15.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L16",
@@ -956,7 +956,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1B7LoYT",
    "foto": "img/produtos/L16.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L17",
@@ -972,7 +972,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2J833B4",
    "foto": "img/produtos/L17.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L18",
@@ -1004,7 +1004,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2fpY5MU",
    "foto": "img/produtos/L19.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L20",
@@ -1012,15 +1012,15 @@ window.AMBIENTE = {
    "titulo": "Ar-condicionado Samsung Inverter Windfree Ai Pro 12.000 Btus Frio Ar60h12d1awnaz",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2421.55,
-   "precoOriginal": 2549.0,
+   "preco": 2469.05,
+   "precoOriginal": 2599.0,
    "nota": 5,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/23XYaPm",
    "foto": "img/produtos/L20.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L21",
@@ -1052,7 +1052,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1DNTuV2",
    "foto": "img/produtos/L22.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L23",
@@ -1068,7 +1068,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2TyeeDs",
    "foto": "img/produtos/L23.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L24",
@@ -1084,7 +1084,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/347XtKh",
    "foto": "img/produtos/L24.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "L25",
@@ -1100,7 +1100,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2rADyXM",
    "foto": "img/produtos/L25.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   }
  ],
  "vizinhos": [
@@ -1129,8 +1129,8 @@ window.AMBIENTE = {
    "titulo": "Fogão Consul 4 Bocas Inox Mesa de Vidro CFO4VAR",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 1505.56,
-   "precoOriginal": 1601.0,
+   "preco": 1601.66,
+   "precoOriginal": 2019.0,
    "nota": 4.8,
    "avaliacoes": null,
    "qtd": 1,
@@ -1140,7 +1140,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "22/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "K03",
@@ -1159,7 +1159,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "K04",
@@ -1178,7 +1178,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "K05",
@@ -1197,7 +1197,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "K06",
@@ -1205,8 +1205,8 @@ window.AMBIENTE = {
    "titulo": "Máquina De Lavar Branca Consul 12kg Com Dosagem Econômica E Cor Branco 110v",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 1710.0,
-   "precoOriginal": 1909.0,
+   "preco": 1959.0,
+   "precoOriginal": 2799.0,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
@@ -1216,7 +1216,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "K14",
@@ -1235,7 +1235,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "K17",
@@ -1254,7 +1254,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "K18",
@@ -1273,7 +1273,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "K19",
@@ -1292,7 +1292,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "K20",
@@ -1311,7 +1311,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "K21",
@@ -1330,7 +1330,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "K22",
@@ -1349,7 +1349,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "K23",
@@ -1368,7 +1368,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "K25",
@@ -1387,7 +1387,7 @@ window.AMBIENTE = {
    "de": "Da cozinha",
    "pagina": "cozinha.html",
    "chamada": "Ver a cozinha completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "V03",
@@ -1406,7 +1406,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "V05",
@@ -1425,7 +1425,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "V10",
@@ -1444,7 +1444,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   }
  ]
 };

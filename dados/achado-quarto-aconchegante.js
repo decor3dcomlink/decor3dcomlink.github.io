@@ -85,7 +85,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1pis6yy",
    "foto": "img/produtos/Q08.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026",
+   "conferido": "29/12/2026",
    "escolha": "o marrom do anúncio é mais claro que o da foto."
   },
   {
@@ -102,7 +102,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2frq2Jy",
    "foto": "img/produtos/K17.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "Q16",
@@ -118,7 +118,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1d4Pxcz",
    "foto": "img/produtos/Q16.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   }
  ]
 };

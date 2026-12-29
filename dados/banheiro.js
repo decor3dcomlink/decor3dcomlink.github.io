@@ -532,7 +532,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2cLKZD4",
    "foto": "img/produtos/B02.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "B03",
@@ -548,7 +548,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/27XVM1h",
    "foto": "img/produtos/B03.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "B04",
@@ -564,7 +564,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/293Sezn",
    "foto": "img/produtos/B04.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "B05",
@@ -572,15 +572,15 @@ window.AMBIENTE = {
    "titulo": "Chuveiro Eletrônico Lorenzetti Acqua Duo Ultra Preto Fosco 7800w 220v 7.8 Kw",
    "categoria": "Box e chuveiro",
    "loja": "Mercado Livre",
-   "preco": 626.0,
-   "precoOriginal": 699.0,
+   "preco": 626.9,
+   "precoOriginal": 659.0,
    "nota": 4.8,
    "avaliacoes": 45218,
    "qtd": 1,
    "link": "https://meli.la/1avMGNd",
    "foto": "img/produtos/B05.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "B06",
@@ -596,7 +596,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1gWzMd9",
    "foto": "img/produtos/B06.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "B07",
@@ -612,7 +612,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2L98xqX",
    "foto": "img/produtos/B07.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "B08",
@@ -628,7 +628,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Doh7qt",
    "foto": "img/produtos/B08.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "B09",
@@ -660,7 +660,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2wetjXS",
    "foto": "img/produtos/B10.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "B11",
@@ -676,7 +676,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2o3bGEU",
    "foto": "img/produtos/B11.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "B12",
@@ -708,7 +708,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2b2H1hf",
    "foto": "img/produtos/B13.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "B14",
@@ -748,15 +748,15 @@ window.AMBIENTE = {
    "titulo": "Aromatizante Coala Difusor De Aromas 100ml Líquido Chá Branco",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 12.23,
-   "precoOriginal": 38.0,
+   "preco": 12.19,
+   "precoOriginal": 22.0,
    "nota": 4.8,
    "avaliacoes": 5191,
    "qtd": 1,
    "link": "https://meli.la/2gtWYMU",
    "foto": "img/produtos/B16.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "B17",
@@ -772,7 +772,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1DNTuV2",
    "foto": "img/produtos/B17.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   }
  ]
 };

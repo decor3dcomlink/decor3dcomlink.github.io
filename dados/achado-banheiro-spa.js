@@ -83,7 +83,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2wetjXS",
    "foto": "img/produtos/B10.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "B14",
@@ -115,7 +115,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2b2H1hf",
    "foto": "img/produtos/B13.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026",
+   "conferido": "29/12/2026",
    "escolha": "a lixeira tem 5 litros, menor do que parece na foto."
   }
  ]

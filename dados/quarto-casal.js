@@ -650,7 +650,7 @@ window.AMBIENTE = {
    "titulo": "Base Box Baú Queen 158x198 B&G Courino Linho Bege com Pistão a Gás",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 1238.93,
+   "preco": 1127.43,
    "precoOriginal": 1510.0,
    "nota": 4.6,
    "avaliacoes": null,
@@ -658,7 +658,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Pyi67i",
    "foto": "img/produtos/Q01.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "Q02",
@@ -674,7 +674,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2DVC1qg",
    "foto": "img/produtos/Q02.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "Q03",
@@ -730,7 +730,7 @@ window.AMBIENTE = {
    "titulo": "Jogo Lençol 400 Fios Queen 3 Peças Extra Macio Conforto",
    "categoria": "Roupa de cama",
    "loja": "Mercado Livre",
-   "preco": 126.1,
+   "preco": 122.31,
    "precoOriginal": 169.0,
    "nota": 5,
    "avaliacoes": null,
@@ -738,7 +738,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1WVUdcA",
    "foto": "img/produtos/Q06.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "Q07",
@@ -770,7 +770,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1pis6yy",
    "foto": "img/produtos/Q08.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "Q09",
@@ -786,7 +786,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1zpQWtP",
    "foto": "img/produtos/Q09.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "Q10",
@@ -802,7 +802,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Jm7pRA",
    "foto": "img/produtos/Q10.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "Q11",
@@ -834,7 +834,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2xefXSG",
    "foto": "img/produtos/Q12.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "Q13",
@@ -850,7 +850,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2TnN2D9",
    "foto": "img/produtos/Q13.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "Q14",
@@ -882,7 +882,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1d4Pxcz",
    "foto": "img/produtos/Q16.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "Q17",
@@ -890,7 +890,7 @@ window.AMBIENTE = {
    "titulo": "Modofo Planta Artificial Decorativa Realista Oliveira 150cm",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 238.99,
+   "preco": 247.99,
    "precoOriginal": 799.0,
    "nota": null,
    "avaliacoes": null,
@@ -898,7 +898,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1xytbvv",
    "foto": "img/produtos/Q17.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "Q18",
@@ -946,7 +946,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/24AEaZt",
    "foto": "img/produtos/Q20.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "Q21",
@@ -962,7 +962,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1ZEWFXS",
    "foto": "img/produtos/Q21.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "Q22",
@@ -1002,15 +1002,15 @@ window.AMBIENTE = {
    "titulo": "Ar Condicionado Split Hi Wall Inverter R-32 Airvolution Lite Midea 9.000 BTUs Frio Monofásico",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2155.55,
-   "precoOriginal": 2269.0,
+   "preco": 2819.7,
+   "precoOriginal": 2949.0,
    "nota": 4.8,
    "avaliacoes": 472,
    "qtd": 1,
    "link": "https://meli.la/2Tg6N4o",
    "foto": "img/produtos/Q24.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   }
  ]
 };

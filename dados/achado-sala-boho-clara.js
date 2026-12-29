@@ -66,7 +66,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/11HUm4m",
    "foto": "img/produtos/S08.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026",
+   "conferido": "29/12/2026",
    "qtd": 1,
    "escolha": "são só as capas; confira as estampas do kit no anúncio."
   },
@@ -83,7 +83,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1fa8EE3",
    "foto": "img/produtos/S16.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026",
+   "conferido": "29/12/2026",
    "qtd": 1
   },
   {
