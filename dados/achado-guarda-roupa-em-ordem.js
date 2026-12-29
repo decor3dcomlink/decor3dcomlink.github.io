@@ -71,7 +71,7 @@ window.AMBIENTE = {
    "titulo": "Sapateira com capa, 9 prateleiras",
    "categoria": "Organização",
    "loja": "Shopee",
-   "preco": 57.99,
+   "preco": 56.48,
    "precoOriginal": null,
    "nota": 4.8,
    "avaliacoes": null,
@@ -79,7 +79,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/A00O1jxuVL",
    "foto": "img/produtos/A14.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "29/12/2026"
   },
   {
    "id": "A15",
