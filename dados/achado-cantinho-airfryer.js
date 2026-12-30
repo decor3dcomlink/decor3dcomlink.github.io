@@ -35,7 +35,7 @@ window.AMBIENTE = {
    "titulo": "Fritadeira sem óleo air fryer 4L Mondial 1500W AFN-40-BFT",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 271.02,
+   "preco": 284.56,
    "precoOriginal": 716.0,
    "nota": 4.9,
    "avaliacoes": 97138,
@@ -43,7 +43,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Fojzxf",
    "foto": "img/produtos/K23.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026",
+   "conferido": "30/12/2026",
    "escolha": "Escolha a voltagem certa (127 V ou 220 V) no anúncio."
   },
   {
@@ -77,7 +77,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1VzGq6a",
    "foto": "img/produtos/K11.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   }
  ]
 };

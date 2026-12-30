@@ -88,7 +88,7 @@ window.AMBIENTE = {
    "titulo": "Churrasqueira elétrica de mesa",
    "categoria": "Varanda",
    "loja": "Mercado Livre",
-   "preco": 118.2,
+   "preco": 109.0,
    "precoOriginal": null,
    "nota": 4.7,
    "avaliacoes": null,
@@ -96,7 +96,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1ED1wDd",
    "foto": "img/produtos/A37.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026",
+   "conferido": "30/12/2026",
    "escolha": "Use longe da rede e de tecidos."
   }
  ]

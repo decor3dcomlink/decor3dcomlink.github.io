@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "quarto-casal",
  "titulo": "Quarto de casal · Apê Freijó",
  "descricao": "Quarto de casal do Apê Freijó, um apartamento de 2 quartos (45 m²): madeira clara, off-white e tons de caramelo, com cama queen, guarda-roupa com espelho e ar-condicionado. Toque nos pontos para ver cada produto.",
- "atualizado": "28/12/2026",
+ "atualizado": "30/12/2026",
  "tv": "Q19",
  "rotuloTotal": "Quarto completo",
  "vistas": [
@@ -658,7 +658,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Pyi67i",
    "foto": "img/produtos/Q01.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q02",
@@ -674,7 +674,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2DVC1qg",
    "foto": "img/produtos/Q02.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q03",
@@ -682,7 +682,7 @@ window.AMBIENTE = {
    "titulo": "Cabeceira Cama Box Queen 160 cm Orgânica Tecido Bouclé",
    "categoria": "Móveis",
    "loja": "Shopee",
-   "preco": 177.0,
+   "preco": 172.0,
    "precoOriginal": 197.0,
    "nota": 5,
    "avaliacoes": 2600,
@@ -690,7 +690,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/3qPKW5BqXx",
    "foto": "img/produtos/Q03.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q04",
@@ -706,7 +706,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/3LT3vADkYs",
    "foto": "img/produtos/Q04.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q05",
@@ -722,7 +722,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2chCzQ2",
    "foto": "img/produtos/Q05.webp",
    "modelo3d": null,
-   "conferido": "25/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q06",
@@ -730,7 +730,7 @@ window.AMBIENTE = {
    "titulo": "Jogo Lençol 400 Fios Queen 3 Peças Extra Macio Conforto",
    "categoria": "Roupa de cama",
    "loja": "Mercado Livre",
-   "preco": 122.31,
+   "preco": 126.1,
    "precoOriginal": 169.0,
    "nota": 5,
    "avaliacoes": null,
@@ -738,7 +738,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1WVUdcA",
    "foto": "img/produtos/Q06.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q07",
@@ -754,7 +754,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/3VmU7TD7Dv",
    "foto": "img/produtos/Q07.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q08",
@@ -770,7 +770,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1pis6yy",
    "foto": "img/produtos/Q08.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q09",
@@ -786,7 +786,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1zpQWtP",
    "foto": "img/produtos/Q09.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q10",
@@ -802,7 +802,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Jm7pRA",
    "foto": "img/produtos/Q10.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q11",
@@ -818,7 +818,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/3B9dirENtt",
    "foto": "img/produtos/Q11.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q12",
@@ -834,7 +834,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2xefXSG",
    "foto": "img/produtos/Q12.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q13",
@@ -850,7 +850,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2TnN2D9",
    "foto": "img/produtos/Q13.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q14",
@@ -882,7 +882,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1d4Pxcz",
    "foto": "img/produtos/Q16.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q17",
@@ -898,7 +898,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1xytbvv",
    "foto": "img/produtos/Q17.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q18",
@@ -914,7 +914,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/11598uzQEX",
    "foto": "img/produtos/Q18.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q19",
@@ -930,7 +930,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/qliwc03ZW",
    "foto": "img/produtos/Q19.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q20",
@@ -946,7 +946,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/24AEaZt",
    "foto": "img/produtos/Q20.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q21",
@@ -962,7 +962,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1ZEWFXS",
    "foto": "img/produtos/Q21.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q22",
@@ -978,7 +978,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/gSIkJ0guV",
    "foto": "img/produtos/Q22.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q23",
@@ -994,7 +994,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/1qeG8RwFXk",
    "foto": "img/produtos/Q23.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "Q24",
@@ -1002,15 +1002,15 @@ window.AMBIENTE = {
    "titulo": "Ar Condicionado Split Hi Wall Inverter R-32 Airvolution Lite Midea 9.000 BTUs Frio Monofásico",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2819.7,
-   "precoOriginal": 2949.0,
+   "preco": 1884.0,
+   "precoOriginal": 2098.0,
    "nota": 4.8,
    "avaliacoes": 472,
    "qtd": 1,
    "link": "https://meli.la/2Tg6N4o",
    "foto": "img/produtos/Q24.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   }
  ]
 };

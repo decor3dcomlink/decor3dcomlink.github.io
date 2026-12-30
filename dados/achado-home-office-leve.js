@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "titulo": "Home office leve",
  "descricao": "Um cantinho de trabalho bonito que cabe em 1,20 m de parede. Foto ilustrativa, feita com IA.",
  "tipo": "achado",
- "atualizado": "28/12/2026",
+ "atualizado": "30/12/2026",
  "tv": "",
  "vistas": [
   {
@@ -43,7 +43,7 @@ window.AMBIENTE = {
    "titulo": "Escrivania Mesa Para Estudo Star 120cm X 74cm X 45cm - Klm",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 189.9,
+   "preco": 196.9,
    "precoOriginal": 458.0,
    "nota": 4.6,
    "avaliacoes": 1207,
@@ -51,7 +51,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2tVtWfe",
    "foto": "img/produtos/L15.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "L16",
@@ -67,7 +67,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1B7LoYT",
    "foto": "img/produtos/L16.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "L18",
@@ -83,7 +83,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/6AnIBKzfuT",
    "foto": "img/produtos/L18.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "L23",
@@ -99,7 +99,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2TyeeDs",
    "foto": "img/produtos/L23.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "L19",
@@ -115,7 +115,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2fpY5MU",
    "foto": "img/produtos/L19.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   }
  ]
 };

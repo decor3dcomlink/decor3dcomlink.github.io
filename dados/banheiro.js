@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "banheiro",
  "titulo": "Banheiro · Apê Freijó",
  "descricao": "Banheiro do Apê Freijó (2,08 × 1,34 m): box de correr de parede a parede, metais pretos, madeira freijó e toalhas em greige e taupe. Toque nos pontos para ver cada produto.",
- "atualizado": "28/12/2026",
+ "atualizado": "30/12/2026",
  "tv": "B05",
  "rotuloTotal": "Banheiro completo",
  "vistas": [
@@ -524,7 +524,7 @@ window.AMBIENTE = {
    "titulo": "Arandela Espelho Fit Quadro Af011 Led Bivolt 50cm Preta",
    "categoria": "Espelho e luz",
    "loja": "Mercado Livre",
-   "preco": 177.48,
+   "preco": 192.46,
    "precoOriginal": 209.0,
    "nota": 4.8,
    "avaliacoes": 128,
@@ -532,7 +532,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2cLKZD4",
    "foto": "img/produtos/B02.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "B03",
@@ -548,7 +548,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/27XVM1h",
    "foto": "img/produtos/B03.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "B04",
@@ -564,7 +564,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/293Sezn",
    "foto": "img/produtos/B04.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "B05",
@@ -572,15 +572,15 @@ window.AMBIENTE = {
    "titulo": "Chuveiro Eletrônico Lorenzetti Acqua Duo Ultra Preto Fosco 7800w 220v 7.8 Kw",
    "categoria": "Box e chuveiro",
    "loja": "Mercado Livre",
-   "preco": 626.9,
-   "precoOriginal": 659.0,
+   "preco": 697.0,
+   "precoOriginal": null,
    "nota": 4.8,
    "avaliacoes": 45218,
    "qtd": 1,
    "link": "https://meli.la/1avMGNd",
    "foto": "img/produtos/B05.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "B06",
@@ -596,7 +596,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1gWzMd9",
    "foto": "img/produtos/B06.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "B07",
@@ -604,15 +604,15 @@ window.AMBIENTE = {
    "titulo": "Porta Toalhas 40cm Toalheiro Preto Fosco Aço Inox",
    "categoria": "Metais",
    "loja": "Mercado Livre",
-   "preco": 78.0,
-   "precoOriginal": null,
+   "preco": 74.1,
+   "precoOriginal": 78.0,
    "nota": 4.9,
    "avaliacoes": 58,
    "qtd": 1,
    "link": "https://meli.la/2L98xqX",
    "foto": "img/produtos/B07.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "B08",
@@ -628,7 +628,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Doh7qt",
    "foto": "img/produtos/B08.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "B09",
@@ -644,7 +644,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/907SCZOihJ",
    "foto": "img/produtos/B09.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "B10",
@@ -652,7 +652,7 @@ window.AMBIENTE = {
    "titulo": "Jogo De Toalhas Buddemeyer Brisa Banho 5 Peças Cor 005 - 1720 Bege /1778 Marrom",
    "categoria": "Têxteis",
    "loja": "Mercado Livre",
-   "preco": 179.9,
+   "preco": 179.33,
    "precoOriginal": 259.0,
    "nota": 4.7,
    "avaliacoes": 16093,
@@ -660,7 +660,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2wetjXS",
    "foto": "img/produtos/B10.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "B11",
@@ -676,7 +676,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2o3bGEU",
    "foto": "img/produtos/B11.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "B12",
@@ -708,7 +708,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2b2H1hf",
    "foto": "img/produtos/B13.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "B14",
@@ -724,7 +724,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/8po20GPM2I",
    "foto": "img/produtos/B14.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "B15",
@@ -740,7 +740,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/8fUbnxPzNH",
    "foto": "img/produtos/B15.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "B16",
@@ -756,7 +756,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2gtWYMU",
    "foto": "img/produtos/B16.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   },
   {
    "id": "B17",
@@ -772,7 +772,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1DNTuV2",
    "foto": "img/produtos/B17.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "30/12/2026"
   }
  ]
 };
