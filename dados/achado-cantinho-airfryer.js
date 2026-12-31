@@ -43,7 +43,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Fojzxf",
    "foto": "img/produtos/K23.webp",
    "modelo3d": null,
-   "conferido": "30/12/2026",
+   "conferido": "31/12/2026",
    "escolha": "Escolha a voltagem certa (127 V ou 220 V) no anúncio."
   },
   {
@@ -77,7 +77,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1VzGq6a",
    "foto": "img/produtos/K11.webp",
    "modelo3d": null,
-   "conferido": "30/12/2026"
+   "conferido": "31/12/2026"
   }
  ]
 };

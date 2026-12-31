@@ -47,7 +47,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2W6RZ3M",
    "foto": "img/produtos/A13.webp",
    "modelo3d": null,
-   "conferido": "29/12/2026"
+   "conferido": "31/12/2026"
   },
   {
    "id": "A12",

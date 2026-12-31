@@ -87,7 +87,7 @@ window.AMBIENTE = {
    "titulo": "Comedouro elevado com pote inox",
    "categoria": "Pet",
    "loja": "Shopee",
-   "preco": 29.59,
+   "preco": 34.4,
    "precoOriginal": null,
    "nota": 4.9,
    "avaliacoes": null,
@@ -95,7 +95,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/8fV0RJFmUj",
    "foto": "img/produtos/A22.webp",
    "modelo3d": null,
-   "conferido": "26/12/2026"
+   "conferido": "31/12/2026"
   }
  ]
 };

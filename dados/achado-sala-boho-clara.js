@@ -50,7 +50,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/5VXX48DVkr",
    "foto": "img/produtos/S23.webp",
    "modelo3d": null,
-   "conferido": "30/12/2026",
+   "conferido": "31/12/2026",
    "qtd": 1
   },
   {
@@ -66,7 +66,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/11HUm4m",
    "foto": "img/produtos/S08.webp",
    "modelo3d": null,
-   "conferido": "30/12/2026",
+   "conferido": "31/12/2026",
    "qtd": 1,
    "escolha": "são só as capas; confira as estampas do kit no anúncio."
   },
@@ -83,7 +83,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1fa8EE3",
    "foto": "img/produtos/S16.webp",
    "modelo3d": null,
-   "conferido": "30/12/2026",
+   "conferido": "31/12/2026",
    "qtd": 1
   },
   {
@@ -99,7 +99,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/50bGM6v5ym",
    "foto": "img/produtos/S04.webp",
    "modelo3d": null,
-   "conferido": "30/12/2026",
+   "conferido": "31/12/2026",
    "qtd": 1
   },
   {

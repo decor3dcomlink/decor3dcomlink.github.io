@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "titulo": "Banheiro spa",
  "descricao": "Madeira clara, preto fosco e toalhas macias. Dá para mudar sem quebrar nada. Foto ilustrativa, feita com IA.",
  "tipo": "achado",
- "atualizado": "23/12/2026",
+ "atualizado": "28/12/2026",
  "tv": "",
  "vistas": [
   {
@@ -43,15 +43,15 @@ window.AMBIENTE = {
    "titulo": "Espelho Redondo 60cm, Moldura 4cm Amadeirado - Freijó 60cm (Rei Dos Vidros)",
    "categoria": "Espelho e luz",
    "loja": "Mercado Livre",
-   "preco": 239.99,
-   "precoOriginal": 263.0,
+   "preco": 263.16,
+   "precoOriginal": null,
    "nota": 4.7,
    "avaliacoes": 33,
    "qtd": 1,
    "link": "https://meli.la/2qvduXj",
    "foto": "img/produtos/B01.webp",
    "modelo3d": null,
-   "conferido": "23/12/2026"
+   "conferido": "31/12/2026"
   },
   {
    "id": "B12",
@@ -83,7 +83,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2wetjXS",
    "foto": "img/produtos/B10.webp",
    "modelo3d": null,
-   "conferido": "30/12/2026"
+   "conferido": "31/12/2026"
   },
   {
    "id": "B14",
@@ -99,7 +99,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/8po20GPM2I",
    "foto": "img/produtos/B14.webp",
    "modelo3d": null,
-   "conferido": "30/12/2026"
+   "conferido": "31/12/2026"
   },
   {
    "id": "B13",
@@ -115,7 +115,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2b2H1hf",
    "foto": "img/produtos/B13.webp",
    "modelo3d": null,
-   "conferido": "30/12/2026",
+   "conferido": "31/12/2026",
    "escolha": "a lixeira tem 5 litros, menor do que parece na foto."
   }
  ]

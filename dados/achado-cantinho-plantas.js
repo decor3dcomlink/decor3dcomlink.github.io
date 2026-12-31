@@ -99,7 +99,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2aG5Npb",
    "foto": "img/produtos/S19.webp",
    "modelo3d": null,
-   "conferido": "30/12/2026",
+   "conferido": "31/12/2026",
    "qtd": 1
   },
   {
@@ -116,7 +116,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/197pmCZ",
    "foto": "img/produtos/T15.webp",
    "modelo3d": null,
-   "conferido": "30/12/2026"
+   "conferido": "31/12/2026"
   }
  ]
 };
