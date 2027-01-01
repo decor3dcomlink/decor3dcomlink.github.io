@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "sala-boho",
  "titulo": "Sala Sálvia",
  "descricao": "Sala de TV boho minimalista, pequena e aconchegante: verde sálvia, madeira clara e fibras naturais. Arraste para olhar em volta, toque nas setas para andar e nos pontos para ver cada produto.",
- "atualizado": "31/12/2026",
+ "atualizado": "01/01/2027",
  "vistas": [
   {
    "id": "a",
@@ -616,7 +616,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/40ijAGyu0Y",
    "foto": "img/produtos/S01.webp",
    "modelo3d": "modelos/S01.glb",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S02",
@@ -624,14 +624,14 @@ window.AMBIENTE = {
    "titulo": "Rack Suspenso P/TV até 70 Polegadas 180cm Uno Sala de Estar Moderna",
    "categoria": "Móveis",
    "loja": "Shopee",
-   "preco": 429.99,
+   "preco": 399.89,
    "precoOriginal": 619.99,
    "nota": 4.9,
    "avaliacoes": 2300,
    "link": "https://s.shopee.com.br/4B29MZyGfb",
    "foto": "img/produtos/S02.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S03",
@@ -646,7 +646,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1wcdw91",
    "foto": "img/produtos/S03.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S04",
@@ -676,7 +676,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/5AugYPuSdp",
    "foto": "img/produtos/S05.webp",
    "modelo3d": "modelos/S05.glb",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S06",
@@ -691,7 +691,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/4fyPxUwMek",
    "foto": "img/produtos/S06.webp",
    "modelo3d": "modelos/S06.glb",
-   "conferido": "30/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S07",
@@ -706,7 +706,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2emUSQQ",
    "foto": "img/produtos/S07.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S08",
@@ -729,14 +729,14 @@ window.AMBIENTE = {
    "titulo": "Smart Tv Tcl 50 Polegadas Qled 4k P7l Wifi Bluetooth Google Tv Hdr10+ 60 Hz Aipq 50p7l",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2306.06,
-   "precoOriginal": null,
+   "preco": 2435.72,
+   "precoOriginal": 2999.0,
    "nota": 4.9,
    "avaliacoes": 2830,
    "link": "https://meli.la/1qgbr14",
    "foto": "img/produtos/S09.webp",
    "modelo3d": "modelos/S09.glb",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S10",
@@ -751,7 +751,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2wSZV37",
    "foto": "img/produtos/S10.webp",
    "modelo3d": "modelos/S10.glb",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S11",
@@ -766,7 +766,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2DQyT9y",
    "foto": "img/produtos/S11.webp",
    "modelo3d": "modelos/S11.glb",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S12",
@@ -781,7 +781,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2b3yy51",
    "foto": "img/produtos/S12.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S13",
@@ -796,7 +796,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/2gDLZqyhab",
    "foto": "img/produtos/S13.webp",
    "modelo3d": "modelos/S13.glb",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S14",
@@ -811,7 +811,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1qxrT6e",
    "foto": "img/produtos/S14.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S15",
@@ -819,14 +819,14 @@ window.AMBIENTE = {
    "titulo": "2 Pendentes De Jiboia Artificial Jardim Vertical Folhagem Verde Trepadeira Artificial Decoração",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 51.0,
-   "precoOriginal": null,
+   "preco": 43.59,
+   "precoOriginal": 51.0,
    "nota": 4.8,
    "avaliacoes": 635,
    "link": "https://meli.la/1CyW8t5",
    "foto": "img/produtos/S15.webp",
    "modelo3d": "modelos/S15.glb",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S16",
@@ -841,7 +841,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1fa8EE3",
    "foto": "img/produtos/S16.webp",
    "modelo3d": "modelos/S16.glb",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S17",
@@ -849,14 +849,14 @@ window.AMBIENTE = {
    "titulo": "Enfeite Decorativo Sala Escultura Cerâmica Moderna Arcos",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 91.69,
-   "precoOriginal": 104,
+   "preco": 91.59,
+   "precoOriginal": 104.0,
    "nota": 4.9,
    "avaliacoes": 28,
    "link": "https://meli.la/2KY8bJt",
    "foto": "img/produtos/S17.webp",
    "modelo3d": "modelos/S17.glb",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S18",
@@ -864,14 +864,14 @@ window.AMBIENTE = {
    "titulo": "Kit 2 Caixas Decorativas Tipo Livro Linho Bege Organizadoras",
    "categoria": "Decoração",
    "loja": "Shopee",
-   "preco": 44.99,
-   "precoOriginal": 49.29,
+   "preco": 49.29,
+   "precoOriginal": null,
    "nota": 5,
    "avaliacoes": 654,
    "link": "https://s.shopee.com.br/3B9cAlwnZi",
    "foto": "img/produtos/S18.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S19",
@@ -886,7 +886,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2aG5Npb",
    "foto": "img/produtos/S19.webp",
    "modelo3d": "modelos/S19.glb",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S20",
@@ -894,14 +894,14 @@ window.AMBIENTE = {
    "titulo": "Kit 2 Difusores Aromatizador De Varetas Frasco Vidro 250ml",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 47.47,
-   "precoOriginal": 49,
+   "preco": 49.97,
+   "precoOriginal": null,
    "nota": 4.9,
    "avaliacoes": 492,
    "link": "https://meli.la/1RBBjqb",
    "foto": "img/produtos/S20.webp",
    "modelo3d": "modelos/S20.glb",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S21",
@@ -916,7 +916,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1nkrbkj",
    "foto": "img/produtos/S21.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S22",
@@ -924,14 +924,14 @@ window.AMBIENTE = {
    "titulo": "Ventilador De Teto Inverter Legacy Led 3 Pás Branco E Pinheiro Com Controle Remoto Ventisol",
    "categoria": "Iluminação",
    "loja": "Mercado Livre",
-   "preco": 319.2,
-   "precoOriginal": 399.0,
+   "preco": 319.9,
+   "precoOriginal": 320.0,
    "nota": 4.6,
    "avaliacoes": 4885,
    "link": "https://meli.la/19ysE1t",
    "foto": "img/produtos/S22.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S23",
@@ -946,7 +946,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/5VXX48DVkr",
    "foto": "img/produtos/S23.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S24",
@@ -961,7 +961,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1aWk7FR",
    "foto": "img/produtos/S24.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "S25",
@@ -969,14 +969,14 @@ window.AMBIENTE = {
    "titulo": "Fechadura Digital Kuanttum Delta Pro Wi-Fi App Tuya Biometria Senha Tag RFID de Embutir com Maçaneta",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 389.9,
-   "precoOriginal": 499.9,
+   "preco": 399.9,
+   "precoOriginal": 499.0,
    "nota": 4.9,
    "avaliacoes": 12575,
    "link": "https://meli.la/1pTqLDw",
    "foto": "img/produtos/S25.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   }
  ]
 };

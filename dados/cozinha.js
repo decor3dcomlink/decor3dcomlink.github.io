@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "id": "cozinha",
  "titulo": "Cozinha · Apê Freijó",
  "descricao": "Cozinha em linha e área de serviço do Apê Freijó: armários freijó, eletros inox, utensílios pretos com madeira, balcão de pedra com air fryer e cantinho do vinho, e lavadora com prateleiras em cima. A pedra do balcão é feita na marmoraria (fora do total). Toque nos pontos para ver cada produto.",
- "atualizado": "31/12/2026",
+ "atualizado": "01/01/2027",
  "tv": "K01",
  "rotuloTotal": "Cozinha completa",
  "vistas": [
@@ -799,15 +799,15 @@ window.AMBIENTE = {
    "titulo": "Geladeira Consul Frost Free 377 Litros Duplex Inox CRM44MK",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 2499.0,
-   "precoOriginal": 2999.0,
+   "preco": 3435.8,
+   "precoOriginal": null,
    "nota": 4.9,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/1wLKwKw",
    "foto": "img/produtos/K01.webp",
    "modelo3d": null,
-   "conferido": "18/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K02",
@@ -839,7 +839,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2QbcdKg",
    "foto": "img/produtos/K03.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K04",
@@ -847,7 +847,7 @@ window.AMBIENTE = {
    "titulo": "Micro-ondas Midea 20L 220V Prata MHP20S2",
    "categoria": "Eletrodomésticos",
    "loja": "Mercado Livre",
-   "preco": 507.24,
+   "preco": 494.53,
    "precoOriginal": 589.0,
    "nota": 4.9,
    "avaliacoes": null,
@@ -855,7 +855,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2VFP1Kn",
    "foto": "img/produtos/K04.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K05",
@@ -871,7 +871,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2ctp3sD",
    "foto": "img/produtos/K05.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K06",
@@ -887,7 +887,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2vXoiT1",
    "foto": "img/produtos/K06.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K07",
@@ -903,7 +903,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1xvpjLu",
    "foto": "img/produtos/K07.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K08",
@@ -911,15 +911,15 @@ window.AMBIENTE = {
    "titulo": "Varal De Parede Ou Teto 100cm Com 8 Varetas Aluminio Apartam",
    "categoria": "Utilidades",
    "loja": "Mercado Livre",
-   "preco": 267.14,
-   "precoOriginal": 281.0,
+   "preco": 281.21,
+   "precoOriginal": null,
    "nota": 4.6,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2Y4q6B2",
    "foto": "img/produtos/K08.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K09",
@@ -950,7 +950,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1Czd9hy",
    "foto": "img/produtos/K10.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K11",
@@ -998,7 +998,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1kPvKVt",
    "foto": "img/produtos/K13.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K14",
@@ -1014,7 +1014,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2BFRA6E",
    "foto": "img/produtos/K14.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K15",
@@ -1046,7 +1046,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2iLXzoA",
    "foto": "img/produtos/K16.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K17",
@@ -1062,7 +1062,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2frq2Jy",
    "foto": "img/produtos/K17.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K18",
@@ -1078,7 +1078,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1Gmy5qm",
    "foto": "img/produtos/K18.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K19",
@@ -1094,7 +1094,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1KZZqKP",
    "foto": "img/produtos/K19.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K20",
@@ -1110,7 +1110,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/17epjd6",
    "foto": "img/produtos/K20.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K21",
@@ -1126,7 +1126,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1DNTuV2",
    "foto": "img/produtos/K21.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K22",
@@ -1142,7 +1142,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1KZZqKP",
    "foto": "img/produtos/K22.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K23",
@@ -1158,7 +1158,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2Fojzxf",
    "foto": "img/produtos/K23.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K24",
@@ -1166,15 +1166,15 @@ window.AMBIENTE = {
    "titulo": "Rack P/ Vinho Adega Luxo Suporte Mesa Estante Bamboo Mor",
    "categoria": "Têxteis",
    "loja": "Mercado Livre",
-   "preco": 101.0,
-   "precoOriginal": 164.0,
+   "preco": 100.0,
+   "precoOriginal": 169.0,
    "nota": 4.9,
    "avaliacoes": 60,
    "qtd": 1,
    "link": "https://meli.la/2oxyUdb",
    "foto": "img/produtos/K24.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "K25",
@@ -1182,15 +1182,15 @@ window.AMBIENTE = {
    "titulo": "Jogo De 6 Taças Para Vinho Bohemia Cristal 360ml Design Luxo",
    "categoria": "Utilidades",
    "loja": "Mercado Livre",
-   "preco": 131.9,
-   "precoOriginal": 159.0,
+   "preco": 132.0,
+   "precoOriginal": 378.0,
    "nota": 4.9,
    "avaliacoes": 1630,
    "qtd": 1,
    "link": "https://meli.la/14Kt6B5",
    "foto": "img/produtos/K25.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   }
  ],
  "vizinhos": [
@@ -1211,7 +1211,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L03",
@@ -1230,7 +1230,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L05",
@@ -1238,7 +1238,7 @@ window.AMBIENTE = {
    "titulo": "Tapete Grosso 1,40x2,00m com Toque Macio e Confortável",
    "categoria": "Decoração",
    "loja": "Shopee",
-   "preco": 114.89,
+   "preco": 114.9,
    "precoOriginal": 169.9,
    "nota": 4.9,
    "avaliacoes": null,
@@ -1249,7 +1249,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L08",
@@ -1268,7 +1268,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L09",
@@ -1287,7 +1287,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L10",
@@ -1306,7 +1306,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L11",
@@ -1325,7 +1325,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L12",
@@ -1362,7 +1362,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L15",
@@ -1370,7 +1370,7 @@ window.AMBIENTE = {
    "titulo": "Escrivania Mesa Para Estudo Star 120cm X 74cm X 45cm - Klm",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 196.9,
+   "preco": 183.99,
    "precoOriginal": 458.0,
    "nota": 4.6,
    "avaliacoes": 1207,
@@ -1381,7 +1381,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L16",
@@ -1389,8 +1389,8 @@ window.AMBIENTE = {
    "titulo": "Cadeira Charles Eames Eiffel Wood Branca Design Clássico Madeira",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 174.9,
-   "precoOriginal": 199.0,
+   "preco": 193.94,
+   "precoOriginal": 299.0,
    "nota": 4.6,
    "avaliacoes": 94,
    "qtd": 1,
@@ -1400,7 +1400,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L20",
@@ -1408,8 +1408,8 @@ window.AMBIENTE = {
    "titulo": "Ar-condicionado Samsung Inverter Windfree Ai Pro 12.000 Btus Frio Ar60h12d1awnaz",
    "categoria": "Eletrônicos",
    "loja": "Mercado Livre",
-   "preco": 2785.63,
-   "precoOriginal": 2915.0,
+   "preco": 2915.63,
+   "precoOriginal": null,
    "nota": 5,
    "avaliacoes": null,
    "qtd": 1,
@@ -1419,7 +1419,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L21",
@@ -1438,7 +1438,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L22",
@@ -1457,7 +1457,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L24",
@@ -1476,7 +1476,7 @@ window.AMBIENTE = {
    "de": "Da sala",
    "pagina": "sala.html",
    "chamada": "Ver a sala completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "V01",
@@ -1495,7 +1495,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "V03",
@@ -1514,7 +1514,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "V04",
@@ -1533,7 +1533,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "V10",
@@ -1541,7 +1541,7 @@ window.AMBIENTE = {
    "titulo": "Kit 4 Pendentes Samambaia Artificial Realista de Plástico Verde",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 43.9,
+   "preco": 39.9,
    "precoOriginal": 54.0,
    "nota": 4.7,
    "avaliacoes": null,
@@ -1552,7 +1552,7 @@ window.AMBIENTE = {
    "de": "Da varanda",
    "pagina": "varanda.html",
    "chamada": "Ver a varanda completa",
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   }
  ]
 };

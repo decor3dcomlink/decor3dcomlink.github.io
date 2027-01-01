@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "titulo": "Home office leve",
  "descricao": "Um cantinho de trabalho bonito que cabe em 1,20 m de parede. Foto ilustrativa, feita com IA.",
  "tipo": "achado",
- "atualizado": "31/12/2026",
+ "atualizado": "01/01/2027",
  "tv": "",
  "vistas": [
   {
@@ -43,7 +43,7 @@ window.AMBIENTE = {
    "titulo": "Escrivania Mesa Para Estudo Star 120cm X 74cm X 45cm - Klm",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 196.9,
+   "preco": 183.99,
    "precoOriginal": 458.0,
    "nota": 4.6,
    "avaliacoes": 1207,
@@ -51,7 +51,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2tVtWfe",
    "foto": "img/produtos/L15.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L16",
@@ -59,15 +59,15 @@ window.AMBIENTE = {
    "titulo": "Cadeira Charles Eames Eiffel Wood Branca Design Clássico Madeira",
    "categoria": "Móveis",
    "loja": "Mercado Livre",
-   "preco": 174.9,
-   "precoOriginal": 199.0,
+   "preco": 193.94,
+   "precoOriginal": 299.0,
    "nota": 4.6,
    "avaliacoes": 94,
    "qtd": 1,
    "link": "https://meli.la/1B7LoYT",
    "foto": "img/produtos/L16.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L18",
@@ -83,7 +83,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/6AnIBKzfuT",
    "foto": "img/produtos/L18.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L23",
@@ -99,7 +99,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2TyeeDs",
    "foto": "img/produtos/L23.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "L19",
@@ -107,15 +107,15 @@ window.AMBIENTE = {
    "titulo": "Dupla Vaso Decorativo Cerâmica Enfeite Sala Rack Moderno",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 71.7,
-   "precoOriginal": 78.0,
+   "preco": 78.8,
+   "precoOriginal": null,
    "nota": 4.8,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2fpY5MU",
    "foto": "img/produtos/L19.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   }
  ]
 };

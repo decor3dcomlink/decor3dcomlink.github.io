@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "titulo": "Sala boho clarinha",
  "descricao": "Palha, madeira e almofadas em tons de terra. Aconchego sem pesar. Foto ilustrativa, feita com IA.",
  "tipo": "achado",
- "atualizado": "30/12/2026",
+ "atualizado": "31/12/2026",
  "tv": "",
  "vistas": [
   {
@@ -50,7 +50,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/5VXX48DVkr",
    "foto": "img/produtos/S23.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026",
+   "conferido": "01/01/2027",
    "qtd": 1
   },
   {
@@ -83,7 +83,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1fa8EE3",
    "foto": "img/produtos/S16.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026",
+   "conferido": "01/01/2027",
    "qtd": 1
   },
   {
@@ -115,7 +115,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/4fyPxUwMek",
    "foto": "img/produtos/S06.webp",
    "modelo3d": null,
-   "conferido": "30/12/2026",
+   "conferido": "01/01/2027",
    "qtd": 1
   }
  ]

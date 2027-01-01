@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "titulo": "Varanda com luzinhas",
  "descricao": "Mesinha para dois, plantas e varal de luz. Pronta para o fim de tarde. Foto ilustrativa, feita com IA.",
  "tipo": "achado",
- "atualizado": "31/12/2026",
+ "atualizado": "01/01/2027",
  "tv": "",
  "vistas": [
   {
@@ -51,7 +51,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2JRPJ51",
    "foto": "img/produtos/V04.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "V10",
@@ -59,7 +59,7 @@ window.AMBIENTE = {
    "titulo": "Kit 4 Pendentes Samambaia Artificial Realista de Plástico Verde",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 43.9,
+   "preco": 39.9,
    "precoOriginal": 54.0,
    "nota": 4.7,
    "avaliacoes": null,
@@ -67,7 +67,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/22GvUwR",
    "foto": "img/produtos/V10.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026",
+   "conferido": "01/01/2027",
    "escolha": "são só as folhagens artificiais, sem vaso."
   },
   {
@@ -76,15 +76,15 @@ window.AMBIENTE = {
    "titulo": "Cachepot Vaso Fibra Natural Boho Decorativo Para Plantas",
    "categoria": "Decoração",
    "loja": "Mercado Livre",
-   "preco": 46.12,
-   "precoOriginal": 59.0,
+   "preco": 59.9,
+   "precoOriginal": 72.0,
    "nota": 4.6,
    "avaliacoes": null,
    "qtd": 1,
    "link": "https://meli.la/2REXKJp",
    "foto": "img/produtos/V08.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026",
+   "conferido": "01/01/2027",
    "escolha": "vem só o cachepô, sem a planta."
   },
   {
@@ -101,7 +101,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2p723iP",
    "foto": "img/produtos/V01.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "V07",
@@ -117,7 +117,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1FhZXm9",
    "foto": "img/produtos/V07.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   }
  ]
 };

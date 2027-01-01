@@ -3,7 +3,7 @@ window.AMBIENTE = {
  "titulo": "Banheiro spa",
  "descricao": "Madeira clara, preto fosco e toalhas macias. Dá para mudar sem quebrar nada. Foto ilustrativa, feita com IA.",
  "tipo": "achado",
- "atualizado": "28/12/2026",
+ "atualizado": "01/01/2027",
  "tv": "",
  "vistas": [
   {
@@ -51,7 +51,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2qvduXj",
    "foto": "img/produtos/B01.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "B12",
@@ -67,7 +67,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/1ySRWfW",
    "foto": "img/produtos/B12.webp",
    "modelo3d": null,
-   "conferido": "28/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "B10",
@@ -83,7 +83,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2wetjXS",
    "foto": "img/produtos/B10.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "B14",
@@ -99,7 +99,7 @@ window.AMBIENTE = {
    "link": "https://s.shopee.com.br/8po20GPM2I",
    "foto": "img/produtos/B14.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026"
+   "conferido": "01/01/2027"
   },
   {
    "id": "B13",
@@ -115,7 +115,7 @@ window.AMBIENTE = {
    "link": "https://meli.la/2b2H1hf",
    "foto": "img/produtos/B13.webp",
    "modelo3d": null,
-   "conferido": "31/12/2026",
+   "conferido": "01/01/2027",
    "escolha": "a lixeira tem 5 litros, menor do que parece na foto."
   }
  ]
